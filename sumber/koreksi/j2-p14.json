@@ -1,0 +1,14 @@
+[
+ {"id": "k101b", "salah": "عبد العزيز بن روادر", "benar": "عبد العزيز بن رواد", "alasan": "kelebihan huruf ra di akhir karena salah cetak; yang dimaksud tabi'ut tabi'in masyhur 'Abdul 'Aziz bin (Abi) Rawwad"},
+ {"id": "k101c", "salah": "في ساحتي", "benar": "في سياحتي", "alasan": "huruf ya hilang karena salah cetak; yang dimaksud fi siyahati (dalam pengembaraanku), sesuai konteks kisah Bisyr al-Hafi"},
+ {"id": "k101c", "salah": "وصحبة يعبد", "benar": "وصحبه يعبد", "alasan": "ta marbuthah tertukar dari ha dhamir; maknanya wa shahibahu ya'budullaha (dan ia menemaninya beribadah kepada Allah)"},
+ {"id": "k101c", "salah": "لا إن الراضي", "benar": "لأن الراضي", "alasan": "kata li-anna (karena) terpecah salah cetak menjadi la in"},
+ {"id": "k112", "salah": "بعيوب أنفسهم من عيوب الناس", "benar": "بعيوب أنفسهم عن عيوب الناس", "alasan": "huruf 'ain tertukar mim; susunan baku bahasa Arab adalah isytighal bi ... 'an ... (sibuk dengan aib sendiri dari aib manusia)"},
+ {"id": "k112", "salah": "يتيقين أحدكم", "benar": "يتيقن أحدكم", "alasan": "kelebihan huruf ya di tengah kata; yang dimaksud fi'il mudhari' yatayaqqanu (meyakini)"},
+ {"id": "k124", "salah": "فلا تكاد تنصح أحد", "benar": "فلا تكاد تنصح أحدا", "alasan": "alif tanwin manshub terlewat; lafaz ahadan berkedudukan sebagai maf'ul bih dari tanshahu"},
+ {"id": "k124", "salah": "من نقض الدنيا", "benar": "من نقص الدنيا", "alasan": "huruf shad tercetak dhad; yang dimaksud naqshid-dunya (berkurangnya dunia dan bagian-bagiannya)"},
+ {"id": "k124", "salah": "طاوس إلى محكول", "benar": "طاوس إلى مكحول", "alasan": "huruf kaf dan ha tertukar; yang dimaksud tabi'in besar Syam Makhul ad-Dimasyqi"},
+ {"id": "k124", "salah": "الربيع بن خيثم", "benar": "الربيع بن خثيم", "alasan": "huruf ya dan tsa tertukar; yang dimaksud tabi'in besar Kufah ar-Rabi' bin Khutsaim"},
+ {"id": "k124", "salah": "بطلب منه أن يدعو له", "benar": "يطلب منه أن يدعو له", "alasan": "titik ba tertukar ya; yang dimaksud fi'il mudhari' yathlubu minhu (memintanya agar mendoakannya)"},
+ {"id": "k124", "salah": "ممن لا يفارق الذنوب", "benar": "ممن لا يقارف الذنوب", "alasan": "huruf fa dan qaf tertukar hingga membalik makna; yang dimaksud la yuqarifudz-dzunub (tidak melakukan dosa)"}
+]

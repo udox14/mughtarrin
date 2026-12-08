@@ -1,0 +1,165 @@
+# Audit Jilid 2 · Bab 3 & Bab 4
+
+## 1. Unit yang belum lulus cek_mutu (0)
+
+## 2. Sampel acak pemeriksaan isi (terjemah setia, penjelasan dalam, catatan kritis tepat, tidak ada matan terlewat)
+- Paket 1: k133h, k133d, k133f
+- Paket 2: k140e, k140b, k140d
+- Paket 3: k120b, k115a, k115d
+- Paket 4: k96, k147c, k102a
+- Paket 5: k132d, k97a, k98
+- Paket 6: k94a, k128d, k136
+- Paket 7: k138, k109a, k109d
+- Paket 8: k125c, k103, k125b
+- Paket 9: k118b, k139, k111
+- Paket 10: k148a, k148b, k148d
+- Paket 11: k105, k130b, k107a
+- Paket 12: k145, k134b, k114
+- Paket 13: k121, k91, k117a
+- Paket 14: k92, k142a, k142b
+- Paket 15: k90, k126b, k131c
+- Paket 16: k106a, k104a, k104c
+
+## 3. SVG (uji render: python3 cek_svg.py jilid-2 --foto, lalu LIHAT fotonya)
+- k94b.ex: spektrum
+- k98.ex: cermin
+- k99.ex: cermin
+- k100.ex: cermin
+- k101a.ex: spektrum
+- k102b.ex: radial
+- k103.ex: tangga
+- k104a.ex: radial
+- k109b.ex: cermin
+- k115b.ex: cermin
+- k116a.ex: venn
+- k117b.ex: cermin
+- k118b.ex: cermin
+- k122.ex: cermin
+- k128d.ex: tangga
+- k131a.ex: timbangan
+- k132a.ex: radial
+- k133a.ex: cermin
+- k134b.ex: cermin
+- k135a.ex: tangga
+- k140a.ex: tangga
+- k142a.ex: cermin
+- k146a.ex: cermin
+
+## 4. Penilaian hadits yang perlu dicek ulang (kr menyebut shahih/hasan)
+- k89
+- k90
+- k91
+- k92
+- k93
+- k94a
+- k95
+- k96
+- k98
+- k99
+- k100
+- k101a
+- k101b
+- k102a
+- k102b
+- k103
+- k104a
+- k104b
+- k104c
+- k105
+- k106a
+- k106b
+- k106c
+- k107a
+- k107b
+- k108
+- k109a
+- k109b
+- k109c
+- k109d
+- k110
+- k111
+- k112
+- k113
+- k114
+- k115a
+- k115b
+- k115c
+- k115d
+- k115e
+- k116a
+- k116c
+- k117a
+- k117b
+- k117c
+- k118a
+- k118b
+- k119a
+- k119b
+- k120a
+- k120b
+- k121
+- k122
+- k123
+- k124
+- k125a
+- k125b
+- k125c
+- k125d
+- k126a
+- k126b
+- k127
+- k128a
+- k128b
+- k128c
+- k128d
+- k129a
+- k129b
+- k129c
+- k129d
+- k130a
+- k130b
+- k130c
+- k131a
+- k131b
+- k131c
+- k132a
+- k132b
+- k132c
+- k133a
+- k133b
+- k133c
+- k133d
+- k133g
+- k133h
+- k133i
+- k133j
+- k134a
+- k134b
+- k135a
+- k136
+- k137a
+- k137b
+- k138
+- k139
+- k140a
+- k140b
+- k140c
+- k140d
+- k140e
+- k141
+- k142a
+- k142b
+- k143
+- k144a
+- k144b
+- k145
+- k146a
+- k146b
+- k147a
+- k147b
+- k147c
+- k147d
+- k147e
+- k148a
+- k148b
+- k148c

@@ -1,0 +1,13 @@
+{
+ "selesai": [
+  "k92",
+  "k101a",
+  "k101b",
+  "k101c",
+  "k112",
+  "k124",
+  "k142a",
+  "k142b"
+ ],
+ "catatan": "Seluruh paket 14 Jilid 2 selesai 100% (5 khuluq, 8 unit: k92, k101a-k101c, k112, k124, k142a-k142b). Lulus cek_mutu.py --paket 2 14 --lengkap = TOTAL ISSUES: 0 dan cek_mutu.py tokoh = TOTAL ISSUES: 0. Tambahan: 2 tokoh baru di syarah/tokoh-tambahan/j2-p14.json (Sayyidi 'Ali al-Kizawani, Hassan bin Tsabit), 12 koreksi salah cetak jelas di sumber/koreksi/j2-p14.json, dan 2 SVG (spektrum di k101a, cermin di k142a)."
+}
