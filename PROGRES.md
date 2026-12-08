@@ -2,7 +2,7 @@
 
 ## Ringkasan Otomatis
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-12-08 16:59 WIB · sumber: ablibrary_
+_Diperbarui build.py, 2026-12-08 17:12 WIB · sumber: ablibrary_
 
 - **Total: 3 / 269 unit** · buku.json: ✓ · tokoh: 27
 - Bab 0: 1 / 7 unit · bab.json ✓

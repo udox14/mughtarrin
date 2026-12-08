@@ -138,6 +138,7 @@ function applyFilters(){
   FILTERS.forEach(([k])=>document.body.classList.toggle('hide-'+k,!active.has(k)));
   fltEl.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',active.has(c.dataset.f)));
   store.set(SK+'flt',JSON.stringify([...active]));
+  if(typeof syncMttrHead==='function')syncMttrHead();
   modEl.querySelectorAll('.chip').forEach(c=>{const m=MODES.find(x=>x[0]===c.dataset.m);c.setAttribute('aria-pressed',m&&m[2].length===active.size&&m[2].every(x=>active.has(x)));});
 }
 MODES.forEach(([id,l,list])=>{const b=document.createElement('button');b.className='chip';b.dataset.m=id;b.textContent=l;b.onclick=()=>{active=new Set(list);applyFilters();};modEl.appendChild(b);});
@@ -160,7 +161,8 @@ toc.addEventListener('click',e=>{
 });
 
 // ---------- helper ----------
-const part=(cls,h,body)=>`<section class="part ${cls}"><h2 class="part-h">${h}</h2>${body}</section>`;
+const part=(cls,h,body,hid)=>`<section class="part ${cls}"><h2 class="part-h"${hid?` id="${hid}"`:''}>${h}</h2>${body}</section>`;
+function syncMttrHead(){const mh=$('mttrHead');if(!mh)return;const a=active.has('ar'),t=active.has('tr');mh.textContent=(a&&t)?'Matan dan Terjemah':(a?'Matan':'Terjemah');}
 const pr=(cls,h,body,extra)=>body?part(cls,h,`<div class="prose ${extra||''}">${body}</div>`):'';
 function unitName(x){
   if(!x)return'';
@@ -197,14 +199,14 @@ function render(i,push){
     const meta=`<div class="meta">${u.bagn?`<span class="b-bag">Bagian ${u.bag} dari ${u.bagn}</span>`:''}${u.pg?`<span class="b-pg">hlm. ${esc(u.pg)}</span>`:''}</div>`;
     let mt;
     if(u.pt&&u.pt.length){
-      mt=`<div class="pts">${u.pt.map((p,j)=>`<div class="ptp"><p class="ar" lang="ar" dir="rtl">${p.ar}</p><p class="tr"><span class="no">${j+1}</span>${p.id}</p></div>`).join('')}</div>`;
+      mt=`<div class="pairs">${u.pt.map(p=>`<div class="pair"><div class="pair-ar matan" lang="ar" dir="rtl"><p>${p.ar}</p></div><div class="pair-tr prose tr"><p>${p.id}</p></div></div>`).join('')}</div>`;
     }else{
       mt=`<p class="belum">Syarah bahasan ini belum ditulis; berikut matannya.</p><div class="matan"><p class="mtraw" lang="ar" dir="rtl">${esc(u.mt||'')}</p></div>`;
     }
     const ey=b.bn?`Bab ${b.bn} · Khuluq ${k.kn}`:'Muqaddimah Pengarang';
     h=`<article class="page"><p class="eyebrow">${ey}</p><p class="ttl-ar" lang="ar">${esc(k.ar)}</p><h1 class="ttl">${esc(u.title||LBL(u))}</h1>`+meta+bag+
       (u.ik?part('p-ik','Inti Khuluq',`<div class="prose ik">${u.ik}</div>`):'')+
-      part('p-pt','Matan &amp; Terjemah',mt)+
+      (u.pt&&u.pt.length?part('p-mttr','Matan dan Terjemah',mt,'mttrHead'):part('p-ar','Matan',mt))+
       (u.mf?part('p-mf','Kosakata',`<details class="mfd"><summary><span>Kosakata penting</span><small>${u.mfn||''} lafaz</small></summary><div class="tbl mft">${u.mf}</div></details>`):'')+
       pr('p-ex','Penjelasan',u.ex)+
       pr('p-cz','Cermin Zaman',u.cz,'cz')+
@@ -215,7 +217,7 @@ function render(i,push){
       `</article>`;
     crumb=`<b>${b.bn?'Bab '+b.bn:'Muqaddimah'}</b> · ${esc(LBL(u))}`;
   }
-  view.innerHTML=h;$('crumb').innerHTML=crumb;
+  view.innerHTML=h;$('crumb').innerHTML=crumb;syncMttrHead();
   view.querySelectorAll('a[data-key]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();go(KEYIDX[a.dataset.key]);}));
   view.querySelectorAll('b.tkh').forEach(el=>el.addEventListener('click',()=>{
     const info=TOKOH[el.dataset.t];if(!info)return;
