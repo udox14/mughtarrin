@@ -27,7 +27,7 @@ UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like 
 MAKS = 420          # batas atas nomor halaman situs (berhenti lebih awal bila 5 halaman berturut-turut kosong)
 JEDA = 0.8          # detik antar-permintaan, jangan membebani situs
 
-AR_DIGIT = str.maketrans('٠١٢٣٤٥٦٧٨٩', '0123456789')
+AR_DIGIT = str.maketrans('٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹', '01234567890123456789')
 
 
 def unduh(n):
@@ -68,8 +68,11 @@ class Teks(html.parser.HTMLParser):
         super().__init__(convert_charrefs=True)
         self.out, self.skip, self.h = [], 0, 0
     def handle_starttag(self, t, a):
+        attrs = dict(a)
         if t in BUANG:
             self.skip += 1
+        elif t == 'section' and attrs.get('data-abl-content') == 'footnote':
+            self.out.append('\n-----\n')
         elif t in JUDUL:
             self.out.append('\n### '); self.h += 1
         elif t in BLOK:
@@ -91,25 +94,40 @@ def baris(h):
     t = ''.join(p.out)
     L = []
     for l in t.split('\n'):
-        l = re.sub(r'[ \t ]+', ' ', l).strip()
+        l = re.sub(r'[ \t\u00a0]+', ' ', l).strip()
         if l and l != '###':
             L.append(l)
     return L
 
 
-def isi_halaman(L):
-    """Ambil isi kitab: dari penanda 'ص NNN' sampai remah 'الرئيسية/…' / navigasi."""
-    mulai = next((i for i, l in enumerate(L) if re.fullmatch(r'ص\s*[٠-٩0-9]+', l)), None)
-    if mulai is None:
+def isi_halaman(h):
+    """Ambil nomor halaman cetak dan isi kitab murni dari itemProp='articleBody' (tanpa header/navigasi).
+    Catatan kaki (<section data-abl-content='footnote'>) dipisah garis '-----' agar dikenali parse.py."""
+    m_body = re.search(r'<div[^>]*itemProp="articleBody"[^>]*>(.*?)(?:<nav\b[^>]*aria-label="صفحات الكتاب"|</article>)', h, re.S)
+    if not m_body:
         return None, []
-    cetak = L[mulai].translate(AR_DIGIT).replace('ص', '').strip()
-    akhir = len(L)
-    for i in range(mulai + 1, len(L)):
-        l = L[i]
-        if (l.startswith('الرئيسية') or l.startswith('home') or l in ('صفحات الكتاب', 'language')
-                or re.match(r'^(فارسی|العربية|English)\b', l) or l.startswith('{"')):
-            akhir = i; break
-    return cetak, L[mulai + 1:akhir]
+    cetak = ''
+    m_hl = re.search(r'<meta\s+itemProp="headline"\s+content="([^"]+)"', h)
+    if m_hl:
+        hl = m_hl.group(1).translate(AR_DIGIT)
+        m_pg = re.search(r'صفحة\s+(.+)$', hl)
+        if m_pg:
+            cetak = re.sub(r'\s+', '-', m_pg.group(1).strip())
+    if not cetak:
+        L_all = baris(h)
+        m_sad = next((l for l in L_all if re.fullmatch(r'ص\s*[٠-٩۰-۹0-9]+', l)), None)
+        if m_sad:
+            cetak = m_sad.translate(AR_DIGIT).replace('ص', '').strip()
+    if not cetak:
+        return None, []
+    L = baris(m_body.group(1))
+    # Buang label UI 'هامش' tepat setelah garis pemisah '-----'
+    out = []
+    for l in L:
+        if l == 'هامش' and out and out[-1] == '-----':
+            continue
+        out.append(l)
+    return cetak, out
 
 
 def ekstrak():
@@ -118,11 +136,11 @@ def ekstrak():
     for f in files:
         n = int(f[:-5])
         h = open(os.path.join(RAW, f), encoding='utf-8').read()
-        cetak, isi = isi_halaman(baris(h))
+        cetak, isi = isi_halaman(h)
         if cetak is None:
-            lap.append(f'{n}: penanda halaman "ص N" tidak ditemukan')
+            lap.append(f'{n}: penanda halaman / articleBody tidak ditemukan')
             continue
-        isi = [l for l in isi if re.search(r'[؀-ۿ]', l) or l.startswith('### ')]
+        isi = [l for l in isi if re.search(r'[؀-ۿ]', l) or l.startswith('### ') or l == '-----']
         if not isi:
             lap.append(f'{n} (cetak {cetak}): isi kosong')
         out.append(f'@@HLM {n} | {cetak}')
@@ -145,7 +163,7 @@ def main():
             if os.path.exists(f) and os.path.getsize(f) > 2000:
                 kosong = 0; continue
             st, h = unduh(n)
-            if st == 200 and re.search(r'ص\s*[٠-٩0-9]+', h):
+            if st == 200 and ('itemProp="articleBody"' in h or re.search(r'ص\s*[٠-٩۰-۹0-9]+', h)):
                 open(f, 'w', encoding='utf-8').write(h)
                 kosong = 0
                 print(f'{n:4d} ok ({len(h) // 1024} KB)')
@@ -161,7 +179,7 @@ def main():
         perlu = []
         for f in sorted(os.listdir(RAW)):
             h = open(os.path.join(RAW, f), encoding='utf-8').read()
-            if isi_halaman(baris(h))[0] is None:
+            if isi_halaman(h)[0] is None:
                 perlu.append(int(f[:-5]))
         if perlu:
             print('render ulang dengan Chromium:', len(perlu), 'halaman')

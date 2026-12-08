@@ -32,16 +32,21 @@ def kata(t):
     return len(re.findall(r'[ء-ي]+', t))
 
 
-# ------------------------------------------------------------------ baca sumber -> [(halaman_cetak, paragraf)]
+# ------------------------------------------------------------------ baca sumber -> [(halaman_cetak, paragraf, is_judul)]
 def baca_ablibrary(f):
     paras, pg, catatan = [], '', False
+    mulai, baru_hlm = False, False
+    # Buffer halaman saat ini sampai '### مقدمة المؤلف' ditemukan (agar basmalah di halaman yg sama ikut masuk)
+    buf_awal = []
     for l in open(f, encoding='utf-8').read().splitlines():
         l = l.strip()
         if not l:
             continue
         m = re.match(r'@@HLM\s+\d+\s*\|\s*(\S*)', l)
         if m:
-            pg, catatan = m.group(1), False
+            pg, catatan, baru_hlm = m.group(1), False, True
+            if not mulai:
+                buf_awal = []
             continue
         if re.fullmatch(r'[_ـ\-–—*]{5,}', l):          # garis pemisah catatan kaki tahqiq
             catatan = True
@@ -49,11 +54,37 @@ def baca_ablibrary(f):
         if catatan:
             continue
         judul = l.startswith('### ')
-        if judul:
-            l = l[4:].strip()
-        if re.match(r'^[(\[]\d{1,3}[)\]]\s', l):        # baris catatan kaki
+        teks = l[4:].strip() if judul else l
+        if judul and re.match(r'^فهرس\b', nw(teks)):   # akhir kitab: mulai Fihris
+            break
+        if not mulai:
+            if judul and 'مقدمه المؤلف' in nw(teks):
+                mulai = True
+                paras.extend(buf_awal)
+                buf_awal = []
+                baru_hlm = False
+            elif not judul:
+                buf_awal.append([pg, teks, False])
             continue
-        paras.append([pg, l, judul])
+        if re.match(r'^[(\[]\s*\d{1,3}\s*[)\]]\s', teks):  # baris catatan kaki
+            continue
+        # Judul editorial ablibrary (### ...) dibuang, kecuali kepala Bab
+        if judul:
+            if kepala_bab(teks):
+                paras.append([pg, teks, True])
+                baru_hlm = False
+            continue
+        # Gabung paragraf terpotong di pergantian halaman bila baris sebelumnya tidak berakhir tanda akhir kalimat
+        if (baru_hlm and paras and not paras[-1][2]
+                and not kepala_bab(teks) and not awal_khuluq(teks)
+                and not re.search(r'[.؟!]$', paras[-1][1].rstrip())):
+            paras[-1][1] = paras[-1][1].rstrip() + ' ' + teks
+            if pg and pg != paras[-1][0]:
+                p0 = paras[-1][0].split('–')[0]
+                paras[-1][0] = f'{p0}–{pg}'
+        else:
+            paras.append([pg, teks, False])
+        baru_hlm = False
     return paras
 
 
@@ -82,7 +113,7 @@ def baca_ocr(f):
 
 
 def bersihkan(t):
-    t = re.sub(r'\((\d{1,3})\)|\[(\d{1,3})\]', '', t)    # nomor rujukan catatan kaki di tengah teks
+    t = re.sub(r'«\s*\d{1,3}\s*»|\(\s*\d{1,3}\s*\)|\[\s*\d{1,3}\s*\]', '', t)  # nomor rujukan catatan kaki / ayat editorial
     t = re.sub(r'\s+', ' ', t).strip()
     return t
 
@@ -101,11 +132,13 @@ def kepala_bab(t):
 
 
 def awal_khuluq(t):
-    s = nw(t).lstrip('ا ').strip()
+    s = nw(t).lstrip('([{-ـ:،. ').strip()
     w = s.split()
     if len(w) < 2:
         return False
     if w[0] in ('ومن', 'فمن', 'من', 'وم') and re.match(r'^ا?[خحج]ل[اادق]', w[1]):
+        return True
+    if s.startswith('اخذ علينا العهود في اخلاقهم'):
         return True
     return False
 
@@ -113,12 +146,12 @@ def awal_khuluq(t):
 def judul_khuluq(t):
     s = t
     m = re.search(r'[:：]', s[:140])
-    if m:
+    if m and awal_khuluq(t):
         s = s[m.end():]
-    else:
-        s = re.sub(r'^\S+\s+\S+\s*', '', s)
-        s = re.sub(r'^-?\s*رض[يى]\s+الله\s+تعالى\s+عنهم\s*-?\s*', '', s)
-    s = s.strip(' -،:')
+    elif awal_khuluq(t):
+        s = re.sub(r'^\(?\s*\S+\s+\S+\s*', '', s)
+        s = re.sub(r'^-?\s*رض[يى]\s+الله\s+(?:تعالى\s+)?عنهم\s*-?\)?\s*', '', s)
+    s = s.strip(' -،:()')
     w = s.split()
     out = []
     for x in w[:14]:
@@ -155,7 +188,8 @@ def pecah(paras):
     bag, cur, jml = [], [], 0
     for pg, t in blok:
         k = kata(t)
-        if cur and jml + k / 2 > sasaran and len(bag) < n - 1:
+        if (cur and not cur[-1][1].rstrip().endswith((':', '：'))
+                and jml + k / 2 > sasaran and len(bag) < n - 1):
             bag.append(cur); cur, jml = [], 0
         cur.append((pg, t)); jml += k
     if cur:
@@ -167,10 +201,16 @@ def pecah(paras):
 
 
 def rentang(pgs):
-    pgs = [p for p in pgs if p]
-    if not pgs:
+    flat = []
+    for p in pgs:
+        if not p:
+            continue
+        for x in p.split('–'):
+            if x:
+                flat.append(x)
+    if not flat:
         return ''
-    return pgs[0] if pgs[0] == pgs[-1] else f'{pgs[0]}–{pgs[-1]}'
+    return flat[0] if flat[0] == flat[-1] else f'{flat[0]}–{flat[-1]}'
 
 
 def main():
@@ -196,14 +236,12 @@ def main():
             BAB[-1]['sub'] = t; tunggu_sub = False
             continue
         tunggu_sub = False
-        if awal_khuluq(t):
+        if awal_khuluq(t) or (bn_aktif > 0 and not BAB[-1]['kh']):
             if bn_aktif == 0:
                 bn_aktif = 1
                 BAB.append({'bn': 1, 'ar': 'الباب الأول', 'id': '', 'sub': '', 'kh': []})
             kh = {'kn': 0, 'ar': judul_khuluq(t), 'p': []}
             BAB[-1]['kh'].append(kh)
-        if judul and not awal_khuluq(t):
-            t = '### ' + t
         kh['p'].append((pg, t))
 
     # nomori khuluq & pecah menjadi unit
