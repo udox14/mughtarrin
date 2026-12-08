@@ -486,7 +486,7 @@ def main():
         for kn in p['khuluq']:
             issues += check_khuluq(kn, T, lengkap)
     elif a[0] in ('--jilid', '--semua'):
-        jj = [int(a[1])] if a[0] == '--jilid' else [1, 2]
+        jj = [int(a[1])] if a[0] == '--jilid' else list(range(1, len(alat.jilid()) + 1))
         for j in jj:
             ids, J = unit_jilid(j)
             for bn in range(J['dari'], J['sampai'] + 1):

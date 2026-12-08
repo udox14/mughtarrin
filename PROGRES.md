@@ -2,7 +2,7 @@
 
 ## Ringkasan Otomatis
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-12-08 19:22 WIB · sumber: ablibrary_
+_Diperbarui build.py, 2026-12-08 19:45 WIB · sumber: ablibrary_
 
 - **Total: 269 / 269 unit** · buku.json: ✓ · tokoh: 342
 - Bab 0: 7 / 7 unit · bab.json ✓
@@ -51,16 +51,16 @@ Status per agen:
 - **2026-12-08** — Teks sumber `ablibrary.net` (kitab no. 9659, tahqiq Ahmad 'Abdurrahim as-Sayih) selesai diunduh (278 halaman), diekstrak ke `sumber/ablibrary.txt`, diarsipkan ke `sumber/ablibrary-raw.zip`, dan diparse ulang ke `data.json` (`SUMBER: ablibrary`).
 - **2026-12-08** — Sampel disetujui Udox; `PANDUAN.md` dikunci **v1.0**; acuan emas dicatat.
 - **2026-12-08** — **Jilid 1 TUNTAS** (Muqaddimah + Bab 1 + Bab 2) dengan `cek_mutu.py --jilid 1` = `0`, `cek_svg.py jilid-1` = `0`, audit isi 4 auditor independen, dan build `dist/Tanbihul-Mughtarrin-1.html` (4,04 MB).
-- **2026-12-08** — **Jilid 2 & SELURUH KITAB TUNTAS** (Bab 3 + Bab 4; total 148 khuluq + Muqaddimah · 269/269 unit) dengan `cek_mutu.py --jilid 2` = `0`, `cek_mutu.py --semua` = `0`, `cek_svg.py jilid-2 --foto` = `0`, audit isi 4 auditor independen, dan build `dist/Tanbihul-Mughtarrin-2.html` (3,75 MB) serta rebuild bersih `dist/Tanbihul-Mughtarrin-1.html` (4,04 MB).
+- **2026-12-08** — **Jilid 2 & SELURUH KITAB TUNTAS** (Bab 3 + Bab 4; total 148 khuluq + Muqaddimah · 269/269 unit) dengan `cek_mutu.py --semua` = `0`, `cek_svg.py` = `0` (49 SVG), dan audit isi 4 auditor independen.
+- **2026-12-08** — Atas arahan Udox: seluruh kitab **digabung menjadi satu berkas utuh** `dist/Tanbihul-Mughtarrin.html` (**7,54 MB** / 7,19 MiB; tanpa pembagian jilid dan seluruh rujukan pembagian jilid dihapus dari judul, pengantar, serta syarah), dan pembuka khas kitab **`ومن أخلاقهم رضي اللّه تعالى عنهم:`** (serta `أخذ علينا العهود في أخلاقهم:` pada `k6`) ditampilkan utuh pada kepala pembahasan sesuai teks aslinya (`sumber/parse.py` + `data.json` + koreksi otomatis kepala khuluq di `build.py`).
 
 ## Rekap Tuntas Seluruh Kitab (2026-12-08)
 - **Status**: **TUNTAS 100%** — Muqaddimah (7 unit) + Bab 1–4 (**148 khuluq**) = **269 / 269 unit**, `syarah/buku.json` lengkap, `syarah/000/bab.json` s.d. `syarah/004/bab.json` lengkap (`python3 cek_mutu.py --semua` → `TOTAL ISSUES: 0`).
 - **Tokoh**: **342 entri** lengkap di `syarah/tokoh.json` (`python3 cek_mutu.py tokoh` → `TOTAL ISSUES: 0`).
-- **SVG**: **49 gambar** total (26 Jilid 1 + 23 Jilid 2; 33,1% dari 148 khuluq), seluruhnya lulus `cek_svg.py` = `0` dan diperiksa visualnya pada mode terang maupun gelap.
-- **Koreksi salah cetak**: **429 entri** dari **33 berkas** di `sumber/koreksi/` (219 Jilid 1 + 210 Jilid 2, termasuk koreksi tahun kolofon `k148d` 761 H → 961 H), seluruhnya diverifikasi wajar oleh auditor independen.
-- **Hasil build HTML (0 GALAT, keduanya < 10 MB)**:
-  - `dist/Tanbihul-Mughtarrin-1.html` — **4,04 MB** (3,85 MiB / 4.040.573 byte)
-  - `dist/Tanbihul-Mughtarrin-2.html` — **3,75 MB** (3,58 MiB / 3.754.104 byte)
+- **SVG**: **49 gambar** total (26 Bab 1–2 + 23 Bab 3–4; 33,1% dari 148 khuluq), seluruhnya lulus `cek_svg.py` = `0` dan diperiksa visualnya pada mode terang maupun gelap.
+- **Koreksi salah cetak**: **429 entri** dari **33 berkas** di `sumber/koreksi/` (219 Bab 0–2 + 210 Bab 3–4, termasuk koreksi tahun kolofon `k148d` 761 H → 961 H), seluruhnya diverifikasi wajar oleh auditor independen.
+- **Hasil build HTML (satu berkas utuh, 0 GALAT, < 10 MB)**:
+  - `dist/Tanbihul-Mughtarrin.html` — **7,54 MB** (7,19 MiB / 7.540.668 byte)
 
 ## Ringkasan Jilid 2 (Tuntas, 2026-12-08)
 - **Cakupan**: Bab 3 (36 khuluq · 60 unit: `k89`–`k124`) + Bab 4 (24 khuluq · 68 unit: `k125`–`k148`) = **60 khuluq · 128 / 128 unit** (`syarah/003/bab.json`, `004/bab.json` lengkap).

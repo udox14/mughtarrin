@@ -145,12 +145,16 @@ def awal_khuluq(t):
 
 def judul_khuluq(t):
     s = t
+    awalan = ''
     m = re.search(r'[:：]', s[:140])
     if m and awal_khuluq(t):
+        awalan = s[:m.start()].strip(' -،:()')
         s = s[m.end():]
     elif awal_khuluq(t):
-        s = re.sub(r'^\(?\s*\S+\s+\S+\s*', '', s)
-        s = re.sub(r'^-?\s*رض[يى]\s+الله\s+(?:تعالى\s+)?عنهم\s*-?\)?\s*', '', s)
+        s2 = re.sub(r'^\(?\s*\S+\s+\S+\s*', '', s)
+        s2 = re.sub(r'^-?\s*رض[يى]\s+الله\s+(?:تعالى\s+)?عنهم\s*-?\)?\s*', '', s2)
+        awalan = s[:len(s) - len(s2)].strip(' -،:()')
+        s = s2
     s = s.strip(' -،:()')
     w = s.split()
     out = []
@@ -158,7 +162,8 @@ def judul_khuluq(t):
         out.append(x)
         if re.search(r'[.،؛]$', x) and len(out) >= 3:
             break
-    return ' '.join(out).rstrip('.،؛ ')
+    isi = ' '.join(out).rstrip('.،؛ ')
+    return f'{awalan}: {isi}' if awalan else isi
 
 
 # ------------------------------------------------------------------ pemecahan bagian

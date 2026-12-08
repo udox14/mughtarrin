@@ -67,6 +67,12 @@ def merge(J):
             if kx:
                 U[uid]['kx'] = kx
             done.append(uid)
+    for b in J['BAB']:
+        for k in b['kh']:
+            if k['u']:
+                for salah, benar in k['u'][0].get('kx', []):
+                    if salah in k['ar']:
+                        k['ar'] = k['ar'].replace(salah, benar, 1)
     return errors, done, BK or {}, TK
 
 
@@ -142,8 +148,9 @@ def render(sub, BK, TK, nama):
     ay = {r: lookup_ayat(r) for r in used_a if lookup_ayat(r)}
     out = (tpl.replace('{{STYLE}}', css).replace('{{BAB}}', js(babs)).replace('{{BUKU}}', js(bk))
            .replace('{{TOKOH}}', js({k: v for k, v in TK.items() if k in used_t})).replace('{{AYAT}}', js(ay)))
-    out = out.replace('<title>Tanbihul Mughtarrin</title>', f'<title>Tanbihul Mughtarrin · {nama}</title>', 1)
-    out = out.replace('<p class="brand-lat">Tanbihul Mughtarrin</p>', f'<p class="brand-lat">Tanbihul Mughtarrin · {nama}</p>', 1)
+    if nama:
+        out = out.replace('<title>Tanbihul Mughtarrin</title>', f'<title>Tanbihul Mughtarrin · {nama}</title>', 1)
+        out = out.replace('<p class="brand-lat">Tanbihul Mughtarrin</p>', f'<p class="brand-lat">Tanbihul Mughtarrin · {nama}</p>', 1)
     return out
 
 
