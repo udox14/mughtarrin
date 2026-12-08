@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Tanbihul Mughtarrin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Scheherazade+New:wght@400;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;0,7..72,700;1,7..72,400&family=Figtree:wght@400;500;600;700&display=swap">
+<style>
+{{STYLE}}
+</style>
+</head><body>
+<nav class="nav" id="nav" aria-label="Daftar isi">
+  <div class="nav-head">
+    <div class="brand-row">
+      <button class="icon-btn home-btn" id="homeBtn" title="Kembali ke Maktabah" aria-label="Kembali ke Maktabah" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-7 9 7v10a2 2 0 0 1-2 2h-4v-7H9v7H5a2 2 0 0 1-2-2z"/></svg>
+      </button>
+      <div class="brand-ar" lang="ar">تَنْبِيهُ الْمُغْتَرِّينَ</div>
+      <button class="icon-btn close-nav" id="closeNav" aria-label="Tutup daftar isi">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <p class="brand-lat">Tanbihul Mughtarrin</p>
+    <p class="brand-sub">'Abdul Wahhab asy-Sya'rani · akhlak salaf, cermin zaman &amp; muhasabah</p>
+    <div class="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Cari nomor khuluq, kata Arab, atau tema..." aria-label="Cari di seluruh kitab" autocomplete="off">
+    </div>
+    <div class="modes" role="group" aria-label="Mode baca" id="modes"><span class="modes-label">Mode baca</span></div>
+    <div class="filters" role="group" aria-label="Tampilkan bagian" id="filters"><span class="filters-label">Tampilkan</span></div>
+  </div>
+  <div class="toc" id="toc"><div class="hits" id="hits"></div></div>
+</nav>
+<div class="scrim" id="scrim"></div>
+
+<div class="main">
+  <header class="topbar">
+    <div class="topbar-in">
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Buka daftar isi">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <div class="crumb" id="crumb"></div>
+      <div class="tools">
+        <button class="icon-btn" id="fsDown" aria-label="Perkecil huruf" title="Perkecil huruf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 18l5-12 5 12M5.8 14h6.4M17 12h5"/></svg></button>
+        <button class="icon-btn" id="fsUp" aria-label="Perbesar huruf" title="Perbesar huruf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 18l5-12 5 12M4.8 14h6.4M19.5 9.5v5M17 12h5"/></svg></button>
+        <button class="icon-btn" id="themeBtn" aria-label="Ganti tema terang/gelap" title="Ganti tema"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+      </div>
+    </div>
+    <div class="progress"><span id="bar"></span></div>
+  </header>
+  <div class="wrap"><div id="view"></div></div>
+  <div class="foot">Tanbih al-Mughtarrin karya al-Imam 'Abdul Wahhab bin Ahmad asy-Sya'rani (w. 973 H). Teks matan dari edisi digital Maktabah Ahl al-Bayt (ablibrary.net), tanpa catatan kaki pentahqiq. Ayat Al-Qur'an memakai rasm Utsmani. Derajat hadits dan kisah yang dikutip pengarang disebutkan apa adanya di Catatan Kritis. Sarana belajar, bukan pengganti talaqqi kepada guru.</div>
+</div>
+
+<div class="dock">
+  <div class="dock-in">
+    <button class="navbtn prev" id="prevBtn" aria-label="Sebelumnya"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg><span id="prevT"></span></button>
+    <div class="pos" id="pos"></div>
+    <button class="navbtn next" id="nextBtn" aria-label="Selanjutnya"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg><span id="nextT"></span></button>
+  </div>
+</div>
+
+<dialog id="vzDlg" class="vzdlg" closedby="any" aria-label="Visual diperbesar">
+  <div class="vzdlg-head"><span id="vzDlgT"></span><form method="dialog"><button type="submit" class="icon-btn" aria-label="Tutup"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></form></div>
+  <div class="vzdlg-body" id="vzDlgB"></div>
+</dialog>
+
+<dialog id="tkDlg" class="fndlg tkdlg" closedby="any" aria-labelledby="tkDlgTitle">
+  <div class="fndlg-in">
+    <div class="fndlg-head">
+      <div class="fndlg-meta"><h1 id="tkDlgTitle">Tokoh</h1><span class="tk-w" id="tkDlgW"></span></div>
+      <form method="dialog"><button type="submit" class="icon-btn" aria-label="Tutup" autofocus><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></form>
+    </div>
+    <p class="tk-ar" id="tkDlgAr" lang="ar" dir="rtl"></p>
+    <div class="prose" id="tkDlgK"></div>
+  </div>
+</dialog>
+
+<dialog id="ayDlg" class="fndlg aydlg" closedby="any" aria-labelledby="ayDlgTitle">
+  <div class="fndlg-in">
+    <div class="fndlg-head">
+      <div class="fndlg-meta"><h1 id="ayDlgTitle">Al-Qur'an</h1></div>
+      <form method="dialog"><button type="submit" class="icon-btn" aria-label="Tutup" autofocus><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></form>
+    </div>
+    <p class="ay-ar" id="ayDlgAr" lang="ar" dir="rtl"></p>
+    <div class="prose" id="ayDlgTr"></div>
+  </div>
+</dialog>
+
+<script>
+const BAB={{BAB}};
+const BUKU={{BUKU}};
+const TOKOH={{TOKOH}};
+const AYAT={{AYAT}};
+(function(){
+const $=id=>document.getElementById(id);
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const strip=h=>String(h||'').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ');
+const SK='mughtarrin-';
+const chev='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>';
+const isMuq=u=>u.kn===0;
+const LBL=u=>isMuq(u)?'Muqaddimah '+u.id.slice(1):'Khuluq '+u.kn+(u.bagn?` (${u.bag}/${u.bagn})`:'');
+const SL=u=>isMuq(u)?'M'+u.id.slice(1):(u.bagn?u.kn+'·'+u.bag:String(u.kn));
+
+// ---------- daftar navigasi ----------
+const UNITS=[],KEYIDX={},KNO={};
+if(BUKU&&BUKU.pengantar){KEYIDX['pengantar']=UNITS.length;UNITS.push({t:'pengantar',key:'pengantar'});}
+BAB.forEach((b,bi)=>{
+  KEYIDX['b'+b.bn]=UNITS.length;UNITS.push({t:'b',bi,key:'b'+b.bn});
+  b.kh.forEach((k,ki)=>k.u.forEach((u,ui)=>{
+    KEYIDX[u.id]=UNITS.length;
+    if(k.kn&&!(k.kn in KNO))KNO[k.kn]=UNITS.length;
+    UNITS.push({t:'u',bi,ki,ui,key:u.id});
+  }));
+});
+
+// ---------- tema & huruf ----------
+let scale=parseFloat(store.get(SK+'fs')||'1');if(isNaN(scale)||scale<.8||scale>1.4)scale=1;
+const applyFS=()=>{document.documentElement.style.setProperty('--scale',scale.toFixed(2));store.set(SK+'fs',scale.toFixed(2));};
+applyFS();
+$('fsUp').onclick=()=>{scale=Math.min(1.35,scale+.08);applyFS();};
+$('fsDown').onclick=()=>{scale=Math.max(.84,scale-.08);applyFS();};
+const theme=store.get(SK+'theme');if(theme)document.documentElement.dataset.theme=theme;
+$('themeBtn').onclick=()=>{
+  const c=document.documentElement.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+  const n=c==='dark'?'light':'dark';document.documentElement.dataset.theme=n;store.set(SK+'theme',n);
+};
+
+// ---------- mode & filter ----------
+const FILTERS=[['ar','Matan'],['tr','Terjemah'],['ik','Inti Khuluq'],['mf','Kosakata'],['ex','Penjelasan'],['cz','Cermin Zaman'],['am','Cara Mengamalkan'],['kr','Catatan Kritis'],['nt','Miskonsepsi'],['mh','Muhasabah']];
+const MODES=[['lengkap','Lengkap',FILTERS.map(f=>f[0])],['matan','Matan & Terjemah',['ar','tr']],['amal','Inti & Amalan',['tr','ik','cz','am','mh']]];
+let active=new Set(JSON.parse(store.get(SK+'flt')||'null')||FILTERS.map(f=>f[0]));
+const fltEl=$('filters'),modEl=$('modes');
+function applyFilters(){
+  FILTERS.forEach(([k])=>document.body.classList.toggle('hide-'+k,!active.has(k)));
+  fltEl.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',active.has(c.dataset.f)));
+  store.set(SK+'flt',JSON.stringify([...active]));
+  modEl.querySelectorAll('.chip').forEach(c=>{const m=MODES.find(x=>x[0]===c.dataset.m);c.setAttribute('aria-pressed',m&&m[2].length===active.size&&m[2].every(x=>active.has(x)));});
+}
+MODES.forEach(([id,l,list])=>{const b=document.createElement('button');b.className='chip';b.dataset.m=id;b.textContent=l;b.onclick=()=>{active=new Set(list);applyFilters();};modEl.appendChild(b);});
+FILTERS.forEach(([id,l])=>{const b=document.createElement('button');b.className='chip';b.dataset.f=id;b.textContent=l;b.onclick=()=>{active.has(id)?active.delete(id):active.add(id);applyFilters();};fltEl.appendChild(b);});
+applyFilters();
+
+// ---------- daftar isi ----------
+const toc=$('toc'),hitsEl=$('hits');
+let th='';
+if(BUKU&&BUKU.pengantar)th+=`<div class="kgroup"><div class="khead"><a href="#pengantar" data-key="pengantar"><span class="kar" lang="ar">تقديم الكتاب</span><span class="kid">Pengantar, Biografi &amp; Istilah</span></a></div></div>`;
+BAB.forEach(b=>{
+  const nk=b.kh.filter(k=>k.kn).length,nu=b.kh.reduce((a,k)=>a+k.u.length,0);
+  const li=b.kh.map(k=>k.u.map(u=>`<li><a href="#${u.id}" data-key="${u.id}"><span class="sl">${SL(u)}</span><span>${esc(u.title||k.ar)}</span></a></li>`).join('')).join('');
+  th+=`<div class="kgroup" id="kg${b.bn}"><div class="khead"><a href="#b${b.bn}" data-key="b${b.bn}"><span class="kar" lang="ar">${esc(b.ar)}</span><span class="kid">${b.bn?'Bab '+b.bn+(b.id?' · '+esc(b.id):''):esc(b.id||'Muqaddimah')}</span><span class="kn">${b.bn?nk+' khuluq · ':''}${nu} bahasan</span></a><button class="ktog" aria-label="Buka-tutup" data-b="${b.bn}">${chev}</button></div><ul class="slist">${li}</ul></div>`;
+});
+hitsEl.insertAdjacentHTML('afterend',th);
+toc.addEventListener('click',e=>{
+  const bt=e.target.closest('.ktog');if(bt){$('kg'+bt.dataset.b).classList.toggle('open');return;}
+  const a=e.target.closest('a[data-key]');if(a){e.preventDefault();go(KEYIDX[a.dataset.key]);closeNav();}
+});
+
+// ---------- helper ----------
+const part=(cls,h,body)=>`<section class="part ${cls}"><h2 class="part-h">${h}</h2>${body}</section>`;
+const pr=(cls,h,body,extra)=>body?part(cls,h,`<div class="prose ${extra||''}">${body}</div>`):'';
+function unitName(x){
+  if(!x)return'';
+  if(x.t==='pengantar')return'Pengantar';
+  if(x.t==='b'){const b=BAB[x.bi];return b.bn?'Bab '+b.bn+(b.id?' · '+b.id:''):'Muqaddimah';}
+  const k=BAB[x.bi].kh[x.ki],u=k.u[x.ui];
+  return LBL(u)+(u.title?' · '+u.title:'');
+}
+
+// ---------- render ----------
+let cur=0;const view=$('view');
+function render(i,push){
+  if(i<0||i>=UNITS.length)return;
+  cur=i;const x=UNITS[i];let h='',crumb='';
+  if(x.t==='pengantar'){
+    h=`<article class="page"><p class="eyebrow">Pengantar Kitab</p><p class="ttl-ar" lang="ar">تَنْبِيهُ الْمُغْتَرِّينَ أَوَاخِرَ الْقَرْنِ الْعَاشِرِ عَلَى مَا خَالَفُوا فِيهِ سَلَفَهُمُ الطَّاهِرَ</p><h1 class="ttl">Tanbihul Mughtarrin</h1>`+
+      pr('','Pengantar Kitab',BUKU.pengantar)+pr('','Biografi Imam asy-Sya\'rani',BUKU.biografi)+
+      pr('','Cara Membaca &amp; Sikap terhadap Isi Kitab',BUKU.metode)+pr('','Kamus Istilah Tasawuf',BUKU.istilah)+pr('','Peta Kitab',BUKU.peta)+`</article>`;
+    crumb='<b>Pengantar</b>';
+  }else if(x.t==='b'){
+    const b=BAB[x.bi];
+    const list=b.kh.map(k=>{
+      const u0=k.u[0];
+      return `<li><a href="#${u0.id}" data-key="${u0.id}"><span class="kno">${k.kn||'M'}</span><span class="ktx"><span class="ktt">${esc(u0.title||k.ar)}</span><span class="kar2" lang="ar">${esc(k.ar)}</span></span><span class="kbg">${k.u.length>1?k.u.length+' bagian':''}</span></a></li>`;
+    }).join('');
+    h=`<article class="page"><p class="eyebrow">${b.bn?'Bab '+b.bn:'Muqaddimah'}</p><p class="ttl-ar" lang="ar">${esc(b.ar)} ${esc(b.sub||'')}</p><h1 class="ttl">${esc(b.id||(b.bn?'Bab '+b.bn:'Muqaddimah Pengarang'))}</h1>`+
+      pr('','Pengantar Bab',b.intro)+
+      part('',b.bn?`Daftar Khuluq (${b.kh.length})`:'Bagian Muqaddimah',`<ul class="khl">${list}</ul>`)+
+      pr('','Pelajaran Bab',b.ks)+`</article>`;
+    crumb=`<b>${b.bn?'Bab '+b.bn:'Muqaddimah'}</b>${b.id?' · '+esc(b.id):''}`;
+  }else{
+    const b=BAB[x.bi],k=b.kh[x.ki],u=k.u[x.ui];
+    const bag=k.u.length>1?`<nav class="bagnav" aria-label="Bagian">${k.u.map(v=>`<a href="#${v.id}" data-key="${v.id}" class="${v.id===u.id?'cur':''}">Bagian ${v.bag||v.id.slice(1)}</a>`).join('')}</nav>`:'';
+    const meta=`<div class="meta">${u.bagn?`<span class="b-bag">Bagian ${u.bag} dari ${u.bagn}</span>`:''}${u.pg?`<span class="b-pg">hlm. ${esc(u.pg)}</span>`:''}</div>`;
+    let mt;
+    if(u.pt&&u.pt.length){
+      mt=`<div class="pts">${u.pt.map((p,j)=>`<div class="ptp"><p class="ar" lang="ar" dir="rtl">${p.ar}</p><p class="tr"><span class="no">${j+1}</span>${p.id}</p></div>`).join('')}</div>`;
+    }else{
+      mt=`<p class="belum">Syarah bahasan ini belum ditulis; berikut matannya.</p><div class="matan"><p class="mtraw" lang="ar" dir="rtl">${esc(u.mt||'')}</p></div>`;
+    }
+    const ey=b.bn?`Bab ${b.bn} · Khuluq ${k.kn}`:'Muqaddimah Pengarang';
+    h=`<article class="page"><p class="eyebrow">${ey}</p><p class="ttl-ar" lang="ar">${esc(k.ar)}</p><h1 class="ttl">${esc(u.title||LBL(u))}</h1>`+meta+bag+
+      (u.ik?part('p-ik','Inti Khuluq',`<div class="prose ik">${u.ik}</div>`):'')+
+      part('p-pt','Matan &amp; Terjemah',mt)+
+      (u.mf?part('p-mf','Kosakata',`<details class="mfd"><summary><span>Kosakata penting</span><small>${u.mfn||''} lafaz</small></summary><div class="tbl mft">${u.mf}</div></details>`):'')+
+      pr('p-ex','Penjelasan',u.ex)+
+      pr('p-cz','Cermin Zaman',u.cz,'cz')+
+      pr('p-am','Cara Mengamalkan',u.am)+
+      pr('p-kr','Catatan Kritis',u.kr)+
+      (u.nt?part('p-nt','Miskonsepsi &amp; Pelurusannya',`<div class="notes prose">${u.nt}</div>`):'')+
+      (u.mh?part('p-mh','Muhasabah Diri',`<div class="prose">${u.mh}<p class="mhs-n" id="mhsN"></p></div>`):'')+
+      `</article>`;
+    crumb=`<b>${b.bn?'Bab '+b.bn:'Muqaddimah'}</b> · ${esc(LBL(u))}`;
+  }
+  view.innerHTML=h;$('crumb').innerHTML=crumb;
+  view.querySelectorAll('a[data-key]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();go(KEYIDX[a.dataset.key]);}));
+  view.querySelectorAll('b.tkh').forEach(el=>el.addEventListener('click',()=>{
+    const info=TOKOH[el.dataset.t];if(!info)return;
+    $('tkDlgTitle').textContent=el.dataset.t;$('tkDlgW').textContent=info.w||'';$('tkDlgAr').textContent=info.ar||'';
+    $('tkDlgK').innerHTML=`<p>${esc(info.ket||'')}</p>`+(info.kt?`<p class="tk-kt">${esc(info.kt)}</p>`:'');$('tkDlg').showModal();
+  }));
+  view.querySelectorAll('span.ay[data-r]').forEach(el=>{
+    const info=AYAT[el.dataset.r];if(!info)return;
+    el.title=`${info[0]} — “${info[2]}”`;
+    el.addEventListener('click',()=>{$('ayDlgTitle').textContent=info[0];$('ayDlgAr').textContent='﴿'+info[1]+'﴾';$('ayDlgTr').innerHTML=`<p>“${esc(info[2])}”</p>`;$('ayDlg').showModal();});
+  });
+  view.querySelectorAll('figure.viz svg').forEach(sv=>sv.addEventListener('click',()=>{
+    const fig=sv.closest('figure');$('vzDlgT').textContent=fig&&fig.querySelector('.vt')?fig.querySelector('.vt').textContent:'Visual';
+    $('vzDlgB').innerHTML=sv.outerHTML;$('vzDlg').showModal();
+  }));
+  // muhasabah: centang tersimpan per perangkat
+  const mh=view.querySelectorAll('ul.mhs>li');
+  if(mh.length){
+    const key=SK+'mh-'+x.key;let st=[];try{st=JSON.parse(store.get(key)||'[]')}catch(e){}
+    const upd=()=>{const n=[...mh].filter(l=>l.classList.contains('ok')).length;const el=$('mhsN');if(el)el.textContent=`${n} dari ${mh.length} sudah saya jalankan`;};
+    mh.forEach((li,j)=>{li.setAttribute('role','checkbox');li.tabIndex=0;if(st[j])li.classList.add('ok');li.setAttribute('aria-checked',!!st[j]);
+      const t=()=>{li.classList.toggle('ok');li.setAttribute('aria-checked',li.classList.contains('ok'));store.set(key,JSON.stringify([...mh].map(l=>l.classList.contains('ok')?1:0)));upd();};
+      li.onclick=t;li.onkeydown=e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();t();}};});
+    upd();
+  }
+  const pv=UNITS[cur-1],nx=UNITS[cur+1];
+  $('prevBtn').disabled=!pv;$('nextBtn').disabled=!nx;$('prevT').textContent=unitName(pv);$('nextT').textContent=unitName(nx);
+  $('pos').textContent=(cur+1)+' / '+UNITS.length;$('bar').style.width=((cur+1)/UNITS.length*100)+'%';
+  toc.querySelectorAll('.cur').forEach(a=>a.classList.remove('cur'));
+  if(x.bi!=null){const g=$('kg'+BAB[x.bi].bn);if(g)g.classList.add('open');}
+  const link=toc.querySelector(`a[data-key="${x.key}"]`);
+  if(link){link.classList.add('cur');const r=link.getBoundingClientRect(),tr=toc.getBoundingClientRect();if(r.top<tr.top+40||r.bottom>tr.bottom-20)toc.scrollTop+=r.top-tr.top-tr.height/3;}
+  if(push!==false){try{history.replaceState(null,'','#'+x.key)}catch(e){location.hash=x.key}}
+  store.set(SK+'pos',x.key);window.scrollTo(0,0);
+  document.title=unitName(x)+' · Tanbihul Mughtarrin';
+}
+function go(i){if(i==null||isNaN(i))return;render(i);}
+$('prevBtn').onclick=()=>go(cur-1);$('nextBtn').onclick=()=>go(cur+1);
+function openNav(){document.body.classList.add('nav-open');}
+function closeNav(){document.body.classList.remove('nav-open');}
+$('menuBtn').onclick=openNav;$('closeNav').onclick=closeNav;$('scrim').onclick=closeNav;
+
+// ---------- pencarian ----------
+const NORM=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[̀-ًͯ-ٰٟـ]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[’‘`]/g,"'");
+const IDX=[];
+UNITS.forEach((x,i)=>{
+  if(x.t==='pengantar')IDX.push([i,'pengantar biografi istilah '+strip(BUKU.pengantar)+' '+strip(BUKU.istilah)]);
+  else if(x.t==='b'){const b=BAB[x.bi];IDX.push([i,'Bab '+b.bn+' '+b.ar+' '+(b.id||'')+' '+strip(b.intro)]);}
+  else{const k=BAB[x.bi].kh[x.ki],u=k.u[x.ui];IDX.push([i,[u.title||'',k.ar,(u.pt||[]).map(p=>strip(p.ar)+' '+strip(p.id)).join(' '),u.pt?'':(u.mt||''),...['ik','ex','cz','am','kr','nt','mh'].map(f=>strip(u[f]))].join(' ')]);}
+});
+const IDXN=IDX.map(r=>[r[0],r[1],NORM(r[1])]);
+const AR=/[؀-ۿ]/;
+let qt;$('q').addEventListener('input',e=>{clearTimeout(qt);qt=setTimeout(()=>search(e.target.value),160);});
+function search(v){
+  v=v.trim();const q=NORM(v);
+  if(q.length<1||(q.length<2&&!/^\d+$/.test(q))){toc.classList.remove('searching');hitsEl.innerHTML='';return;}
+  toc.classList.add('searching');let top='';
+  if(/^\d+$/.test(q)&&KNO[+q]!=null){const x=UNITS[KNO[+q]],k=BAB[x.bi].kh[x.ki],u=k.u[0];top+=`<a class="hit" href="#${u.id}" data-key="${u.id}"><b>Khuluq ${k.kn}${u.title?' · '+esc(u.title):''}</b><small class="ar" lang="ar">${esc(k.ar)}</small></a>`;}
+  const out=[];
+  if(q.length>=2)for(const [ui,txt,n] of IDXN){
+    const p=n.indexOf(q);if(p<0)continue;
+    let c=0,pos=p;while(pos>=0&&c<50){c++;pos=n.indexOf(q,pos+q.length);}
+    const a=Math.max(0,p-50),bb=Math.min(txt.length,p+q.length+70);
+    const snip=(a>0?'…':'')+esc(txt.slice(a,p))+'<mark>'+esc(txt.slice(p,p+q.length))+'</mark>'+esc(txt.slice(p+q.length,bb))+(bb<txt.length?'…':'');
+    const x=UNITS[ui];out.push({c,html:`<a class="hit" href="#${x.key}" data-key="${x.key}"><b>${esc(unitName(x))}</b><small${AR.test(v)?' class="ar" lang="ar"':''}>${snip}</small></a>`});
+  }
+  out.sort((a,b)=>b.c-a.c);
+  hitsEl.innerHTML=top+`<div class="hits-n">${out.length?out.length+' bahasan memuat kata ini'+(out.length>100?' (100 teratas)':''):(top?'':'Tidak ditemukan. Ketik tanpa harakat, misalnya "التواضع".')}</div>`+out.slice(0,100).map(o=>o.html).join('');
+}
+
+// ---------- keyboard & geser ----------
+document.addEventListener('keydown',e=>{if(/INPUT|TEXTAREA/.test(document.activeElement.tagName))return;if(e.key==='ArrowRight')go(cur+1);else if(e.key==='ArrowLeft')go(cur-1);else if(e.key==='Escape')closeNav();});
+let sx=0,sy=0,st=0,ok=false;
+document.addEventListener('touchstart',e=>{if(e.touches.length!==1||document.body.classList.contains('nav-open')||e.target.closest('.tbl,.nav,input,.viz')){ok=false;return;}sx=e.touches[0].clientX;sy=e.touches[0].clientY;st=Date.now();ok=true;},{passive:true});
+document.addEventListener('touchend',e=>{if(!ok)return;ok=false;const dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy,dt=Date.now()-st;if(Math.abs(dx)>80&&Math.abs(dx)>Math.abs(dy)*2&&dt<600)go(dx<0?cur+1:cur-1);},{passive:true});
+
+// ---------- kembali ke Maktabah ----------
+(function(){
+  let show=false;
+  try{if(window.parent!==window&&typeof window.parent.closeReader==='function')show=true;}catch(e){}
+  if(window.parent===window&&location.protocol==='file:')show=true;
+  const b=$('homeBtn');b.hidden=!show;
+  b.onclick=e=>{e.preventDefault();try{if(window.parent!==window&&typeof window.parent.closeReader==='function'){window.parent.closeReader();return;}}catch(err){}location.href='index.html';};
+})();
+
+function fromHash(){const h=decodeURIComponent((location.hash||'').slice(1));return h in KEYIDX?KEYIDX[h]:-1;}
+let start=fromHash();
+if(start<0){const p=store.get(SK+'pos');start=(p&&p in KEYIDX)?KEYIDX[p]:0;}
+render(start,false);
+window.addEventListener('hashchange',()=>{const i=fromHash();if(i>=0&&i!==cur)render(i,false);});
+})();
+</script>
+</body></html>
