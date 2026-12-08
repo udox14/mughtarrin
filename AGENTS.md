@@ -14,7 +14,7 @@ Wajib dibaca di awal sesi: `PANDUAN.md`, `PROGRES.md`, `SVG.md` (bila akan mengg
 ## 2. Matan
 - `pt` = potongan `{"ar","id"}` berpasangan. **Gabungan `ar` tanpa harakat = matan `data.json` persis** (huruf & tanda baca tidak boleh berubah satu pun, tidak boleh terlewat/dobel). Harakat **lengkap**.
 - Terjemah utuh dan setia, tidak diringkas. Isi kitab tidak dikurangi.
-- Salah ketik/pemecahan di sumber → catat di `PROGRES.md` → *Catatan Sumber*; jangan ubah `data.json`.
+- **Salah cetak yang jelas wajib dikoreksi** lewat `sumber/koreksi/<agen>.json` (`id`, `salah`, `benar`, `alasan`), lalu `pt` ditulis dengan teks yang benar (PANDUAN §2). Yang tidak pasti → bahas di `kr`, jangan diubah. Jangan pernah mengubah `data.json`; salah pemecahan unit dicatat di `PROGRES.md` → *Catatan Sumber*.
 
 ## 3. Isi
 - Satu khuluq dikerjakan utuh oleh satu agen. `ik` hanya di bagian pertama; `nt` & `mh` wajib di bagian terakhir.
@@ -23,7 +23,7 @@ Wajib dibaca di awal sesi: `PANDUAN.md`, `PROGRES.md`, `SVG.md` (bila akan mengg
 - Bahasa Indonesia hangat & baku; tanpa jargon Barat; tanpa kata internal (`unit`, `k12b`, `halaman ini`); **Al-Qur'an**, **taubat**.
 
 ## 4. Kerja Paralel
-- Agen hanya menyentuh berkas unit paketnya + `syarah/tokoh-tambahan/<agen>.json` + `status/<agen>.json`.
+- Agen hanya menyentuh berkas unit paketnya + `syarah/tokoh-tambahan/<agen>.json` + `sumber/koreksi/<agen>.json` + `status/<agen>.json`.
 - Tokoh: `<b class="tkh" data-t="Kunci">` pada penyebutan pertama per bahasan; entri lengkap (`ar`, `w`, `ket` ≥ 350, `kt` ≥ 40). Tokoh baru → `tokoh-tambahan/<agen>.json` sendiri. **Jangan** menjalankan `gabung.py` saat kerja paralel.
 - Dilarang: menunggu agen lain, mengedit `PROGRES.md` bersamaan (orkestrator saja), uji render SVG saat menulis (itu tugas audit akhir).
 

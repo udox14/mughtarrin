@@ -200,6 +200,7 @@ function render(i,push){
     let mt;
     if(u.pt&&u.pt.length){
       mt=`<div class="pairs">${u.pt.map(p=>`<div class="pair"><div class="pair-ar matan" lang="ar" dir="rtl"><p>${p.ar}</p></div><div class="pair-tr prose tr"><p>${p.id}</p></div></div>`).join('')}</div>`;
+      if(u.kx&&u.kx.length)mt+=`<div class="kx-note"><b>Koreksi salah cetak</b>${u.kx.map(k=>`<span class="kx"><bdi lang="ar">${esc(k[1])}</bdi><small>tercetak <bdi lang="ar">${esc(k[0])}</bdi></small></span>`).join('')}</div>`;
     }else{
       mt=`<p class="belum">Syarah bahasan ini belum ditulis; berikut matannya.</p><div class="matan"><p class="mtraw" lang="ar" dir="rtl">${esc(u.mt||'')}</p></div>`;
     }

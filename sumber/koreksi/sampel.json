@@ -1,0 +1,8 @@
+[
+ {"id": "m1", "salah": "بنافيها", "benar": "بنا فيها", "alasan": "dua kata tergabung karena salah cetak: bina fiha (meneladani kami di dalamnya)"},
+ {"id": "m1", "salah": "وبياثا", "benar": "وبيانا", "alasan": "huruf nun tertukar tsa; yang dimaksud wa bayanan (dan untuk menjelaskan)"},
+ {"id": "k6a", "salah": "في الخبر", "benar": "في الخير", "alasan": "titik ya tertukar ba; konteksnya kesamaan lahir-batin dalam kebaikan (al-khair)"},
+ {"id": "k6a", "salah": "لأكر", "benar": "لأكره", "alasan": "huruf ha di akhir hilang; maknanya la-akrahu, sungguh aku benci"},
+ {"id": "k6a", "salah": "بعد الواحد", "benar": "عبد الواحد", "alasan": "huruf 'ain dan ba tertukar; yang dimaksud 'Abdul Wahid bin Zaid, murid al-Hasan al-Bashri"},
+ {"id": "k6a", "salah": "إلى وجدت", "benar": "إلا وجدت", "alasan": "ilaa (hingga) seharusnya illaa (melainkan), sesuai susunan ma ... illa"}
+]

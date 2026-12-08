@@ -19,7 +19,20 @@ Sikap proyek:
 
 - **Utama**: edisi digital Maktabah Ahl al-Bayt (ablibrary.net, kitab no. 9659; tahqiq Ahmad 'Abdurrahim as-Sayih), diunduh dengan `sumber/ambil_ablibrary.py` → `sumber/ablibrary.txt`. Catatan kaki pentahqiq **dibuang**; hanya matan Sya'rani yang dipakai (pengarang wafat 973 H, matan domain publik).
 - **Cadangan/pembanding**: OCR OpenITI `0973CabdWahhabShacrani.Tanbih.Kraken21040812-ara1` (`sumber/openiti-ocr.txt`), belum dikoreksi dan banyak salah huruf. **Hanya untuk mengecek kata yang meragukan**, tidak boleh jadi dasar matan.
-- `data.json` dibuat oleh `sumber/parse.py` dan **tidak boleh diubah dengan tangan**. Bila ada salah pemecahan atau salah ketik di sumber, catat di `PROGRES.md` → *Catatan Sumber* untuk diperbaiki di `parse.py`.
+- `data.json` dibuat oleh `sumber/parse.py`, sama persis dengan sumber, dan **tidak boleh diubah dengan tangan**. Salah pemecahan unit dicatat di `PROGRES.md` → *Catatan Sumber* untuk diperbaiki di `parse.py`.
+
+### Koreksi salah cetak (seperti kerja pentahqiq)
+Salah cetak yang **jelas** di matan **dikoreksi**, bukan dibiarkan. Caranya:
+1. Tulis koreksinya di berkas milik agen sendiri, `sumber/koreksi/<agen>.json` (daftar JSON):
+   ```json
+   [{"id": "k6a", "salah": "لأكر", "benar": "لأكره", "alasan": "huruf ha di akhir hilang; maknanya la-akrahu, sungguh aku benci"}]
+   ```
+   `salah` harus muncul **tepat sekali** di matan unit itu (tambahkan kata sekitarnya bila perlu), tanpa harakat.
+2. Tulis `pt` dengan teks yang **sudah benar**. `cek_mutu.py` membandingkan `pt` dengan matan yang sudah dikoreksi.
+3. Pembaca otomatis melihat catatan "Koreksi salah cetak" di bawah matan (kata yang benar + tulisan cetakannya dicoret).
+
+Yang boleh dikoreksi: huruf hilang/berlebih/tertukar, titik tertukar, kata tergabung atau terpisah, angka tahun yang mustahil (mis. 761 H untuk pengarang yang wafat 973 H). Paling banyak ±4 huruf per koreksi.
+Yang **tidak** dikoreksi: i'rab/gaya bahasa pengarang yang masih bisa dibaca benar, nama tokoh yang **tidak pasti** salahnya (cukup dibahas di Catatan Kritis), dan perbedaan lafaz dengan riwayat di kitab lain (sebutkan di Catatan Kritis, bukan diubah).
 
 ## 3. Struktur Kitab & Id
 
@@ -61,7 +74,7 @@ Jilid (`jilid.json`, ≤ 10 MB per berkas): **Jilid 1** = Muqaddimah + Bab 1–2
 | Field | Tampil sebagai | Aturan |
 |---|---|---|
 | `title` | Judul bahasan | 2–10 kata, menggambarkan isi **bagian ini** (bukan judul khuluq diulang) |
-| `pt` | **Matan & Terjemah** berpasangan | Daftar potongan `{"ar","id"}`. **Gabungan semua `ar` (tanpa harakat & tag) harus sama persis dengan matan** di `data.json`: tidak boleh ada huruf/tanda baca yang berubah, terlewat, atau dobel. Potongan ±1–3 kalimat (maks. 70 kata), dipotong di batas makna. **Harakat lengkap** (bukan Opsi B). Tag yang boleh di `ar`: `<span class="hd">` untuk sabda Nabi, `<span class="qw">` untuk kalam tokoh, `<b class="tkh" data-t="…">` untuk nama tokoh. Terjemah `id` utuh, natural, setia; tidak meringkas |
+| `pt` | **Matan & Terjemah** berpasangan | Daftar potongan `{"ar","id"}`. **Gabungan semua `ar` (tanpa harakat & tag) harus sama persis dengan matan** di `data.json` setelah koreksi salah cetak (§2): tidak boleh ada huruf/tanda baca lain yang berubah, terlewat, atau dobel. Potongan ±1–3 kalimat (maks. 70 kata), dipotong di batas makna. **Harakat lengkap** (bukan Opsi B). Tag yang boleh di `ar`: `<span class="hd">` untuk sabda Nabi, `<span class="qw">` untuk kalam tokoh, `<b class="tkh" data-t="…">` untuk nama tokoh. Terjemah `id` utuh, natural, setia; tidak meringkas |
 | `ik` | **Inti Khuluq** | **Hanya di bagian pertama** (atau satu-satunya bagian) khuluq. ≥ 450 huruf: apa akhlak ini, mengapa salaf memegangnya, peta isi khuluq (bila dipecah: bagian 1 membahas…, bagian 2…) |
 | `mf` + `mfn` | Kosakata | Tabel `Lafaz \| Arti \| Keterangan` tanpa `<thead>`/`<tbody>`; lafaz dalam `<span class="lf">`; utamakan istilah tasawuf dan kata sulit. Jumlah baris mengikuti panjang matan (min. 3–8, maks. 16) |
 | `ex` | Penjelasan | `<h4>N. …</h4>` bernomor (min. 2–4 sesuai panjang matan). Makna global, bedah ungkapan kunci, siapa tokoh yang dikutip dan mengapa ucapannya penting, ayat/hadits penguat yang shahih, hubungan dengan khuluq lain (sebut "khuluq ke-12", bukan id) |
@@ -116,7 +129,7 @@ Opsional, maks. **1 per khuluq**, dibuat sekali jalan dengan menyalin kerangka `
 
 ### Tahap 1 — fan-out per jilid
 1. Orkestrator: `python3 ambil.py --bagi J N` (N = jumlah agen, mis. 10–16) → `paket/jilid-J.json`. Khuluq utuh per paket, beban seimbang.
-2. Tiap agen menerima satu paket dan **hanya menyentuh**: berkas unit paketnya, `syarah/tokoh-tambahan/<agen>.json`, dan `status/<agen>.json`.
+2. Tiap agen menerima satu paket dan **hanya menyentuh**: berkas unit paketnya, `syarah/tokoh-tambahan/<agen>.json`, `sumber/koreksi/<agen>.json`, dan `status/<agen>.json`.
 3. Untuk tiap khuluq di paketnya, berurutan: `python3 ambil.py kN` (baca seluruh khuluq) → tulis tiap bagian → **`python3 cek_mutu.py <id>` sampai `TOTAL ISSUES: 0`** (cek mandiri, langsung diperbaiki) → setelah semua bagian: `python3 cek_mutu.py kN` = 0 → perbarui `status/<agen>.json` (`{"selesai": [...], "catatan": "…"}`) → lanjut khuluq berikutnya.
 4. **Tidak ada** gerbang review per unit, tidak ada berkas progres bersama yang diedit ramai-ramai, tidak ada menunggu tokoh digabung, tidak ada uji render SVG. Bila satu agen macet, agen lain tetap jalan; paketnya dilempar ulang.
 5. Orkestrator boleh commit & push berkala (mis. tiap 20–30 menit) **tanpa menghentikan agen**.

@@ -701,6 +701,12 @@ body.hide-sn .matan .sn{display:none}
 .hide-ar .pair-tr{padding:0;border-top:0;background:transparent}
 .hide-ar .pair+.pair .pair-tr{margin-top:.9em}
 .hide-ar.hide-tr .p-mttr{display:none}
+.kx-note{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:10px 2px 0;font-family:var(--f-ui);font-size:12px;color:var(--ink-3)}
+.kx-note>b{font-weight:600;margin-right:2px}
+.kx{display:inline-flex;align-items:baseline;gap:6px;padding:2px 10px;border:1px solid var(--line);border-radius:999px;background:var(--surface)}
+.kx bdi{font-family:var(--f-ar);font-size:1.45em;line-height:1.5;color:var(--ink)}
+.kx small{font-size:11px;color:var(--ink-3)}
+.kx small bdi{font-size:1.25em;color:var(--ink-3);text-decoration:line-through;text-decoration-color:var(--bad)}
 .matan .hd{color:var(--accent);font-weight:700}
 .matan .qw{color:var(--q)}
 .mtraw{white-space:pre-line;font-family:var(--f-ar);font-size:calc(1.6rem * var(--scale));line-height:2.05;direction:rtl;text-align:right;margin:0}

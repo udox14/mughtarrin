@@ -159,3 +159,26 @@ def tokoh_warisan():
         f = P('sumber', 'tokoh-warisan.json')
         _W = json.load(open(f, encoding='utf-8')) if os.path.exists(f) else {}
     return _W
+
+
+# ------------------------------------------------------------------ koreksi salah cetak (sumber/koreksi/*.json)
+def koreksi():
+    """{uid: [ {salah, benar, alasan, _f}, ... ]} dari semua berkas sumber/koreksi/*.json (tiap agen punya berkas sendiri)."""
+    K = {}
+    for f in sorted(glob.glob(P('sumber', 'koreksi', '*.json'))):
+        try:
+            for e in json.load(open(f, encoding='utf-8')):
+                e = dict(e); e['_f'] = os.path.basename(f)
+                K.setdefault(e.get('id'), []).append(e)
+        except Exception:
+            pass
+    return K
+
+def mt_benar(u, K=None):
+    """Matan unit setelah koreksi salah cetak diterapkan (data.json sendiri tidak pernah diubah)."""
+    K = koreksi() if K is None else K
+    t = u['mt']
+    for e in K.get(u['id'], []):
+        if e.get('salah') and t.count(e['salah']) == 1:
+            t = t.replace(e['salah'], e.get('benar', ''))
+    return t

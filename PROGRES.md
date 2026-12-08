@@ -2,7 +2,7 @@
 
 ## Ringkasan Otomatis
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-12-08 17:12 WIB · sumber: ablibrary_
+_Diperbarui build.py, 2026-12-08 17:15 WIB · sumber: ablibrary_
 
 - **Total: 3 / 269 unit** · buku.json: ✓ · tokoh: 27
 - Bab 0: 1 / 7 unit · bab.json ✓
@@ -57,6 +57,11 @@ Status per agen:
     - `sumber/ambil_ablibrary.py`: perbaiki deteksi halaman valid (`itemProp="articleBody"` + angka Arab/Persia) dan `isi_halaman()` agar mengekstrak murni isi `itemProp="articleBody"` (tanpa header metadata/navigasi), membaca nomor halaman cetak dari `<meta itemProp="headline">`, serta memisahkan `<section data-abl-content="footnote">` dengan garis `-----`.
     - `sumber/parse.py`: lewati sampul & pengantar pentahqiq sebelum `### مقدمة المؤلف` (tetap menyertakan basmalah hlm cetak 3) dan berhenti sebelum `### فهرس`; buang subjudul editorial `### ...` non-bab; gabung paragraf terpotong di batas halaman; bersihkan penanda rujukan `« N »` dan nomor ayat editorial `( N )`; kenali pembuka khuluq bertanda kurung `( ومن أخلاقهم ... )`, `( أخذ علينا العهود في أخلاقهم )`, serta khuluq pertama Bab 1 (*ملازمة الكتاب والسنة*); cegah pemecahan unit tepat setelah paragraf berakhiran titik dua (`:`).
 - OCR OpenITI (cadangan lama): parse lama hanya menemukan ±89 khuluq dengan banyak salah OCR & catatan kaki ikut masuk. **Tidak dipakai** untuk menulis syarah (hanya pembanding kata meragukan).
+
+## Koreksi Naskah
+- Keputusan Udox (2026-12-08): salah cetak yang jelas **dikoreksi** di matan (lapisan `sumber/koreksi/*.json`; `data.json` tetap sama dengan sumber), ditampilkan ke pembaca sebagai catatan "Koreksi salah cetak".
+- Sampel: 6 koreksi di `sumber/koreksi/sampel.json` (m1: 2, k6a: 4).
+- Untuk agen `k148d`: tahun penulisan di kolofon tercetak 761 H; koreksi menjadi 961 H (pengarang wafat 973 H).
 
 ## Catatan Kalibrasi Ambang
 - (diisi bila Udox mengizinkan perubahan `AMBANG`)

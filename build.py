@@ -19,12 +19,17 @@ def jload(f, errors):
         return None
 
 
+KOREKSI = {}
+
+
 def merge(J):
     errors, done = [], []
     U = {u['id']: u for b in J['BAB'] for k in b['kh'] for u in k['u']}
     BB = {b['bn']: b for b in J['BAB']}
     BK = jload(alat.P('syarah', 'buku.json'), errors) if os.path.exists(alat.P('syarah', 'buku.json')) else {}
     TK = alat.tokoh()
+    global KOREKSI
+    KOREKSI = alat.koreksi()
     for d in sorted(glob.glob(alat.P('syarah', '[0-9][0-9][0-9]'))):
         bn = int(os.path.basename(d))
         for f in sorted(glob.glob(os.path.join(d, '*.json'))):
@@ -58,6 +63,9 @@ def merge(J):
             for fk, v in S.items():
                 if fk not in ('id', 'catatan'):
                     U[uid][fk] = v
+            kx = [[e['salah'], e['benar']] for e in KOREKSI.get(uid, []) if U[uid]['mt'].count(e['salah']) == 1]
+            if kx:
+                U[uid]['kx'] = kx
             done.append(uid)
     return errors, done, BK or {}, TK
 

@@ -244,15 +244,37 @@ def check_pt(S, u, issues, uid, A):
         ar_all.append(x['ar'])
         id_len += alat.text_len(x['id'])
         check_prosa(x['id'], issues, f'{uid}.pt[{i}].id', alat.tokoh())
-    asli = alat.tanpa_harakat(u['mt'])
+    asli = alat.tanpa_harakat(alat.mt_benar(u))
     baru = alat.tanpa_harakat(' '.join(ar_all))
     if asli != baru:
         a, b = asli.split(), baru.split()
         j = next((i for i in range(min(len(a), len(b))) if a[i] != b[i]), min(len(a), len(b)))
-        issues.append(f'{uid}.pt [MATAN] gabungan potongan ≠ matan asli (huruf/tanda baca berubah, terpotong, atau dobel). '
+        issues.append(f'{uid}.pt [MATAN] gabungan potongan ≠ matan (setelah koreksi sumber/koreksi/) — huruf/tanda baca berubah, terpotong, atau dobel. '
                       f'Beda mulai kata ke-{j + 1}: asli «{" ".join(a[j:j + 6])}» · tulisan «{" ".join(b[j:j + 6])}»')
     if id_len < A['tr'] * len(asli):
         issues.append(f'{uid}.pt: terjemah terlalu pendek ({id_len} huruf < {A["tr"]:.1f} × {len(asli)} huruf matan); terjemahkan utuh')
+
+
+def check_koreksi(uid, u, issues):
+    """Koreksi salah cetak hanya untuk kesalahan yang JELAS (huruf hilang/tertukar, kata tergabung/terpisah)."""
+    for e in alat.koreksi().get(uid, []):
+        p = f'{uid} [KOREKSI {e["_f"]}]'
+        if set(e) - {'id', 'salah', 'benar', 'alasan', '_f'}:
+            issues.append(f'{p} field hanya id, salah, benar, alasan')
+        s, b = e.get('salah', ''), e.get('benar', '')
+        if not s or not b or s == b:
+            issues.append(f'{p} "salah" dan "benar" wajib diisi dan berbeda'); continue
+        n = u['mt'].count(s)
+        if n != 1:
+            issues.append(f'{p} "{s}" muncul {n}× di matan; tambahkan kata sekitarnya agar unik'); continue
+        if alat.DIAC.search(s + b):
+            issues.append(f'{p} tulis tanpa harakat')
+        a1, b1 = alat.tanpa_harakat(s), alat.tanpa_harakat(b)
+        beda = sum(1 for x in __import__('difflib').ndiff(a1, b1) if x[0] in '+-')
+        if beda > 4:
+            issues.append(f'{p} perubahan terlalu besar ({beda} huruf) — koreksi hanya untuk salah cetak yang jelas')
+        if alat.text_len(e.get('alasan', '')) < 15:
+            issues.append(f'{p} "alasan" wajib (≥ 15 huruf), mis. "huruf ha hilang; maknanya \'aku benci\'"')
 
 
 def svg_count(S):
@@ -284,6 +306,7 @@ def check_unit(uid, T):
         issues.append(f'{uid}: "id" harus "{uid}"')
     if not S.get('title') or not (2 <= len(S['title'].split()) <= 10):
         issues.append(f'{uid}: title wajib 2–10 kata')
+    check_koreksi(uid, u, issues)
     check_pt(S, u, issues, uid, A)
     for fk in PROSA:
         if S.get(fk):
