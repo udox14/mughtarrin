@@ -1,7 +1,38 @@
 [
- {"id": "k109b", "salah": "ويصير علك بعد ذلك", "benar": "ويصير عليك بعد ذلك", "alasan": "huruf ya hilang karena salah cetak; maknanya 'alaika (atas dirimu), yakni tanggung jawab berbalik menimpa dirimu"},
- {"id": "k109c", "salah": "يحبه لم حصل له", "benar": "يحبه لما حصل له", "alasan": "huruf alif hilang karena salah cetak; maknanya lima hashala lahu (karena pahala yang diperolehnya)"},
- {"id": "k135a", "salah": "يطالع عما قبل الصلاة", "benar": "يطالع علما قبل الصلاة", "alasan": "huruf lam hilang karena salah cetak; dikuatkan naskah pembanding (يطالع علما), maknanya menelaah ilmu sebelum shalat"},
- {"id": "k135a", "salah": "تعالى رجل يصلي", "benar": "تعالى رجلا يصلي", "alasan": "alif tanwin nashab hilang karena salah cetak; posisinya maf'ul bih bagi fi'il ra'a (melihat seorang laki-laki shalat)"},
- {"id": "k135b", "salah": "تعالى أخر من أدركته", "benar": "تعالى آخر من أدركته", "alasan": "tanda maddah pada alif hilang karena salah cetak; maknanya akhiru man adraktuhu (orang terakhir yang sempat kujumpai)"}
+ {
+  "id": "k109b",
+  "salah": "ويصير علك بعد ذلك",
+  "benar": "ويصير عليك بعد ذلك",
+  "alasan": "huruf ya hilang karena salah cetak; maknanya 'alaika (atas dirimu), yakni tanggung jawab berbalik menimpa dirimu"
+ },
+ {
+  "id": "k109c",
+  "salah": "يحبه لم حصل له",
+  "benar": "يحبه لما حصل له",
+  "alasan": "huruf alif hilang karena salah cetak; maknanya lima hashala lahu (karena pahala yang diperolehnya)"
+ },
+ {
+  "id": "k135a",
+  "salah": "يطالع عما قبل الصلاة",
+  "benar": "يطالع علما قبل الصلاة",
+  "alasan": "huruf lam hilang karena salah cetak; dikuatkan naskah pembanding (يطالع علما), maknanya menelaah ilmu sebelum shalat"
+ },
+ {
+  "id": "k135a",
+  "salah": "تعالى رجل يصلي",
+  "benar": "تعالى رجلا يصلي",
+  "alasan": "alif tanwin nashab hilang karena salah cetak; posisinya maf'ul bih bagi fi'il ra'a (melihat seorang laki-laki shalat)"
+ },
+ {
+  "id": "k135b",
+  "salah": "تعالى أخر من أدركته",
+  "benar": "تعالى آخر من أدركته",
+  "alasan": "tanda maddah pada alif hilang karena salah cetak; maknanya akhiru man adraktuhu (orang terakhir yang sempat kujumpai)"
+ },
+ {
+  "id": "k109d",
+  "salah": "فأعرض يا أخي",
+  "benar": "فاعرض يا أخي",
+  "alasan": "hamzah washl pada fi'il amr fa'ridh (hadapkanlah) tercetak hamzah qatha' sehingga rawan terbaca fa-a'ridh (berpalinglah)"
+ }
 ]

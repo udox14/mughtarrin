@@ -1,11 +1,68 @@
 [
- {"id": "k93", "salah": "بذلك من أعمال آخرته", "benar": "بذلك عن أعمال آخرته", "alasan": "huruf 'ain tertukar mim; kata kerja isytaghala berpasangan dengan huruf jar 'an (tersibukkan dari amal akhiratnya), dan demikian pula pada cetakan lain"},
- {"id": "k119b", "salah": "إن قبله منك فأن حر", "benar": "إن قبله منك فأنت حر", "alasan": "huruf ta pada kata anta hilang karena salah cetak; maknanya maka engkau merdeka, sesuai cetakan lain"},
- {"id": "k119b", "salah": "فإن في رقي", "benar": "فإن فيه رقي", "alasan": "huruf ha pada kata fihi hilang karena salah cetak; berpasangan dengan kalimat sebelumnya in kana fihi 'itquka (jika di dalamnya ada kemerdekaanmu, maka di dalamnya ada perbudakanku)"},
- {"id": "k140a", "salah": "فهو مشتوم عليك", "benar": "فهو مشئوم عليك", "alasan": "titik ta tertukar hamzah; maknanya membawa kesialan bagimu (masy'um 'alaika), sesuai ucapan masyhur Abu Sulaiman ad-Darani dan cetakan lain"},
- {"id": "k140c", "salah": "ألا تغسل قيمصك", "benar": "ألا تغسل قميصك", "alasan": "huruf mim dan ya tertukar posisi karena salah cetak; maknanya qamishaka (gamismu), sesuai cetakan lain"},
- {"id": "k140c", "salah": "وأما اختيار آدم", "benar": "وأما اختبار آدم", "alasan": "titik ba tertukar ya; konteksnya melanjutkan pembahasan al-ikhtibar (ujian) yang baru disebut pada kalimat sebelumnya, sesuai cetakan lain"},
- {"id": "k140c", "salah": "ومن أنطقهم بالحكمة", "benar": "ومن نطقهم بالحكمة", "alasan": "huruf alif berlebih di awal kata karena salah cetak; maknanya wa min nuthqihim bil-hikmah (di antara ucapan hikmah mereka), sesuai susunan kalimat dan cetakan lain"},
- {"id": "k140d", "salah": "ومحبها ما شطتها", "benar": "ومحبها ماشطتها", "alasan": "satu kata terpisah karena salah cetak; maknanya masyithatuha (tukang rias pengantinnya), sesuai cetakan lain"},
- {"id": "k140e", "salah": "عقبة كنودا", "benar": "عقبة كئودا", "alasan": "huruf hamzah tertukar nun karena salah cetak; lafaz masyhur dalam bahasa Arab dan hadits adalah 'aqabatan ka'udan (tanjakan yang curam lagi berat)"}
+ {
+  "id": "k93",
+  "salah": "بذلك من أعمال آخرته",
+  "benar": "بذلك عن أعمال آخرته",
+  "alasan": "huruf 'ain tertukar mim; kata kerja isytaghala berpasangan dengan huruf jar 'an (tersibukkan dari amal akhiratnya), dan demikian pula pada cetakan lain"
+ },
+ {
+  "id": "k119b",
+  "salah": "إن قبله منك فأن حر",
+  "benar": "إن قبله منك فأنت حر",
+  "alasan": "huruf ta pada kata anta hilang karena salah cetak; maknanya maka engkau merdeka, sesuai cetakan lain"
+ },
+ {
+  "id": "k119b",
+  "salah": "فإن في رقي",
+  "benar": "فإن فيه رقي",
+  "alasan": "huruf ha pada kata fihi hilang karena salah cetak; berpasangan dengan kalimat sebelumnya in kana fihi 'itquka (jika di dalamnya ada kemerdekaanmu, maka di dalamnya ada perbudakanku)"
+ },
+ {
+  "id": "k140a",
+  "salah": "فهو مشتوم عليك",
+  "benar": "فهو مشئوم عليك",
+  "alasan": "titik ta tertukar hamzah; maknanya membawa kesialan bagimu (masy'um 'alaika), sesuai ucapan masyhur Abu Sulaiman ad-Darani dan cetakan lain"
+ },
+ {
+  "id": "k140c",
+  "salah": "ألا تغسل قيمصك",
+  "benar": "ألا تغسل قميصك",
+  "alasan": "huruf mim dan ya tertukar posisi karena salah cetak; maknanya qamishaka (gamismu), sesuai cetakan lain"
+ },
+ {
+  "id": "k140c",
+  "salah": "وأما اختيار آدم",
+  "benar": "وأما اختبار آدم",
+  "alasan": "titik ba tertukar ya; konteksnya melanjutkan pembahasan al-ikhtibar (ujian) yang baru disebut pada kalimat sebelumnya, sesuai cetakan lain"
+ },
+ {
+  "id": "k140c",
+  "salah": "ومن أنطقهم بالحكمة",
+  "benar": "ومن نطقهم بالحكمة",
+  "alasan": "huruf alif berlebih di awal kata karena salah cetak; maknanya wa min nuthqihim bil-hikmah (di antara ucapan hikmah mereka), sesuai susunan kalimat dan cetakan lain"
+ },
+ {
+  "id": "k140d",
+  "salah": "ومحبها ما شطتها",
+  "benar": "ومحبها ماشطتها",
+  "alasan": "satu kata terpisah karena salah cetak; maknanya masyithatuha (tukang rias pengantinnya), sesuai cetakan lain"
+ },
+ {
+  "id": "k140e",
+  "salah": "عقبة كنودا",
+  "benar": "عقبة كئودا",
+  "alasan": "huruf hamzah tertukar nun karena salah cetak; lafaz masyhur dalam bahasa Arab dan hadits adalah 'aqabatan ka'udan (tanjakan yang curam lagi berat)"
+ },
+ {
+  "id": "k140d",
+  "salah": "بعث محمد",
+  "benar": "بعث محمدا",
+  "alasan": "alif tanwin nashab pada maf'ul bih Muhammadan hilang di cetakan"
+ },
+ {
+  "id": "k140d",
+  "salah": "فيأت في طلبك",
+  "benar": "فيأتي في طلبك",
+  "alasan": "huruf ya' hilang pada fi'il mudhari' manshub dengan fa' sababiyyah (selaras dengan fa-ya'khudzaka)"
+ }
 ]

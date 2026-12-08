@@ -70,5 +70,11 @@
   "salah": "فكم من هذه العنبة",
   "benar": "فكم في هذه العنبة",
   "alasan": "huruf jar fi tercetak keliru menjadi min akibat pengulangan kata min sesudahnya; sesuai makna dan edisi pembanding (fa kam fi hadzihil-'inabah min mitsqali dzarrah)"
+ },
+ {
+  "id": "k115a",
+  "salah": "ألحقني إلى منزلي",
+  "benar": "الحقني إلى منزلي",
+  "alasan": "hamzah washl pada fi'il amr tsulatsi ilhaqni (susullah aku) tercetak hamzah qatha' sehingga rawan terbaca wazan af'ala"
  }
 ]

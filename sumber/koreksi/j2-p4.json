@@ -1,16 +1,86 @@
 [
- {"id": "k96", "salah": "إلا أن علم أن", "benar": "إلا إن علم أن", "alasan": "hamzah bawah tertukar atas; huruf syarat in sebelum fi'il madhi 'alima, selaras dengan illa in 'alima pada awal khuluq"},
- {"id": "k102a", "salah": "فلا تنفذ نعم", "benar": "فلا تنفد نعم", "alasan": "titik dzal berlebih pada dal; makna habis/putus adalah nafida-yanfadu (dengan dal, seperti QS. an-Nahl: 96), bukan nafadza (menembus)"},
- {"id": "k147a", "salah": "فسل عن ذلك", "benar": "فسئل عن ذلك", "alasan": "huruf hamzah di atas ya hilang; bentuk majhul fa su'ila (lalu ia ditanya), seperti tertulis fasu'ila pada paragraf berikutnya"},
- {"id": "k147a", "salah": "هرم بن حبان", "benar": "هرم بن حيان", "alasan": "titik ba tertukar ya; nama tabi'in ahli zuhud yang masyhur dengan kisah awan di kuburnya adalah Harim bin Hayyan"},
- {"id": "k147a", "salah": "فلما وأريناه", "benar": "فلما واريناه", "alasan": "hamzah di atas alif berlebih; fi'il madhi waraina dari wara (menguburkan/menutup tanah), bukan wa'araina"},
- {"id": "k147a", "salah": "يوم أضع في قبري", "benar": "يوم أوضع في قبري", "alasan": "huruf wawu hilang; bentuk majhul yauma udha'u fi qabri (hari ketika aku diletakkan di kuburku)"},
- {"id": "k147b", "salah": "على قبل ولده", "benar": "على قبر ولده", "alasan": "huruf ra tertukar lam; konteksnya berdiri di atas kubur (qabr) putranya, bukan qabl"},
- {"id": "k147b", "salah": "أيام رحمها", "benar": "أيام رحمهما", "alasan": "huruf mim hilang pada dhamir mutsanna rahimahuma (untuk Malik bin Dinar dan Muhammad bin Yasar); dhamir mu'annats rahimaha mustahil di sini"},
- {"id": "k147b", "salah": "نفسه ان لا", "benar": "نفسه أن لا", "alasan": "hamzah di atas alif hilang pada huruf mashdariyyah an la"},
- {"id": "k147c", "salah": "أريق زينا اشتهاه", "benar": "أريق زيتا اشتهاه", "alasan": "titik ta tertukar nun; kata kerja uriqa (menumpahkan cairan) merujuk pada minyak (zaitan), sesuai kisah masyhur Wahb bin Munabbih"},
- {"id": "k147c", "salah": "طوبى من هدى", "benar": "طوبى لمن هدى", "alasan": "huruf lam jar hilang sebelum man; susunan yang sah dan sesuai lafaz hadits adalah thuba liman"},
- {"id": "k147d", "salah": "الربيع بن خيثم", "benar": "الربيع بن خثيم", "alasan": "huruf tsa dan ya tertukar; nama tabi'in besar Kufah murid Ibnu Mas'ud adalah ar-Rabi' bin Khutsaim"},
- {"id": "k147e", "salah": "إذا سبق العصاة", "benar": "إذا سيق العصاة", "alasan": "titik ba tertukar ya; bentuk majhul siqa (digiring ke neraka, seperti QS. az-Zumar: 71), bukan sabaqa (mendahului)"},
- {"id": "k147e", "salah": "عنما يقول", "benar": "عنهما يقول", "alasan": "huruf ha hilang pada dhamir mutsanna 'anhuma untuk 'Abdullah bin 'Abbas"}
+ {
+  "id": "k96",
+  "salah": "إلا أن علم أن",
+  "benar": "إلا إن علم أن",
+  "alasan": "hamzah bawah tertukar atas; huruf syarat in sebelum fi'il madhi 'alima, selaras dengan illa in 'alima pada awal khuluq"
+ },
+ {
+  "id": "k102a",
+  "salah": "فلا تنفذ نعم",
+  "benar": "فلا تنفد نعم",
+  "alasan": "titik dzal berlebih pada dal; makna habis/putus adalah nafida-yanfadu (dengan dal, seperti QS. an-Nahl: 96), bukan nafadza (menembus)"
+ },
+ {
+  "id": "k147a",
+  "salah": "فسل عن ذلك",
+  "benar": "فسئل عن ذلك",
+  "alasan": "huruf hamzah di atas ya hilang; bentuk majhul fa su'ila (lalu ia ditanya), seperti tertulis fasu'ila pada paragraf berikutnya"
+ },
+ {
+  "id": "k147a",
+  "salah": "هرم بن حبان",
+  "benar": "هرم بن حيان",
+  "alasan": "titik ba tertukar ya; nama tabi'in ahli zuhud yang masyhur dengan kisah awan di kuburnya adalah Harim bin Hayyan"
+ },
+ {
+  "id": "k147a",
+  "salah": "فلما وأريناه",
+  "benar": "فلما واريناه",
+  "alasan": "hamzah di atas alif berlebih; fi'il madhi waraina dari wara (menguburkan/menutup tanah), bukan wa'araina"
+ },
+ {
+  "id": "k147a",
+  "salah": "يوم أضع في قبري",
+  "benar": "يوم أوضع في قبري",
+  "alasan": "huruf wawu hilang; bentuk majhul yauma udha'u fi qabri (hari ketika aku diletakkan di kuburku)"
+ },
+ {
+  "id": "k147b",
+  "salah": "على قبل ولده",
+  "benar": "على قبر ولده",
+  "alasan": "huruf ra tertukar lam; konteksnya berdiri di atas kubur (qabr) putranya, bukan qabl"
+ },
+ {
+  "id": "k147b",
+  "salah": "أيام رحمها",
+  "benar": "أيام رحمهما",
+  "alasan": "huruf mim hilang pada dhamir mutsanna rahimahuma (untuk Malik bin Dinar dan Muhammad bin Yasar); dhamir mu'annats rahimaha mustahil di sini"
+ },
+ {
+  "id": "k147b",
+  "salah": "نفسه ان لا",
+  "benar": "نفسه أن لا",
+  "alasan": "hamzah di atas alif hilang pada huruf mashdariyyah an la"
+ },
+ {
+  "id": "k147c",
+  "salah": "أريق زينا اشتهاه",
+  "benar": "أريق زيتا اشتهاه",
+  "alasan": "titik ta tertukar nun; kata kerja uriqu (menumpahkan cairan) merujuk pada minyak (zaitan), sesuai kisah masyhur Wahb bin Munabbih"
+ },
+ {
+  "id": "k147c",
+  "salah": "طوبى من هدى",
+  "benar": "طوبى لمن هدى",
+  "alasan": "huruf lam jar hilang sebelum man; susunan yang sah dan sesuai lafaz hadits adalah thuba liman"
+ },
+ {
+  "id": "k147d",
+  "salah": "الربيع بن خيثم",
+  "benar": "الربيع بن خثيم",
+  "alasan": "huruf tsa dan ya tertukar; nama tabi'in besar Kufah murid Ibnu Mas'ud adalah ar-Rabi' bin Khutsaim"
+ },
+ {
+  "id": "k147e",
+  "salah": "إذا سبق العصاة",
+  "benar": "إذا سيق العصاة",
+  "alasan": "titik ba tertukar ya; bentuk majhul siqa (digiring ke neraka, seperti QS. az-Zumar: 71), bukan sabaqa (mendahului)"
+ },
+ {
+  "id": "k147e",
+  "salah": "عنما يقول",
+  "benar": "عنهما يقول",
+  "alasan": "huruf ha hilang pada dhamir mutsanna 'anhuma untuk 'Abdullah bin 'Abbas"
+ }
 ]

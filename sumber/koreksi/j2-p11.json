@@ -1,18 +1,98 @@
 [
- {"id": "k100", "salah": "من صر على", "benar": "من صبر على", "alasan": "huruf ba hilang; maknanya man shabara 'ala (orang yang bersabar atas gangguan manusia)"},
- {"id": "k100", "salah": "تشكو وضع ضرسك", "benar": "تشكو وجع ضرسك", "alasan": "huruf jim tertukar dhad; sebelumnya tertulis waja'a dhirsihi (sakit gerahamnya)"},
- {"id": "k100", "salah": "محمد بن الحنيفية", "benar": "محمد بن الحنفية", "alasan": "huruf ya berlebih; nama tabi'in putra 'Ali bin Abi Thalib adalah Muhammad bin al-Hanafiyyah"},
- {"id": "k105", "salah": "خمير الرأي من فطيره", "benar": "خمير الرأي خير من فطيره", "alasan": "kata khair (lebih baik) tertinggal; ungkapan masyhur Arab adalah khamir ar-ra'yi khairun min fathirihi (pendapat yang matang lebih baik daripada yang mentah)"},
- {"id": "k107a", "salah": "فرقد السنجي", "benar": "فرقد السبخي", "alasan": "titik dan huruf ba-kha tertukar nun-jim; nama tabi'in ahli zuhud Bashrah tersebut adalah Farqad as-Sabakhi"},
- {"id": "k107a", "salah": "ما حسد قط", "benar": "ما حسدت قط", "alasan": "huruf ta mutakallim hilang; kalimat selanjutnya memakai kata ganti orang pertama ('alayya), artinya aku tidak pernah mendengki"},
- {"id": "k107b", "salah": "أعتقني من ذلك", "benar": "أعفني من ذلك", "alasan": "huruf fa tertukar ta-qaf; ungkapan bakunya a'fini min dzalika (mohon bebaskan aku dari menjawab hal itu)"},
- {"id": "k130a", "salah": "وإذا كانت كتابا", "benar": "وإذا كتب كتابا", "alasan": "salah cetak kata kerja; maksudnya wa idza kataba kitaban (apabila ia menulis sebuah surat)"},
- {"id": "k130a", "salah": "اللهم إني أعوذ من شر نفسي", "benar": "اللهم إني أعوذ بك من شر نفسي", "alasan": "kata bika (kepada-Mu) tertinggal setelah fi'il a'udzu"},
- {"id": "k130a", "salah": "لما عرفه من دناءة أخلاقي", "benar": "لما أعرفه من دناءة أخلاقي", "alasan": "huruf hamzah mutakallim hilang; konteksnya orang pertama (akhlaqi), sehingga seharusnya lima a'rifuhu (karena apa yang aku ketahui)"},
- {"id": "k130a", "salah": "كله حسنا", "benar": "كله كان حسنا", "alasan": "kata kerja kana tertinggal sehingga kata hasanan manshub; seharusnya kulluhu kana hasanan"},
- {"id": "k130b", "salah": "أن يدعو له", "benar": "أن يدعوا له", "alasan": "alif fariqah jamak hilang; subjeknya jamak (a'wan al-wulah, para pembantu penguasa)"},
- {"id": "k130b", "salah": "إذا نراك تكثر", "benar": "إنا نراك تكثر", "alasan": "huruf nun tertukar dzal; maknanya inna naraka tuktsiru (sungguh kami melihatmu memperbanyak ibadah)"},
- {"id": "k130b", "salah": "أن يهلك", "benar": "أن يهلكك", "alasan": "dhamir objek kaf hilang; seharusnya an yuhlikaka Allahu (bahwa Allah membinasakanmu)"},
- {"id": "k130c", "salah": "العرش وو ", "benar": "العرش وو", "alasan": "spasi keliru memisahkan wawu athaf dari lafaz jalalah (وو الله → ووالله, wa wallahi)"},
- {"id": "k130c", "salah": "مع كثرتهم", "benar": "مع كثرتها", "alasan": "huruf ha-alif tertukar mim; kata gantinya kembali kepada a'malihim (jamak tak berakal), sejajar dengan ma'a qillatiha di kalimat sebelumnya"}
+ {
+  "id": "k100",
+  "salah": "من صر على",
+  "benar": "من صبر على",
+  "alasan": "huruf ba hilang; maknanya man shabara 'ala (orang yang bersabar atas gangguan manusia)"
+ },
+ {
+  "id": "k100",
+  "salah": "تشكو وضع ضرسك",
+  "benar": "تشكو وجع ضرسك",
+  "alasan": "huruf jim tertukar dhad; sebelumnya tertulis waja'a dhirsihi (sakit gerahamnya)"
+ },
+ {
+  "id": "k100",
+  "salah": "محمد بن الحنيفية",
+  "benar": "محمد بن الحنفية",
+  "alasan": "huruf ya berlebih; nama tabi'in putra 'Ali bin Abi Thalib adalah Muhammad bin al-Hanafiyyah"
+ },
+ {
+  "id": "k105",
+  "salah": "خمير الرأي من فطيره",
+  "benar": "خمير الرأي خير من فطيره",
+  "alasan": "kata khair (lebih baik) tertinggal; ungkapan masyhur Arab adalah khamir ar-ra'yi khairun min fathirihi (pendapat yang matang lebih baik daripada yang mentah)"
+ },
+ {
+  "id": "k107a",
+  "salah": "فرقد السنجي",
+  "benar": "فرقد السبخي",
+  "alasan": "titik dan huruf ba-kha tertukar nun-jim; nama tabi'in ahli zuhud Bashrah tersebut adalah Farqad as-Sabakhi"
+ },
+ {
+  "id": "k107a",
+  "salah": "ما حسد قط",
+  "benar": "ما حسدت قط",
+  "alasan": "huruf ta mutakallim hilang; kalimat selanjutnya memakai kata ganti orang pertama ('alayya), artinya aku tidak pernah mendengki"
+ },
+ {
+  "id": "k107b",
+  "salah": "أعتقني من ذلك",
+  "benar": "أعفني من ذلك",
+  "alasan": "huruf fa tertukar ta-qaf; ungkapan bakunya a'fini min dzalika (mohon bebaskan aku dari menjawab hal itu)"
+ },
+ {
+  "id": "k130a",
+  "salah": "وإذا كانت كتابا",
+  "benar": "وإذا كتب كتابا",
+  "alasan": "salah cetak kata kerja; maksudnya wa idza kataba kitaban (apabila ia menulis sebuah surat)"
+ },
+ {
+  "id": "k130a",
+  "salah": "اللهم إني أعوذ من شر نفسي",
+  "benar": "اللهم إني أعوذ بك من شر نفسي",
+  "alasan": "kata bika (kepada-Mu) tertinggal setelah fi'il a'udzu"
+ },
+ {
+  "id": "k130a",
+  "salah": "لما عرفه من دناءة أخلاقي",
+  "benar": "لما أعرفه من دناءة أخلاقي",
+  "alasan": "huruf hamzah mutakallim hilang; konteksnya orang pertama (akhlaqi), sehingga seharusnya lima a'rifuhu (karena apa yang aku ketahui)"
+ },
+ {
+  "id": "k130a",
+  "salah": "كله حسنا",
+  "benar": "كله كان حسنا",
+  "alasan": "kata kerja kana tertinggal sehingga kata hasanan manshub; seharusnya kulluhu kana hasanan"
+ },
+ {
+  "id": "k130b",
+  "salah": "أن يدعو له",
+  "benar": "أن يدعوا له",
+  "alasan": "alif fariqah jamak hilang; subjeknya jamak (a'wan al-wulah, para pembantu penguasa)"
+ },
+ {
+  "id": "k130b",
+  "salah": "إذا نراك تكثر",
+  "benar": "إنا نراك تكثر",
+  "alasan": "huruf nun tertukar dzal; maknanya inna naraka tuktsiru (sungguh kami melihatmu memperbanyak ibadah)"
+ },
+ {
+  "id": "k130b",
+  "salah": "أن يهلك",
+  "benar": "أن يهلكك",
+  "alasan": "dhamir objek kaf hilang; seharusnya an yuhlikaka Allahu (bahwa Allah membinasakanmu)"
+ },
+ {
+  "id": "k130c",
+  "salah": "العرش وو ال",
+  "benar": "العرش ووال",
+  "alasan": "spasi keliru memisahkan wawu athaf dari lafaz jalalah (وو الله → ووالله, wa wallahi)"
+ },
+ {
+  "id": "k130c",
+  "salah": "مع كثرتهم",
+  "benar": "مع كثرتها",
+  "alasan": "huruf ha-alif tertukar mim; kata gantinya kembali kepada a'malihim (jamak tak berakal), sejajar dengan ma'a qillatiha di kalimat sebelumnya"
+ }
 ]
