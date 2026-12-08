@@ -1,0 +1,16 @@
+[
+ {"id": "k89", "salah": "الربيع بن خيثم", "benar": "الربيع بن خثيم", "alasan": "huruf ya dan tsa tertukar; nama tabi'in masyhur Kufah adalah ar-Rabi' bin Khutsaim"},
+ {"id": "k125a", "salah": "يوم عبد", "benar": "يوم عيد", "alasan": "titik ba dan ya tertukar; maknanya yauma 'idin (hari raya), sebagaimana pada edisi cetak lainnya"},
+ {"id": "k125a", "salah": "من كثرة رؤية", "benar": "من كثرت رؤية", "alasan": "ta marbuthah tertukar ta maftuhah; kalimatnya man katsurat ru'yatun-nasi lahu (siapa yang terlalu sering dilihat manusia)"},
+ {"id": "k125a", "salah": "الربيع بن خيثم", "benar": "الربيع بن خثيم", "alasan": "huruf ya dan tsa tertukar; nama tabi'in masyhur Kufah adalah ar-Rabi' bin Khutsaim"},
+ {"id": "k125a", "salah": "فليؤده حقه", "benar": "فليؤد حقه", "alasan": "huruf ha berlebih; bentuk majzum yang benar adalah falyu'addi haqqahu (hendaklah ia menunaikan haknya)"},
+ {"id": "k125b", "salah": "بعد التفقة في", "benar": "بعد التفقه في", "alasan": "dua titik ta marbuthah pada huruf ha; maknanya at-tafaqquh (mendalami ilmu agama)"},
+ {"id": "k125d", "salah": "لا يعشر به", "benar": "لا يشعر به", "alasan": "huruf 'ain dan syin tertukar; maknanya la yasy'ura bihi ahadun (tidak seorang pun menyadarinya)"},
+ {"id": "k125d", "salah": "فافعل وو ", "benar": "فافعل وو", "alasan": "spasi keliru memisahkan wawu qasam dari lafaz Allah; seharusnya bersambung menjadi wa wallahi"},
+ {"id": "k137a", "salah": "إذا حضرة قلبه", "benar": "إذا حضر قلبه", "alasan": "huruf ta marbuthah berlebih pada fi'il hadhara; kalimat sebelumnya tertulis idza hadhara qalbuhu"},
+ {"id": "k137a", "salah": "يصلون صلاة المأمور", "benar": "يصلون الصلاة المأمور", "alasan": "alif-lam pada ash-shalah terlewat; sebagaimana edisi cetak lain: yushalluna ash-shalata al-ma'mura biha syar'an"},
+ {"id": "k137b", "salah": "يقلوا من ذلك", "benar": "يقلوا من ذكري", "alasan": "salah baca/cetak dari dzikri; konteks kalimat berikutnya menegaskan 'hingga ia diam dari menyebut-Ku (dzikri)'"},
+ {"id": "k137b", "salah": "محرما ساكت فقلت", "benar": "محرما ساكتا فقلت", "alasan": "alif tanwin manshub pada kata sakitan (sifat dari syabban muhriman) terlewat"},
+ {"id": "k137b", "salah": "فقلت له : لما لا تلبي", "benar": "فقلت له : لم لا تلبي", "alasan": "alif berlebih pada kata tanya lima (mengapa); seharusnya tanpa alif sebagaimana kaidah nahwu dan edisi cetak lain"},
+ {"id": "k137b", "salah": "إذا أن لبيت", "benar": "إذا أنا لبيت", "alasan": "huruf alif pada dhamir ana (aku) hilang karena salah cetak; seharusnya idza ana labbaitu"}
+]

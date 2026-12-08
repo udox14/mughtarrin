@@ -1,0 +1,14 @@
+[
+ {"id": "k94a", "salah": "الشام كان فيك", "benar": "الشام لو كان فيك", "alasan": "kata lau (seandainya) hilang karena salah cetak sehingga struktur kalimat syarat terputus; edisi pembanding menulis: lau kana fika khairun ma nafaka"},
+ {"id": "k94a", "salah": "فإن له آجالا", "benar": "فإن لها آجالا", "alasan": "huruf alif hilang; kata ganti kembali kepada awanikum (bejana-bejana, jamak taksir tak berakal) sehingga wajib berbentuk mu'annats laha, sesuai edisi pembanding"},
+ {"id": "k94b", "salah": "ابن المقنع", "benar": "ابن المقفع", "alasan": "huruf fa tertukar nun; yang dimaksud adalah sastrawan besar 'Abdullah bin al-Muqaffa' (w. 142 H) yang masyhur dengan ungkapan-ungkapan hikmah tersebut"},
+ {"id": "k128a", "salah": "حدودها وو ", "benar": "حدودها و", "alasan": "huruf waw ganda dan spasi salah cetak sebelum lafaz jalalah (وو اللّه → واللّه); edisi pembanding menulis wallahi"},
+ {"id": "k128a", "salah": "تعالى لا إقلاع", "benar": "تعالى بلا إقلاع", "alasan": "huruf ba pada bila hilang karena salah cetak; kutipan masyhur al-Fudhail dan edisi pembanding berbunyi bila iqla' (tanpa berhenti dari dosa)"},
+ {"id": "k128b", "salah": "الربيع بن خيثم", "benar": "الربيع بن خثيم", "alasan": "huruf tsa dan ya tertukar karena salah cetak; nama tabi'in besar Kufah tersebut adalah ar-Rabi' bin Khutsaim"},
+ {"id": "k128c", "salah": "يقول أستغفر", "benar": "يقول استغفروا", "alasan": "huruf waw jama'ah hilang dan hamzah tertukar; konteksnya pendosa meminta orang-orang memohonkan ampun untuknya (istaghfirullaha li), sesuai edisi pembanding"},
+ {"id": "k128d", "salah": "فقال معنى اللهم", "benar": "فقال معناه اللهم", "alasan": "huruf alif dan ha berubah menjadi alif maqshurah; yang dimaksud ma'nahu (maknanya), sesuai edisi pembanding"},
+ {"id": "k128d", "salah": "شر وظلم", "benar": "شروط لم", "alasan": "kata syuruth lam (syarat-syarat yang belum) tersalah cetak menjadi syarr wa zhulm akibat geser spasi dan titik tha; edisi pembanding menulis syuruth lam ta'ti biha"},
+ {"id": "k128d", "salah": "وتأت بها", "benar": "تأت بها", "alasan": "huruf waw berlebih hasil salah cetak rangkaian syuruth lam ta'ti biha; fi'il mudhari' majzum oleh lam berbunyi ta'ti biha"},
+ {"id": "k136", "salah": "لكما شاء", "benar": "كلما شاء", "alasan": "huruf kaf dan lam tertukar karena salah cetak; maknanya kullama sya'a (setiap kali ia menghendaki)"},
+ {"id": "k136", "salah": "الكون الملكوت", "benar": "الكون والملكوت", "alasan": "huruf waw athaf hilang karena salah cetak; edisi pembanding menulis asrar al-kaun wal-malakut"}
+]

@@ -1,0 +1,18 @@
+[
+ {"id": "k111", "salah": "قبول الأسرار", "benar": "قبور الأسرار", "alasan": "huruf ra tercetak lam; peribahasa Arab yang masyhur adalah qulubul ahrar quburul asrar (hati orang-orang merdeka adalah kuburan bagi rahasia)"},
+ {"id": "k111", "salah": "ولا يشر به أحد", "benar": "ولا يشعر به أحد", "alasan": "huruf 'ain hilang karena salah cetak; maknanya wa la yasy'uru bihi ahad (tidak seorang pun menyadarinya)"},
+ {"id": "k111", "salah": "بغضت إلى أخي", "benar": "بغضت إلي أخي", "alasan": "alif maqshurah tercetak alih-alih ya bertitik untuk kata ilayya (kepadaku)"},
+ {"id": "k111", "salah": "أني لفي جهاد", "benar": "إني لفي جهاد", "alasan": "hamzah inna setelah sumpah wallahi dan disertai lam taukid wajib dibaca kasrah (inni la-fi jihad)"},
+ {"id": "k111", "salah": "من اغتباني", "benar": "من اغتابني", "alasan": "huruf ba dan alif tertukar karena salah cetak; maknanya man ightabani (orang yang mengghibahiku)"},
+ {"id": "k118a", "salah": "ولما وفد النجاشي", "benar": "ولما قدم وفد النجاشي", "alasan": "kata kerja qadima hilang sebelum wafd an-Najasyi sehingga maknanya janggal karena yang datang ke Madinah adalah utusan Raja Najasyi, bukan Najasyi sendiri; terverifikasi pada edisi lain"},
+ {"id": "k118b", "salah": "يعمله بمواقيت", "benar": "يعلمه بمواقيت", "alasan": "huruf mim dan lam tertukar karena salah cetak; maknanya yu'limahu bi-mawaqit ash-shalah (memberitahunya tentang waktu-waktu shalat)"},
+ {"id": "k118b", "salah": "لهم على أكثر", "benar": "لهم علي أكثر", "alasan": "alif maqshurah tercetak alih-alih ya bertitik untuk kata 'alayya (atasku)"},
+ {"id": "k118b", "salah": "أردت أخاءه", "benar": "أردت إخاءه", "alasan": "hamzah kasrah pada kata ikha'ahu (persaudaraannya) tercetak hamzah fathah"},
+ {"id": "k129b", "salah": "سمع أحد يفعل", "benar": "سمع أحدا يفعل", "alasan": "alif tanwin manshub pada kata ahadan sebagai objek (maf'ul bih) hilang karena salah cetak; terverifikasi pada edisi lain"},
+ {"id": "k129b", "salah": "لا يحل كبيركم", "benar": "لا يجل كبيركم", "alasan": "titik huruf jim hilang sehingga tercetak ha; maknanya la yujillu kabirakum (tidak menghormati orang tua kalian)"},
+ {"id": "k129b", "salah": "فيمن يقدر يسده", "benar": "فمن يقدر يسده", "alasan": "tambahan huruf ya pada kata fa-man karena salah cetak; maknanya maka siapakah yang sanggup membendungnya"},
+ {"id": "k129c", "salah": "لم يتمعط قط", "benar": "لم يتمعر قط", "alasan": "huruf ra tercetak tha karena salah cetak; ungkapan Arab masyhur adalah lam yatama''ar wajhuhu (wajahnya tidak pernah berubah merah karena marah demi Allah)"},
+ {"id": "k129d", "salah": "فأعرض يا أخي", "benar": "فاعرض يا أخي", "alasan": "hamzah washl pada kata perintah fa'ridh (hadapkanlah/bandingkanlah, dari fi'il 'aradha) tercetak hamzah qath'"},
+ {"id": "k129d", "salah": "هذا الصفات", "benar": "هذه الصفات", "alasan": "kata tunjuk maskulin hadza untuk jamak mu'annats ash-shifat seharusnya hadzihi; terverifikasi pada edisi lain"},
+ {"id": "k129d", "salah": "تزعم إنك", "benar": "تزعم أنك", "alasan": "hamzah anna setelah kata kerja taz'umu wajib dibaca fathah (annaka), bukan kasrah"}
+]

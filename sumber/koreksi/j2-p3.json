@@ -1,0 +1,74 @@
+[
+ {
+  "id": "k113",
+  "salah": "خلقه شيئا",
+  "benar": "خلقه سيئا",
+  "alasan": "titik huruf syin tertukar dengan sin; yang dimaksud khuluquhu sayyi'an (akhlaknya buruk) sebagaimana konteks kalimat dan edisi pembanding"
+ },
+ {
+  "id": "k115d",
+  "salah": "على مثللك",
+  "benar": "على مثلك",
+  "alasan": "huruf lam berlebih karena salah cetak; yang dimaksud 'ala mitslika (terhadap orang sepertimu)"
+ },
+ {
+  "id": "k115d",
+  "salah": "ويأكل التراب",
+  "benar": "ويأكله التراب",
+  "alasan": "dhamir ha di akhir kata hilang; yang dimaksud wa ya'kuluhu at-turab (dan tanah memakannya) sebagaimana konteks dan edisi pembanding"
+ },
+ {
+  "id": "k115d",
+  "salah": "ما أحملهما فيه",
+  "benar": "ما أحملها فيه",
+  "alasan": "huruf mim berlebih karena salah cetak; dhamir kembali kepada sepuluh ribu dinar (jamak) sehingga seharusnya ahmiluha sebagaimana edisi pembanding"
+ },
+ {
+  "id": "k115e",
+  "salah": "الأف دينار",
+  "benar": "الألف دينار",
+  "alasan": "huruf lam hilang karena salah cetak; yang dimaksud al-alfa dinar (seribu dinar) sebagaimana edisi pembanding"
+ },
+ {
+  "id": "k115e",
+  "salah": "مجمول على من",
+  "benar": "محمول على من",
+  "alasan": "titik huruf ha tertukar jim; yang dimaksud mahmulun 'ala (diarahkan/dipahami untuk)"
+ },
+ {
+  "id": "k115e",
+  "salah": "ابن المقنع",
+  "benar": "ابن المقفع",
+  "alasan": "titik huruf fa tertukar nun; yang dimaksud sastrawan besar 'Abdullah bin al-Muqaffa' (w. 142 H) yang masyhur dengan kisah melunasi utang tetangganya agar tidak menjual rumah"
+ },
+ {
+  "id": "k115e",
+  "salah": "الربيع بن خيثم",
+  "benar": "الربيع بن خثيم",
+  "alasan": "urutan huruf ya dan tsa tertukar karena salah cetak; nama tabi'in besar tersebut adalah ar-Rabi' bin Khutsaim (w. sekitar 65 H)"
+ },
+ {
+  "id": "k120a",
+  "salah": "من لم ينكرم",
+  "benar": "من لم يتكرم",
+  "alasan": "titik huruf ta tertukar nun; yang dimaksud man lam yatakarram (barang siapa tidak bermurah hati dengan hartanya)"
+ },
+ {
+  "id": "k120b",
+  "salah": "بالمال الكثيرة",
+  "benar": "بالمال الكثير",
+  "alasan": "ta marbuthah berlebih karena salah cetak; al-mal mudzakkar sehingga sifatnya al-katsir sebagaimana edisi pembanding"
+ },
+ {
+  "id": "k120b",
+  "salah": "أو خلقه هذا",
+  "benar": "أو خلقة هذا",
+  "alasan": "titik ta marbuthah hilang sehingga bisa terbaca khuluquhu; yang dimaksud khalaqah (pakaian usang), sejajar dengan luqmah dan tamrah"
+ },
+ {
+  "id": "k120b",
+  "salah": "فكم من هذه العنبة",
+  "benar": "فكم في هذه العنبة",
+  "alasan": "huruf jar fi tercetak keliru menjadi min akibat pengulangan kata min sesudahnya; sesuai makna dan edisi pembanding (fa kam fi hadzihil-'inabah min mitsqali dzarrah)"
+ }
+]

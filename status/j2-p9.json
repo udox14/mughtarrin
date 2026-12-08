@@ -1,0 +1,4 @@
+{
+ "selesai": ["k111", "k118a", "k118b", "k129a", "k129b", "k129c", "k129d", "k139"],
+ "catatan": "Seluruh Paket 9 Jilid 2 (4 khuluq, 8 unit: k111, k118a-k118b, k129a-k129d, k139) selesai dengan TOTAL ISSUES: 0 pada cek_mutu.py --paket 2 9 --lengkap dan cek_mutu.py tokoh. Termasuk 1 SVG cermin (k118b: dua sisi adab jamuan tuan rumah & tamu), 2 tokoh baru (Kamaluddin ath-Thawil, Abu Ishaq al-Fazari) di syarah/tokoh-tambahan/j2-p9.json, dan 16 koreksi salah cetak jelas di sumber/koreksi/j2-p9.json."
+}

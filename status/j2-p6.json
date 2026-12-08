@@ -1,0 +1,4 @@
+{
+ "selesai": ["k94a", "k94b", "k128a", "k128b", "k128c", "k128d", "k136", "k141"],
+ "catatan": "Seluruh paket 6 Jilid 2 (4 khuluq, 8 unit: k94a-b, k128a-d, k136, k141) selesai dan lulus cek_mutu.py --paket 2 6 --lengkap = TOTAL ISSUES: 0 serta cek_mutu.py tokoh = 0. Termasuk 2 SVG (spektrum 5 hilm di k94b & tangga taubat di k128d), 1 tokoh baru (Salim bin 'Abdillah bin 'Umar) di syarah/tokoh-tambahan/j2-p6.json, dan 12 koreksi salah cetak jelas di sumber/koreksi/j2-p6.json. Tema kasyf/shalat di belakang Nabi di k136 diluruskan secara adil sesuai kaidah syarah/buku.json."
+}

@@ -1,0 +1,56 @@
+[
+ {
+  "id": "k95",
+  "salah": "للربيع بن خيثم",
+  "benar": "للربيع بن خثيم",
+  "alasan": "huruf ya dan tsa tertukar; nama tabi'in masyhur Kufah adalah ar-Rabi' bin Khutsaim (w. sekitar 65 H)"
+ },
+ {
+  "id": "k95",
+  "salah": "أحد يسخر",
+  "benar": "أحدا يسخر",
+  "alasan": "alif tanwin manshub hilang pada maf'ul bih (ahadan), sebagaimana tertulis wala ahadan tepat sesudahnya"
+ },
+ {
+  "id": "k95",
+  "salah": "وكان فرقد السنجي",
+  "benar": "وكان فرقد السبخي",
+  "alasan": "huruf ba tertukar nun dan kha tertukar jim; nama zahid Bashrah yang masyhur adalah Farqad as-Sabakhi (w. 131 H)"
+ },
+ {
+  "id": "k95",
+  "salah": "وقال فرقد السنجي",
+  "benar": "وقال فرقد السبخي",
+  "alasan": "huruf ba tertukar nun dan kha tertukar jim; nama zahid Bashrah yang masyhur adalah Farqad as-Sabakhi (w. 131 H)"
+ },
+ {
+  "id": "k126a",
+  "salah": "أرسل إلى إبراهيم",
+  "benar": "أرسل إليه إبراهيم",
+  "alasan": "huruf ha pada dhamir ilaihi hilang; yang mengirim utusan memanggil Sufyan ats-Tsauri adalah Ibrahim bin Adham, sebagaimana ditegaskan kalimat sesudahnya"
+ },
+ {
+  "id": "k126a",
+  "salah": "ومعه مع الكبر",
+  "benar": "ومعه من الكبر",
+  "alasan": "huruf nun pada min tertukar 'ain akibat pengulangan kata ma'ahu sebelumnya; susunan yang benar wa ma'ahu minal kibri"
+ },
+ {
+  "id": "k131a",
+  "salah": "إن كان الحقير محترفا",
+  "benar": "إن كان الفقير محترفا",
+  "alasan": "huruf fa tertukar ha; konteksnya kaum fakir yang bekerja (al-faqir) dibandingkan ahli ibadah yang tidak memiliki profesi, sesuai naskah pembanding"
+ },
+ {
+  "id": "k131a",
+  "salah": "أعط له نصفها",
+  "benar": "أعط له نصفا",
+  "alasan": "huruf ha berlebih; laki-laki buta itu meminta satu nishf (setengah dirham) dan kata ganti sesudahnya mudzakkar (fahuwa), sesuai naskah pembanding"
+ },
+ {
+  "id": "k131a",
+  "salah": "أو عمرته وحدي",
+  "benar": "لو عمرته وحدي",
+  "alasan": "huruf lam tertukar alif; maknanya sekalipun aku membangun masjid itu sendirian (lau 'amartuhu wahdi), sesuai naskah pembanding"
+ }
+]
