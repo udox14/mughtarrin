@@ -1,0 +1,4 @@
+{
+  "selesai": ["k24", "k27a", "k27b", "k27c", "k35", "k38", "k67", "k82a", "k82b"],
+  "catatan": "Seluruh 6 khuluq (9 unit) Paket 6 Jilid 1 selesai dan lulus cek_mutu --paket 1 6 --lengkap (TOTAL ISSUES: 0). Termasuk 1 SVG cermin (k27b), 6 tokoh tambahan di tokoh-tambahan/j1-p6.json, dan 10 koreksi salah cetak jelas di sumber/koreksi/j1-p6.json."
+}

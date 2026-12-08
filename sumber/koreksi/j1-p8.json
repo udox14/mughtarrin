@@ -1,0 +1,9 @@
+[
+ {"id": "k23", "salah": "ولا تكون رؤساء", "benar": "ولا تكونوا رؤساء", "alasan": "wawu jamak dan alif fariqah hilang pada fi'il nahi untuk banyak orang (pasangan dari kunu adznaban)"},
+ {"id": "k59", "salah": "أو قبيس", "benar": "أبو قبيس", "alasan": "huruf ba hilang pada nama bukit di Makkah; kalimat sebelumnya tertulis jabal Abi Qubais"},
+ {"id": "k78a", "salah": "يا أخواني", "benar": "يا إخواني", "alasan": "hamzah kasrah tercetak fathah; bentuk jamak yang benar adalah ikhwani (wahai saudara-saudaraku)"},
+ {"id": "k78a", "salah": "يحي الليل", "benar": "يحيي الليل", "alasan": "huruf ya kedua hilang pada fi'il mudhari' yuhyi (menghidupkan malam), seperti tertulis yuhyi di bagian berikutnya"},
+ {"id": "k78a", "salah": "وقد نقضت نصف عبادتي", "benar": "وقد نقصت نصف عبادتي", "alasan": "titik shad tertukar dhad; maknanya ibadahku telah berkurang separuhnya (naqashat)"},
+ {"id": "k78b", "salah": "أوليس لهم في الآخرة", "benar": "أو ليس لهم في الآخرة", "alasan": "dua kata tergabung karena salah cetak: aw laisa lahum (atau mereka tidak memiliki bagian di akhirat)"},
+ {"id": "k83", "salah": "من الإعجاف الذي", "benar": "من الإعجاب الذي", "alasan": "huruf ba tertukar fa; konteksnya khawatir terkena rasa ujub (al-i'jab) yang membinasakan agama"}
+]

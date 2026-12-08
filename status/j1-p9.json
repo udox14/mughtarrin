@@ -1,0 +1,4 @@
+{
+ "selesai": ["k12a", "k12b", "k28", "k29", "k30", "k48", "k61", "k74a", "k74b"],
+ "catatan": "Seluruh Paket 9 Jilid 1 (7 khuluq, 9 unit: k12a, k12b, k28, k29, k30, k48, k61, k74a, k74b) selesai dan lulus cek_mutu.py --paket 1 9 --lengkap serta cek_mutu.py tokoh dengan TOTAL ISSUES: 0. Menambahkan 5 tokoh ke syarah/tokoh-tambahan/j1-p9.json, 7 koreksi salah cetak ke sumber/koreksi/j1-p9.json, dan 2 SVG (cermin di k48, spektrum di k74b)."
+}

@@ -1,0 +1,17 @@
+[
+ {"id": "k4a", "salah": "دخول الرياء في لك", "benar": "دخول الرياء في ذلك", "alasan": "huruf dzal hilang pada kata dzalika (di dalam hal itu)"},
+ {"id": "k4a", "salah": "العبد مخلصنا", "benar": "العبد مخلصا", "alasan": "huruf nun berlebih sebelum alif tanwin; maknanya mukhlishan (orang yang ikhlas)"},
+ {"id": "k4c", "salah": "من بكتم حسناته", "benar": "من يكتم حسناته", "alasan": "titik huruf ya tertukar ba; selaras dengan sambungannya kama yaktumu sayyi'atihi"},
+ {"id": "k4e", "salah": "فما مضى على سنة", "benar": "فما مضى علي سنة", "alasan": "titik huruf ya pada kata 'alayya (atasku) hilang sehingga tercetak 'ala"},
+ {"id": "k4f", "salah": "فلم تلحن", "benar": "فلم نلحن", "alasan": "titik huruf nun tertukar ta; seluruh kalimat memakai kata ganti kami (a'rabna, lahanna, nu'rib)"},
+ {"id": "k4g", "salah": "وقد مر أمامة", "benar": "وقد مر أبو أمامة", "alasan": "kata kunyah Abu hilang karena salah cetak; yang dimaksud sahabat Abu Umamah al-Bahili"},
+ {"id": "k4h", "salah": "تعلا يوما", "benar": "تعالى يوما", "alasan": "alif maqshurah pada kata ta'ala tercetak alif tegak"},
+ {"id": "k4h", "salah": "وصوام وبالنهار", "benar": "وصوام بالنهار", "alasan": "huruf wawu berlebih sebelum bin-nahar; pasangannya bakka' bil-lail shawwam bin-nahar"},
+ {"id": "k4i", "salah": "وكان ذي النون", "benar": "وكان ذو النون", "alasan": "huruf wawu tertukar ya pada isim kana yang seharusnya marfu' (Dzun Nun al-Mishri)"},
+ {"id": "k4i", "salah": "يسمح أحدكم المسألة", "benar": "يسمع أحدكم المسألة", "alasan": "huruf 'ain tertukar ha; maknanya mendengar satu masalah lalu menceritakannya kepada orang"},
+ {"id": "k4i", "salah": "الربيع بن خيثم", "benar": "الربيع بن خثيم", "alasan": "huruf tsa dan ya tertukar; nama tokoh tabi'in mulia Kufah adalah ar-Rabi' bin Khutsaim"},
+ {"id": "k4j", "salah": "يؤيد هذه الدين", "benar": "يؤيد هذا الدين", "alasan": "kata tunjuk maskulin hadza untuk kata ad-din tercetak hadzihi"},
+ {"id": "k4j", "salah": "لم يفتش ولم يدخل في جوفه", "benar": "لم يفتش ما يدخل في جوفه", "alasan": "kata ma (apa yang) tercetak wa-lam sehingga merusak susunan kalimat; terverifikasi pada edisi lain"},
+ {"id": "k4j", "salah": "تعالى يقوم خدمت", "benar": "تعالى يقول خدمت", "alasan": "huruf lam tertukar mim; konteksnya Ibnu al-Qasim menceritakan khidmatnya kepada Imam Malik"},
+ {"id": "k4k", "salah": "وقد رؤى الإمام", "benar": "وقد رؤي الإمام", "alasan": "titik huruf ya pada kata kerja pasif ru'iya (dilihat dalam mimpi) hilang"}
+]

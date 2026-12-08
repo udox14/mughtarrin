@@ -1,0 +1,62 @@
+[
+  {
+    "id": "k24",
+    "salah": "إلا وأن",
+    "benar": "ألا وإن",
+    "alasan": "huruf istiftah alaa (ketahuilah) tercetak illaa (kecuali), dan inna setelah huruf tanbih berhamzah kasrah"
+  },
+  {
+    "id": "k24",
+    "salah": "إذ لاينتها",
+    "benar": "إذا لاينتها",
+    "alasan": "huruf alif pada kata idza hilang; wazan syair dan paruh keduanya memakai idza"
+  },
+  {
+    "id": "k24",
+    "salah": "لايتنه",
+    "benar": "لاينته",
+    "alasan": "huruf nun dan ta tertukar; seharusnya layantahu (engkau melunakkannya), sejajar dengan layantaha di paruh pertama"
+  },
+  {
+    "id": "k27a",
+    "salah": "دو الأحوال",
+    "benar": "ذو الأحوال",
+    "alasan": "titik huruf dzal hilang sehingga tercetak dal; maksudnya dzu al-ahwal (pemilik keadaan-keadaan batin)"
+  },
+  {
+    "id": "k38",
+    "salah": "لأذن الشارع",
+    "benar": "لإذن الشارع",
+    "alasan": "hamzah kasrah pada mashdar idzn (izin) tercetak di atas alif; maknanya li-idzni asy-syari' (karena izin Syariat)"
+  },
+  {
+    "id": "k67",
+    "salah": "ثم فقد فقت",
+    "benar": "نم فقد فقت",
+    "alasan": "titik huruf nun tertukar menjadi tsa; konteksnya Nabi 'Isa berkata kepada orang yang tidur: nam (tidurlah)"
+  },
+  {
+    "id": "k67",
+    "salah": "لان يترك",
+    "benar": "لأن يترك",
+    "alasan": "hamzah fathah pada kata la-an (sungguh jika) hilang dalam cetakan"
+  },
+  {
+    "id": "k67",
+    "salah": "من اثنيتين",
+    "benar": "من اثنتين",
+    "alasan": "kelebihan huruf ya di tengah; bentuk muannats dari dua adalah itsnatain (dua ekor unta betina)"
+  },
+  {
+    "id": "k82b",
+    "salah": "آتيان آصف",
+    "benar": "إتيان آصف",
+    "alasan": "mashdar ityan (mendatangkan) tercetak dengan alif mad atiyan; maknanya didatangkannya singgasana Bilqis oleh Ashif bin Barkhiya"
+  },
+  {
+    "id": "k82b",
+    "salah": "فإعلم ذلك",
+    "benar": "فاعلم ذلك",
+    "alasan": "alif fi'il amr i'lam memakai hamzah washal, bukan hamzah qath' kasrah"
+  }
+]

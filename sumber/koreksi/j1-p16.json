@@ -1,0 +1,7 @@
+[
+ {"id": "k66a", "salah": "، وو ال", "benar": "، ووال", "alasan": "spasi sisipan memisahkan dua huruf waw (wa + wallahi, dan demi Allah) dari lafaz Allah"},
+ {"id": "k72", "salah": "انقياض قلوبهم", "benar": "انقباض قلوبهم", "alasan": "titik huruf ba tertukar menjadi ya; maknanya inqibadh (tertekannya hati saat dunia menghampiri), lawan dari insyirah"},
+ {"id": "k87", "salah": "فياويحي", "benar": "فيا ويحي", "alasan": "dua kata tergabung tanpa spasi (faya + waihi, maka alangkah celakanya aku)"},
+ {"id": "k88b", "salah": "ضربوا البقال", "benar": "ضربوا ليقال", "alasan": "huruf lam-ya tertukar menjadi alif-lam-ba; maknanya liyuqala (agar dikatakan si fulan penyabar), bukan al-baqqal"},
+ {"id": "k88b", "salah": "، وو ال", "benar": "، ووال", "alasan": "spasi sisipan memisahkan dua huruf waw (wa + wallahi, dan demi Allah) dari lafaz Allah"}
+]

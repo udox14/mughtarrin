@@ -1,0 +1,9 @@
+[
+ {"id": "k28", "salah": "محمد بن عنان محمد السروي", "benar": "محمد بن عنان ومحمد السروي", "alasan": "huruf wawu 'athaf hilang di antara nama dua syaikh (diikuti doa untuk keduanya: rahimahumallah)"},
+ {"id": "k29", "salah": "ذكر أسمي", "benar": "ذكر اسمي", "alasan": "hamzah qath' pada kata ismi seharusnya hamzah washl tanpa tanda hamzah"},
+ {"id": "k48", "salah": "سالم بن أبي الجعدر", "benar": "سالم بن أبي الجعد", "alasan": "tambahan huruf ra karena salah cetak; tokoh yang dimaksud adalah tabi'in Kufah Salim bin Abil Ja'd"},
+ {"id": "k48", "salah": "محمد بن يوسف رحمة", "benar": "محمد بن يوسف رحمه", "alasan": "huruf ha dhamir tercetak ta marbutah; yang dimaksud doa rahimahullah"},
+ {"id": "k61", "salah": "شقيق البخلي", "benar": "شقيق البلخي", "alasan": "huruf lam dan kha tertukar karena salah cetak; tokoh yang dimaksud adalah Syaqiq al-Balkhi"},
+ {"id": "k61", "salah": "أحب إلى ممن", "benar": "أحب إلي ممن", "alasan": "alif maqshurah tercetak alih-alih ya bertitik untuk kata ilayya (kepadaku)"},
+ {"id": "k74b", "salah": "يا قارئ مالك وللطيلسان", "benar": "يا قارئ ما لك وللطيلسان", "alasan": "dua kata tergabung karena salah cetak: ma laka wa lith-thailasan (ada urusan apa engkau dengan kain thailasan)"}
+]

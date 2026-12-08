@@ -1,0 +1,134 @@
+[
+  {
+    "id": "k15",
+    "salah": "قال له عمرو",
+    "benar": "قال له عمر",
+    "alasan": "huruf wawu berlebih; tokohnya adalah 'Umar bin Dzarr sebagaimana tertulis di awal kalimat"
+  },
+  {
+    "id": "k15",
+    "salah": "محيت التوحيد",
+    "benar": "صحبت التوحيد",
+    "alasan": "salah cetak yang membalik makna menjadi 'menghapus tauhid'; yang benar 'shahibta at-tauhid' (engkau menyertai/memegang tauhid)"
+  },
+  {
+    "id": "k54a",
+    "salah": "بنى دار اقتصر",
+    "benar": "بنى دارا اقتصر",
+    "alasan": "alif tanwin manshub hilang pada maf'ul bih 'daran' (membangun sebuah rumah)"
+  },
+  {
+    "id": "k54a",
+    "salah": "على أحكام البناء",
+    "benar": "على إحكام البناء",
+    "alasan": "hamzah di atas tertukar hamzah di bawah; maknanya 'ihkam al-bina'' (mengokohkan bangunan), bukan hukum bangunan"
+  },
+  {
+    "id": "k54a",
+    "salah": "وأضرا بهما",
+    "benar": "وأضرابهما",
+    "alasan": "satu kata terpecah spasi karena salah cetak; yang benar 'wa adhrabihima' (dan orang-orang semisal keduanya)"
+  },
+  {
+    "id": "k54a",
+    "salah": "عبد القادر الجبلي",
+    "benar": "عبد القادر الجيلي",
+    "alasan": "titik ya tertukar ba; yang dimaksud adalah Syaikh 'Abdul Qadir al-Jili (al-Jilani)"
+  },
+  {
+    "id": "k54b",
+    "salah": "بطنه إلى",
+    "benar": "بطنه إلا",
+    "alasan": "'ila' (hingga) seharusnya 'illa' (kecuali), sesuai susunan pengecualian 'la yakhruju ... illa'"
+  },
+  {
+    "id": "k54b",
+    "salah": "علي يد الغاسل",
+    "benar": "على يد الغاسل",
+    "alasan": "alif maqshurah tertukar ya bertitik; yang dimaksud huruf jar ''ala' (di atas tangan pemandi jenazah)"
+  },
+  {
+    "id": "k65",
+    "salah": "شهوته علي طاعتي",
+    "benar": "شهوته على طاعتي",
+    "alasan": "alif maqshurah tertukar ya bertitik; yang dimaksud huruf jar ''ala' (mengutamakan syahwat atas ketaatan)"
+  },
+  {
+    "id": "k65",
+    "salah": "وهو يرون الدنيا",
+    "benar": "وهم يرون الدنيا",
+    "alasan": "huruf mim tertukar wawu; subjek jamak sesuai kata kerja 'yarauna' (dan mereka memandang dunia)"
+  },
+  {
+    "id": "k77",
+    "salah": "فر بما أعقبك",
+    "benar": "فربما أعقبك",
+    "alasan": "satu kata terpecah spasi karena salah cetak; yang benar 'fa rubbama' (maka boleh jadi)"
+  },
+  {
+    "id": "k77",
+    "salah": "لو كانت نصحته",
+    "benar": "لو كنت نصحته",
+    "alasan": "huruf alif berlebih; subjeknya pengarang sendiri (lau kuntu nashahtuhu, seandainya aku menasihatinya)"
+  },
+  {
+    "id": "k84",
+    "salah": "وأعصى أمره",
+    "benar": "وأعصي أمره",
+    "alasan": "alif maqshurah tertukar ya bertitik; fi'il mudhari' dari 'asha adalah 'a'shi' (dan aku mendurhakai perintah-Nya)"
+  },
+  {
+    "id": "k84",
+    "salah": "بن خيثم",
+    "benar": "بن خثيم",
+    "alasan": "urutan huruf tsa dan ya tertukar; nama tabi'in masyhur ini adalah ar-Rabi' bin Khutsaim"
+  },
+  {
+    "id": "k85a",
+    "salah": "فأشرفت عليها امرأة",
+    "benar": "فأشرفت عليهما امرأة",
+    "alasan": "huruf mim hilang pada dhamir tasniyah 'alaihima (mengintip keduanya: Muhammad bin Wasi' dan Iblis)"
+  },
+  {
+    "id": "k85a",
+    "salah": "إلا بشئ تتلف",
+    "benar": "إلا بشيء تتلف",
+    "alasan": "ejaan 'syai'' tercetak tanpa huruf ya; yang baku adalah 'bisyai'in'"
+  },
+  {
+    "id": "k85a",
+    "salah": "كل شئ قدير",
+    "benar": "كل شيء قدير",
+    "alasan": "ejaan 'syai'' tercetak tanpa huruf ya; yang baku adalah 'kulli syai'in'"
+  },
+  {
+    "id": "k85b",
+    "salah": "بن عبينة رحمة",
+    "benar": "بن عيينة رحمه",
+    "alasan": "titik ya tertukar ba ('Uyainah) dan ta marbuthah tertukar ha dhamir ('rahimahu')"
+  },
+  {
+    "id": "k85b",
+    "salah": "ببنى آدم",
+    "benar": "ببني آدم",
+    "alasan": "alif maqshurah tertukar ya bertitik; yang benar 'bi bani Adam' (terhadap anak cucu Adam)"
+  },
+  {
+    "id": "k85b",
+    "salah": "بن سيرين رحمة",
+    "benar": "بن سيرين رحمه",
+    "alasan": "ta marbuthah tertukar ha dhamir; yang dimaksud doa 'rahimahullah' (semoga Allah merahmatinya)"
+  },
+  {
+    "id": "k85b",
+    "salah": "لاحظ للنفس",
+    "benar": "لا حظ للنفس",
+    "alasan": "dua kata tergabung tanpa spasi; yang benar 'la hazhzha lin-nafs' (tidak ada bagian bagi nafsu)"
+  },
+  {
+    "id": "k85b",
+    "salah": "فتنبيه يا أخي",
+    "benar": "فتنبه يا أخي",
+    "alasan": "huruf ya berlebih; yang dimaksud kata perintah 'fa tanabbah' (maka waspadalah/sadarlah)"
+  }
+]

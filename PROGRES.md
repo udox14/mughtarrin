@@ -2,23 +2,48 @@
 
 ## Ringkasan Otomatis
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-12-08 17:15 WIB · sumber: ablibrary_
+_Diperbarui build.py, 2026-12-08 18:14 WIB · sumber: ablibrary_
 
-- **Total: 3 / 269 unit** · buku.json: ✓ · tokoh: 27
-- Bab 0: 1 / 7 unit · bab.json ✓
-- Bab 1: 2 / 55 unit · bab.json ✓
-- Bab 2: 0 / 79 unit
+- **Total: 141 / 269 unit** · buku.json: ✓ · tokoh: 254
+- Bab 0: 7 / 7 unit · bab.json ✓
+- Bab 1: 55 / 55 unit · bab.json ✓
+- Bab 2: 79 / 79 unit · bab.json ✓
 - Bab 3: 0 / 60 unit
 - Bab 4: 0 / 68 unit
 
 Status per agen:
-- (belum ada)
+- `j1-p1`: 11 unit selesai · catatan: Paket 1 Jilid 1 (Khuluq 4 utuh: k4a–k4k, 11 unit) selesai seluruhnya dengan TOTAL ISSUES: 0. Tambahan: 3 tokoh baru di syarah/tokoh-tambahan/j1-p1.json, 15 kore
+- `j1-p10`: 8 unit selesai · catatan: Seluruh paket 10 Jilid 1 (6 khuluq, 8 unit) selesai dengan TOTAL ISSUES: 0. Tambahan 6 tokoh baru di syarah/tokoh-tambahan/j1-p10.json, 22 koreksi salah cetak d
+- `j1-p11`: 8 unit selesai · catatan: Seluruh paket 11 Jilid 1 (6 khuluq, 8 unit) selesai dan lulus cek_mutu.py --paket 1 11 --lengkap = TOTAL ISSUES: 0. Menambahkan 7 tokoh baru di syarah/tokoh-tam
+- `j1-p12`: 8 unit selesai · catatan: Seluruh paket 12 Jilid 1 (6 khuluq, 8 unit) selesai dengan TOTAL ISSUES: 0 (termasuk cek_mutu.py --paket 1 12 --lengkap dan cek_mutu.py tokoh). 7 tokoh baru di 
+- `j1-p13`: 9 unit selesai · catatan: Seluruh paket 13 Jilid 1 (7 khuluq, 9 unit) selesai dengan TOTAL ISSUES: 0. Tambahan 5 tokoh di syarah/tokoh-tambahan/j1-p13.json, 11 koreksi salah cetak di sum
+- `j1-p14`: 8 unit selesai · catatan: Seluruh paket 14 Jilid 1 selesai (6 khuluq, 8 unit, 5 tokoh baru, 16 koreksi salah cetak, 2 SVG: k25a radial & k46 tangga). Semua lolos cek_mutu.py dengan TOTAL
+- `j1-p15`: 9 unit selesai · catatan: Seluruh paket 15 Jilid 1 selesai (9/9 unit; k6a/k6b acuan emas tidak diubah; 7 unit baru: k8, k36, k56, k57, k62, k75a, k75b). cek_mutu.py --paket 1 15 --lengka
+- `j1-p16`: 8 unit selesai · catatan: Seluruh 6 khuluq (8 unit) paket 16 Jilid 1 selesai dan lulus cek_mutu.py = 0. Termasuk 2 SVG (spektrum di k66b, cermin di k88b), 4 tokoh tambahan di syarah/toko
+- `j1-p2`: 9 unit selesai · catatan: Paket 2 Jilid 1 selesai 100% (m1 dipertahankan apa adanya; m2-m7, k21, k64 baru ditulis). Semua lulus cek_mutu.py --paket 1 2 --lengkap = 0 dan cek_mutu.py toko
+- `j1-p3`: 9 unit selesai · catatan: Seluruh 9 unit Paket 3 Jilid 1 (k3, k34, k79a-k79f, k81) selesai, 17 tokoh tambahan di syarah/tokoh-tambahan/j1-p3.json, 12 koreksi salah cetak di sumber/koreks
+- `j1-p4`: 9 unit selesai · catatan: Seluruh 6 khuluq (9 unit) Paket 4 Jilid 1 selesai dan lulus cek_mutu.py --paket 1 4 --lengkap (TOTAL ISSUES: 0). 1 SVG (cermin di k11a), 7 tokoh baru di syarah/
+- `j1-p5`: 9 unit selesai · catatan: Seluruh Paket 5 Jilid 1 (6 khuluq, 9 unit) selesai dengan TOTAL ISSUES: 0. 10 tokoh baru di tokoh-tambahan/j1-p5.json, 12 koreksi salah cetak jelas di sumber/ko
+- `j1-p6`: 9 unit selesai · catatan: Seluruh 6 khuluq (9 unit) Paket 6 Jilid 1 selesai dan lulus cek_mutu --paket 1 6 --lengkap (TOTAL ISSUES: 0). Termasuk 1 SVG cermin (k27b), 6 tokoh tambahan di 
+- `j1-p7`: 9 unit selesai · catatan: Seluruh paket 7 Jilid 1 (6 khuluq, 9 unit) selesai dengan TOTAL ISSUES: 0; 2 SVG (cermin di k26a, venn di k63a); 7 tokoh baru di syarah/tokoh-tambahan/j1-p7.jso
+- `j1-p8`: 9 unit selesai · catatan: Seluruh Paket 8 Jilid 1 (6 khuluq, 9 unit) selesai dengan TOTAL ISSUES: 0. 13 tokoh baru di syarah/tokoh-tambahan/j1-p8.json, 7 koreksi salah cetak di sumber/ko
+- `j1-p9`: 9 unit selesai · catatan: Seluruh Paket 9 Jilid 1 (7 khuluq, 9 unit: k12a, k12b, k28, k29, k30, k48, k61, k74a, k74b) selesai dan lulus cek_mutu.py --paket 1 9 --lengkap serta cek_mutu.p
 <!-- OTOMATIS:SELESAI -->
 
 ## Posisi Terakhir
 - **2026-12-08** — Fondasi repo dibuat Claude: perkakas, template tema Biru Samudra + Emas, aturan, prompt. `data.json` sementara dari **OCR OpenITI** (hanya untuk uji alat).
 - **2026-12-08** — Teks sumber `ablibrary.net` (kitab no. 9659, tahqiq Ahmad 'Abdurrahim as-Sayih) selesai diunduh (278 halaman), diekstrak ke `sumber/ablibrary.txt`, diarsipkan ke `sumber/ablibrary-raw.zip`, dan diparse ulang ke `data.json` (`SUMBER: ablibrary`).
-- **Berikutnya**: sampel oleh Claude (`PROMPT-SAMPEL.md`).
+- **2026-12-08** — Sampel disetujui Udox; `PANDUAN.md` dikunci **v1.0**; acuan emas dicatat.
+- **2026-12-08** — **Jilid 1 TUNTAS** (Muqaddimah + Bab 1 + Bab 2) dengan `cek_mutu.py --jilid 1` = `0`, `cek_svg.py jilid-1` = `0`, audit isi 4 auditor independen, dan build `dist/Tanbihul-Mughtarrin-1.html` (4,04 MB).
+- **Berikutnya**: menanti arahan Udox untuk memulai Jilid 2 (Bab 3–4).
+
+## Ringkasan Jilid 1 (Tuntas, 2026-12-08)
+- **Cakupan**: Muqaddimah (7 unit) + Bab 1 (27 khuluq · 55 unit) + Bab 2 (61 khuluq · 79 unit) = **88 khuluq + Muqaddimah · 141 / 141 unit** (`syarah/000/bab.json`, `001/bab.json`, `002/bab.json` lengkap).
+- **Tokoh**: **254 entri** di `syarah/tokoh.json` (27 sampel + 120 Tahap 0 + 107 tambahan dari 16 paket, sudah digabung via `gabung.py`, `cek_mutu.py tokoh` = 0).
+- **Koreksi salah cetak**: **219 entri** dari 17 berkas di `sumber/koreksi/` (`sampel.json` + `j1-p1.json` s.d. `j1-p16.json`), seluruhnya diverifikasi wajar oleh auditor.
+- **SVG**: **26 gambar** (29,5% dari 88 khuluq; 1 acuan emas + 25 baru), seluruhnya lolos `python3 cek_svg.py jilid-1 --foto` (`TOTAL ISSUES: 0`) dan telah diperiksa visualnya (terang & gelap); 2 penyesuaian kecil dilakukan pada `k25a` (legenda) dan `k1` (subjudul).
+- **Audit isi independen**: 4 auditor yang tidak ikut menulis mengaudit seluruh 48 sampel acak §2 `audit/jilid-1.md`, seluruh daftar penilaian hadits §4, dan seluruh berkas koreksi. **Nol paket di bawah standar** (tidak ada paket yang perlu dikerjakan ulang utuh) dan **nol hadits lemah/palsu yang dinaikkan menjadi shahih/hasan**. Seluruh 20 temuan kecil dari audit (harakat nahwu/sharf di `k4d`, `k12a`, `k13a`, `k13b`, `k14b`, `k44`, `k53a`, `k69`; koreksi nama sahabat perawi di `k21.kr` & `k30.kr`; penghapusan penisbatan keliru ke at-Tirmidzi di `k25a.kr`; penyelarasan derajat hasan di `k56.ex`; pembersihan sisa catatan redaksi di `k14b.pt[5]`; serta polesan minor di `k4k`, `k8`, `k23`, `k25b`, `k37`, `k42`, `k52`, `k63b`, `k79d`, `k80a`) telah diperbaiki dan diverifikasi ulang.
+- **Hasil build**: `dist/Tanbihul-Mughtarrin-1.html` — **4,04 MB** (3,85 MiB / 4.040.573 byte; jauh di bawah batas 10 MB, 0 GALAT).
 
 ## Keputusan Udox (2026-12-08)
 - Unit = **per khuluq** mengikuti kitab; khuluq panjang **dipecah menjadi beberapa bagian** supaya satu bahasan tidak kepanjangan.

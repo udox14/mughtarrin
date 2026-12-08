@@ -1,0 +1,98 @@
+[
+ {
+  "id": "k9",
+  "salah": "ينقضبون",
+  "benar": "ينقبضون",
+  "alasan": "huruf ba dan dhad tertukar; yang dimaksud yanqabidhun (merasa sesak dan berat hati menerima kenikmatan dunia)"
+ },
+ {
+  "id": "k9",
+  "salah": "البصري رحمة",
+  "benar": "البصري رحمه",
+  "alasan": "ta marbuthah salah cetak dari huruf ha; frasa doa standar pengarang adalah rahimahullah ta'ala"
+ },
+ {
+  "id": "k9",
+  "salah": "عما يقر بك",
+  "benar": "عما يقربك",
+  "alasan": "satu kata terpisah oleh spasi karena salah cetak; yang dimaksud yuqarribuka (yang mendekatkanmu)"
+ },
+ {
+  "id": "k13a",
+  "salah": "الربيع بين خيثم",
+  "benar": "الربيع بن خثيم",
+  "alasan": "huruf ya berlebih pada bin dan huruf tsa-ya tertukar pada Khutsaim; yang dimaksud ar-Rabi' bin Khutsaim"
+ },
+ {
+  "id": "k13b",
+  "salah": "فصلح ووضع يده",
+  "benar": "فصاح ووضع يده",
+  "alasan": "huruf alif tertukar lam karena salah cetak; yang dimaksud fa shaha (maka ia menjerit)"
+ },
+ {
+  "id": "k19",
+  "salah": "تعالى وأخرج",
+  "benar": "تعالى واخرج",
+  "alasan": "hamzah qatha' salah cetak di atas alif washl; yang dimaksud fi'il amr wakhruj (dan keluarlah)"
+ },
+ {
+  "id": "k73",
+  "salah": "حرام علي قلب",
+  "benar": "حرام على قلب",
+  "alasan": "huruf jar 'ala tercetak dengan titik dua ya ('ali); konteksnya haram 'ala qalbin (haram atas hati)"
+ },
+ {
+  "id": "k80a",
+  "salah": "لحماد بن زيد رحمة",
+  "benar": "لحماد بن زيد رحمه",
+  "alasan": "ta marbuthah salah cetak dari ha; doa standar adalah rahimahullah ta'ala"
+ },
+ {
+  "id": "k80a",
+  "salah": "أرصينى",
+  "benar": "أوصنى",
+  "alasan": "huruf wawu tertukar ra dan huruf ya di tengah berlebih; yang dimaksud aushini (berilah aku wasiat)"
+ },
+ {
+  "id": "k80a",
+  "salah": "تجعل لك أسما",
+  "benar": "تجعل لك اسما",
+  "alasan": "hamzah qatha' berlebih di atas alif washl; yang dimaksud isman (nama)"
+ },
+ {
+  "id": "k80a",
+  "salah": "الثوري رحمة",
+  "benar": "الثوري رحمه",
+  "alasan": "ta marbuthah salah cetak dari ha; doa standar adalah rahimahullah ta'ala"
+ },
+ {
+  "id": "k80a",
+  "salah": "معهم فأني",
+  "benar": "معهم فإني",
+  "alasan": "hamzah inna seharusnya kasrah di bawah alif setelah fa' ta'liliyyah (fa inni)"
+ },
+ {
+  "id": "k80b",
+  "salah": "ما مات سفيان",
+  "benar": "لما مات سفيان",
+  "alasan": "huruf lam di awal hilang karena salah cetak; yang dimaksud lamma mata Sufyan (ketika Sufyan wafat)"
+ },
+ {
+  "id": "k80b",
+  "salah": "فرقد السنجي",
+  "benar": "فرقد السبخي",
+  "alasan": "huruf ba dan kha tertukar nun dan jim; yang dimaksud Farqad as-Sabakhi, tokoh zuhud masyhur Bashrah"
+ },
+ {
+  "id": "k80b",
+  "salah": "ليلة كاملة اتفكر",
+  "benar": "ليلة كاملة أتفكر",
+  "alasan": "hamzah qatha' di awal fi'il mudhari' hilang; yang dimaksud atafakkaru (aku merenung)"
+ },
+ {
+  "id": "k80b",
+  "salah": "الأصعمي",
+  "benar": "الأصمعي",
+  "alasan": "huruf mim dan 'ain tertukar; yang dimaksud imam bahasa terkenal al-Ashma'i"
+ }
+]

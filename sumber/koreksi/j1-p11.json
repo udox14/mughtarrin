@@ -1,86 +1,92 @@
 [
-  {
-    "id": "k7a",
-    "salah": "بتعريفه",
-    "benar": "بتفريقه",
-    "alasan": "huruf 'ain dan fa' tertukar dengan fa' dan qaf; konteks sebelumnya 'liyufarriqahu' (untuk membagikannya), sehingga yang dimaksud 'bi-tafriqihi' (lebih berhak membagikannya)"
-  },
-  {
-    "id": "k7a",
-    "salah": "بسبب الملوك",
-    "benar": "بسب الملوك",
-    "alasan": "kelebihan satu huruf ba'; dalam atsar Malik bin Dinar yang masyhur lafaznya 'bi-sabb al-muluk' (mencela para raja), bukan 'bi-sabab'"
-  },
-  {
-    "id": "k7b",
-    "salah": "الإسلام هذا مخالفة",
-    "benar": "الإسلام هنا مخالفة",
-    "alasan": "huruf dzal tertukar nun; maknanya 'huna' (yang dimaksud dengan tali-tali Islam di sini adalah menyelisihi kaidah salaf)"
-  },
-  {
-    "id": "k7b",
-    "salah": "في مرصاة",
-    "benar": "في مرضاة",
-    "alasan": "titik huruf dhad hilang sehingga tercetak shad; maknanya 'mardhatillah' (keridhaan Allah)"
-  },
-  {
-    "id": "k10a",
-    "salah": "يحيى بن معاذر",
-    "benar": "يحيى بن معاذ",
-    "alasan": "kelebihan huruf ra' di akhir nama; yang dimaksud adalah Yahya bin Mu'adz ar-Razi"
-  },
-  {
-    "id": "k10a",
-    "salah": "عورا من الدنيا",
-    "benar": "عوزا من الدنيا",
-    "alasan": "titik huruf za' hilang sehingga tercetak ra'; maknanya 'awazan (kemiskinan/kekurangan dunia), cocok dengan lanjutan 'yakin pada rezeki Allah'"
-  },
-  {
-    "id": "k10a",
-    "salah": "فيه ، وو ال",
-    "benar": "فيه ، وال",
-    "alasan": "kelebihan satu huruf wawu dan spasi sebelum lafaz Allah; yang dimaksud adalah sumpah 'wallahi' (demi Allah)"
-  },
-  {
-    "id": "k10b",
-    "salah": "إنه ذكرنا",
-    "benar": "أنسه ذكرنا",
-    "alasan": "huruf sin hilang dan hamzah berubah; maknanya 'ansihi dzikrana' (Ya Allah, buatlah dia lupa mengingat kami), sesuai lanjutan 'sehingga ia tidak mengenal kami'"
-  },
-  {
-    "id": "k10b",
-    "salah": "سمعتا سيدي",
-    "benar": "سمعت سيدي",
-    "alasan": "kelebihan huruf alif di akhir kata kerja; maknanya 'sami'tu' (aku mendengar guruku 'Ali al-Khawwash)"
-  },
-  {
-    "id": "k41",
-    "salah": "ذلك أبد بل",
-    "benar": "ذلك أبدا بل",
-    "alasan": "huruf alif manshub di akhir kata hilang; maknanya 'abadan' (sama sekali tidak pernah terlintas di hati)"
-  },
-  {
-    "id": "k55",
-    "salah": "مر علي معروف",
-    "benar": "مر على معروف",
-    "alasan": "huruf jar 'ala tercetak dengan ya' bertitik ('Ali); maknanya 'melewati Ma'ruf al-Karkhi'"
-  },
-  {
-    "id": "k55",
-    "salah": "إبراهيم التميمي",
-    "benar": "إبراهيم التيمي",
-    "alasan": "kelebihan huruf mim; tokoh yang dimaksud adalah Ibrahim at-Taimi sebagaimana di bagian lain kitab dan naskah pembanding"
-  },
-  {
-    "id": "k55",
-    "salah": "علامة الإبدال",
-    "benar": "علامة الأبدال",
-    "alasan": "hamzah qatha' di bawah seharusnya di atas; maknanya 'al-abdal' (jamak badal, istilah para wali), bukan 'al-ibdal' (penggantian)"
-  },
-  {
-    "id": "k55",
-    "salah": "من الإبدال ا ه",
-    "benar": "من الأبدال ا ه",
-    "alasan": "hamzah qatha' di bawah seharusnya di atas; maknanya 'al-abdal' (istilah para wali), bukan 'al-ibdal'"
-  }
+ {
+  "id": "k7a",
+  "salah": "بتعريفه",
+  "benar": "بتفريقه",
+  "alasan": "huruf 'ain dan fa' tertukar dengan fa' dan qaf; konteks sebelumnya 'liyufarriqahu' (untuk membagikannya), sehingga yang dimaksud 'bi-tafriqihi' (lebih berhak membagikannya)"
+ },
+ {
+  "id": "k7a",
+  "salah": "بسبب الملوك",
+  "benar": "بسب الملوك",
+  "alasan": "kelebihan satu huruf ba'; dalam atsar Malik bin Dinar yang masyhur lafaznya 'bi-sabb al-muluk' (mencela para raja), bukan 'bi-sabab'"
+ },
+ {
+  "id": "k7b",
+  "salah": "الإسلام هذا مخالفة",
+  "benar": "الإسلام هنا مخالفة",
+  "alasan": "huruf dzal tertukar nun; maknanya 'huna' (yang dimaksud dengan tali-tali Islam di sini adalah menyelisihi kaidah salaf)"
+ },
+ {
+  "id": "k7b",
+  "salah": "في مرصاة",
+  "benar": "في مرضاة",
+  "alasan": "titik huruf dhad hilang sehingga tercetak shad; maknanya 'mardhatillah' (keridhaan Allah)"
+ },
+ {
+  "id": "k10a",
+  "salah": "يحيى بن معاذر",
+  "benar": "يحيى بن معاذ",
+  "alasan": "kelebihan huruf ra' di akhir nama; yang dimaksud adalah Yahya bin Mu'adz ar-Razi"
+ },
+ {
+  "id": "k10a",
+  "salah": "عورا من الدنيا",
+  "benar": "عوزا من الدنيا",
+  "alasan": "titik huruf za' hilang sehingga tercetak ra'; maknanya 'awazan (kemiskinan/kekurangan dunia), cocok dengan lanjutan 'yakin pada rezeki Allah'"
+ },
+ {
+  "id": "k10a",
+  "salah": "فيه ، وو ال",
+  "benar": "فيه ، وال",
+  "alasan": "kelebihan satu huruf wawu dan spasi sebelum lafaz Allah; yang dimaksud adalah sumpah 'wallahi' (demi Allah)"
+ },
+ {
+  "id": "k10b",
+  "salah": "إنه ذكرنا",
+  "benar": "أنسه ذكرنا",
+  "alasan": "huruf sin hilang dan hamzah berubah; maknanya 'ansihi dzikrana' (Ya Allah, buatlah dia lupa mengingat kami), sesuai lanjutan 'sehingga ia tidak mengenal kami'"
+ },
+ {
+  "id": "k10b",
+  "salah": "سمعتا سيدي",
+  "benar": "سمعت سيدي",
+  "alasan": "kelebihan huruf alif di akhir kata kerja; maknanya 'sami'tu' (aku mendengar guruku 'Ali al-Khawwash)"
+ },
+ {
+  "id": "k41",
+  "salah": "ذلك أبد بل",
+  "benar": "ذلك أبدا بل",
+  "alasan": "huruf alif manshub di akhir kata hilang; maknanya 'abadan' (sama sekali tidak pernah terlintas di hati)"
+ },
+ {
+  "id": "k55",
+  "salah": "مر علي معروف",
+  "benar": "مر على معروف",
+  "alasan": "huruf jar 'ala tercetak dengan ya' bertitik ('Ali); maknanya 'melewati Ma'ruf al-Karkhi'"
+ },
+ {
+  "id": "k55",
+  "salah": "إبراهيم التميمي",
+  "benar": "إبراهيم التيمي",
+  "alasan": "kelebihan huruf mim; tokoh yang dimaksud adalah Ibrahim at-Taimi sebagaimana di bagian lain kitab dan naskah pembanding"
+ },
+ {
+  "id": "k55",
+  "salah": "علامة الإبدال",
+  "benar": "علامة الأبدال",
+  "alasan": "hamzah qatha' di bawah seharusnya di atas; maknanya 'al-abdal' (jamak badal, istilah para wali), bukan 'al-ibdal' (penggantian)"
+ },
+ {
+  "id": "k55",
+  "salah": "من الإبدال ا ه",
+  "benar": "من الأبدال ا ه",
+  "alasan": "hamzah qatha' di bawah seharusnya di atas; maknanya 'al-abdal' (istilah para wali), bukan 'al-ibdal'"
+ },
+ {
+  "id": "k37",
+  "salah": "تحصيل رزقه",
+  "benar": "تحصيل رزقة",
+  "alasan": "ta' marbuthah pada istilah rizqah (tunjangan/jatah wakaf, sejajar dengan hawali dan hadiyyah) tercetak ha tanpa titik"
+ }
 ]

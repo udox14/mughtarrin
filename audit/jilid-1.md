@@ -1,0 +1,171 @@
+# Audit Jilid 1 · Muqaddimah, Bab 1 & Bab 2
+
+## 1. Unit yang belum lulus cek_mutu (0)
+
+## 2. Sampel acak pemeriksaan isi (terjemah setia, penjelasan dalam, catatan kritis tepat, tidak ada matan terlewat)
+- Paket 1: k4j, k4k, k4d
+- Paket 2: m1, m4, m2
+- Paket 3: k3, k81, k79d
+- Paket 4: k11c, k5, k11d
+- Paket 5: k39, k14b, k47
+- Paket 6: k35, k67, k27c
+- Paket 7: k58, k26a, k26b
+- Paket 8: k78a, k78b, k22a
+- Paket 9: k74a, k12a, k30
+- Paket 10: k77, k54b, k54a
+- Paket 11: k44, k37, k41
+- Paket 12: k13b, k80a, k13a
+- Paket 13: k16b, k32, k69
+- Paket 14: k46, k42, k53a
+- Paket 15: k8, k56, k6b
+- Paket 16: k2, k66a, k66b
+
+## 3. SVG (uji render: python3 cek_svg.py jilid-1 --foto, lalu LIHAT fotonya)
+- k1.ex: venn
+- k4a.ex: venn
+- k6a.ex: timbangan
+- k7a.ex: cermin
+- k8.ex: cermin
+- k11a.ex: cermin
+- k13b.ex: spektrum
+- k16b.ex: cermin
+- k23.ex: cermin
+- k25a.ex: radial
+- k26a.ex: cermin
+- k27b.ex: cermin
+- k46.ex: tangga
+- k48.ex: cermin
+- k54b.ex: spektrum
+- k55.ex: radial
+- k63a.ex: venn
+- k64.ex: tangga
+- k66b.ex: spektrum
+- k69.ex: spektrum
+- k74b.ex: spektrum
+- k75b.ex: venn
+- k79e.ex: venn
+- k80b.ex: cermin
+- k85b.ex: cermin
+- k88b.ex: cermin
+
+## 4. Penilaian hadits yang perlu dicek ulang (kr menyebut shahih/hasan)
+- m3
+- m4
+- k2
+- k4a
+- k4b
+- k4c
+- k4d
+- k4e
+- k4f
+- k4g
+- k4h
+- k4i
+- k4j
+- k4k
+- k5
+- k6a
+- k7a
+- k7b
+- k8
+- k9
+- k10a
+- k10b
+- k11a
+- k11b
+- k11c
+- k11d
+- k12a
+- k12b
+- k13a
+- k14a
+- k14b
+- k14c
+- k14d
+- k15
+- k16a
+- k16b
+- k17
+- k18
+- k19
+- k20
+- k21
+- k22a
+- k22b
+- k23
+- k24
+- k25a
+- k25b
+- k26a
+- k26b
+- k26c
+- k27a
+- k27b
+- k27c
+- k28
+- k30
+- k31
+- k32
+- k33
+- k35
+- k40
+- k41
+- k42
+- k44
+- k45
+- k46
+- k47
+- k48
+- k49a
+- k49b
+- k50
+- k51
+- k52
+- k53a
+- k53b
+- k54a
+- k54b
+- k55
+- k56
+- k58
+- k59
+- k60
+- k61
+- k62
+- k63a
+- k63b
+- k64
+- k65
+- k66a
+- k66b
+- k67
+- k68
+- k69
+- k70
+- k72
+- k73
+- k74a
+- k74b
+- k75a
+- k75b
+- k76
+- k78a
+- k78b
+- k78c
+- k79a
+- k79b
+- k79e
+- k79f
+- k80a
+- k80b
+- k81
+- k82a
+- k82b
+- k83
+- k84
+- k85a
+- k85b
+- k86
+- k87
+- k88a
+- k88b

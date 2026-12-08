@@ -1,0 +1,4 @@
+{
+ "selesai": ["k2", "k51", "k66a", "k66b", "k72", "k87", "k88a", "k88b"],
+ "catatan": "Seluruh 6 khuluq (8 unit) paket 16 Jilid 1 selesai dan lulus cek_mutu.py = 0. Termasuk 2 SVG (spektrum di k66b, cermin di k88b), 4 tokoh tambahan di syarah/tokoh-tambahan/j1-p16.json, dan 5 koreksi salah cetak jelas di sumber/koreksi/j1-p16.json."
+}

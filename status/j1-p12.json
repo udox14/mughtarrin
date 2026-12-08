@@ -1,0 +1,4 @@
+{
+ "selesai": ["k9", "k13a", "k13b", "k19", "k43", "k73", "k80a", "k80b"],
+ "catatan": "Seluruh paket 12 Jilid 1 (6 khuluq, 8 unit) selesai dengan TOTAL ISSUES: 0 (termasuk cek_mutu.py --paket 1 12 --lengkap dan cek_mutu.py tokoh). 7 tokoh baru di syarah/tokoh-tambahan/j1-p12.json, 16 koreksi salah cetak di sumber/koreksi/j1-p12.json, dan 2 SVG (k13b spektrum, k80b cermin)."
+}

@@ -1,0 +1,80 @@
+[
+ {
+  "id": "k20",
+  "salah": "أن يعفوا عنه",
+  "benar": "أن يعفو عنه",
+  "alasan": "alif berlebih di akhir kata kerja tunggal; subjeknya Allah sehingga seharusnya an ya'fuwa (tunggal)"
+ },
+ {
+  "id": "k26a",
+  "salah": "الربيع بن خيثم",
+  "benar": "الربيع بن خثيم",
+  "alasan": "huruf ya dan tsa tertukar; nama tabi'in masyhur ini adalah ar-Rabi' bin Khutsaim"
+ },
+ {
+  "id": "k26a",
+  "salah": "حتى غشى عليه",
+  "benar": "حتى غشي عليه",
+  "alasan": "alif maqshurah tanpa titik seharusnya ya untuk fi'il majhul ghusyiya 'alaihi (ia pingsan)"
+ },
+ {
+  "id": "k26c",
+  "salah": "تعالي :",
+  "benar": "تعالى :",
+  "alasan": "huruf ya bertitik di akhir seharusnya alif maqshurah untuk lafaz ta'ala"
+ },
+ {
+  "id": "k26c",
+  "salah": "مستوفرا",
+  "benar": "مستوفزا",
+  "alasan": "huruf zay kehilangan titik menjadi ra; maknanya mustaufizan, duduk bersiap hendak bangkit karena takut"
+ },
+ {
+  "id": "k50",
+  "salah": "لا يجلس قوما",
+  "benar": "لا يجلس قوم",
+  "alasan": "alif manshub berlebih; seharusnya qaumun marfu' sebagai subjek kata kerja la yajlisu"
+ },
+ {
+  "id": "k50",
+  "salah": "ولم يخص مكان",
+  "benar": "ولم يخص مكانا",
+  "alasan": "alif tanwin manshub hilang pada objek makanan; sesuai kalimat berikutnya 'ayyana lana makanan"
+ },
+ {
+  "id": "k50",
+  "salah": "الغفلات وو ",
+  "benar": "الغفلات و",
+  "alasan": "huruf wawu berlebih dan spasi keliru sebelum lafaz wallahi"
+ },
+ {
+  "id": "k63a",
+  "salah": "شدة علمهم",
+  "benar": "شدة عملهم",
+  "alasan": "huruf lam dan mim tertukar; maknanya syiddatu 'amalihim (kesungguhan amal mereka), sesuai naskah pembanding dan khuluq 58"
+ },
+ {
+  "id": "k63b",
+  "salah": "الشيخ أو الحسن",
+  "benar": "الشيخ أبو الحسن",
+  "alasan": "huruf ba hilang; nama ulama Kairo ini adalah asy-Syaikh Abu al-Hasan al-Ghamri, sesuai naskah pembanding"
+ },
+ {
+  "id": "k63b",
+  "salah": "وقد لقى",
+  "benar": "وقد لقي",
+  "alasan": "alif maqshurah tanpa titik seharusnya ya untuk kata kerja laqiya (bertemu)"
+ },
+ {
+  "id": "k63b",
+  "salah": "وأخذ بدلها",
+  "benar": "وآخذ بدلها",
+  "alasan": "tanda mad hilang pada hamzah; maknanya wa akhudza badalaha (lalu aku mengambil gantinya), sesuai naskah pembanding"
+ },
+ {
+  "id": "k63b",
+  "salah": "صاحبه إلا كيد",
+  "benar": "صاحبه الاكيد",
+  "alasan": "kata al-akid (sahabat karib) terpecah spasi dan salah alif menjadi illa kaid; sesuai naskah pembanding"
+ }
+]
