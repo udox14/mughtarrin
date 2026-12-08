@@ -1,0 +1,4 @@
+{
+  "selesai": ["k91", "k117a", "k117b", "k117c", "k121", "k144a", "k144b"],
+  "catatan": "Seluruh paket 13 Jilid 2 (4 khuluq, 7 unit: k91, k117a-k117c, k121, k144a-k144b) selesai dan lulus cek_mutu.py --paket 2 13 --lengkap serta cek_mutu.py tokoh dengan TOTAL ISSUES: 0. Termasuk 1 SVG cermin di k117b, 2 tokoh baru di syarah/tokoh-tambahan/j2-p13.json ('Amr bin al-'Ash, Salim bin 'Abdillah bin 'Umar), dan 11 koreksi salah cetak jelas di sumber/koreksi/j2-p13.json."
+}

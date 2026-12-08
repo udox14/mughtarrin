@@ -1,0 +1,4 @@
+{
+ "selesai": ["k110", "k123", "k146a", "k146b", "k148a", "k148b", "k148c", "k148d"],
+ "catatan": "Seluruh Paket 10 Jilid 2 (4 khuluq, 8 unit: k110, k123, k146a, k146b, k148a, k148b, k148c, k148d) selesai dan lulus cek_mutu.py --paket 2 10 --lengkap serta cek_mutu.py tokoh dengan TOTAL ISSUES: 0. Termasuk 1 SVG cermin di k146a, 3 tokoh baru di syarah/tokoh-tambahan/j2-p10.json, dan 16 koreksi salah cetak jelas di sumber/koreksi/j2-p10.json (termasuk koreksi wajib tahun kolofon k148d 761 H menjadi 961 H beserta penjelasannya di ex dan kr)."
+}

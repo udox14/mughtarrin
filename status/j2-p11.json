@@ -1,0 +1,4 @@
+{
+  "selesai": ["k100", "k105", "k107a", "k107b", "k130a", "k130b", "k130c"],
+  "catatan": "Seluruh Paket 11 Jilid 2 selesai 100% (4 khuluq, 7 unit: k100, k105, k107a, k107b, k130a, k130b, k130c) dengan TOTAL ISSUES: 0 (cek_mutu.py --paket 2 11 --lengkap = 0 dan cek_mutu.py tokoh = 0). Tambahan: 1 tokoh baru (Hatim ath-Tha'i) di syarah/tokoh-tambahan/j2-p11.json, 16 koreksi salah cetak jelas di sumber/koreksi/j2-p11.json, dan 1 SVG cermin di k100."
+}

@@ -1,0 +1,4 @@
+{
+ "selesai": ["k93", "k119a", "k119b", "k140a", "k140b", "k140c", "k140d", "k140e"],
+ "catatan": "Seluruh Paket 2 Jilid 2 (3 khuluq, 8 unit: k93, k119a–k119b, k140a–k140e) selesai dengan TOTAL ISSUES: 0. Termasuk 1 SVG tangga (k140a) dan 9 koreksi salah cetak di sumber/koreksi/j2-p2.json. Seluruh tokoh sudah tersedia di syarah/tokoh.json (cek_mutu.py tokoh = 0)."
+}

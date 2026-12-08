@@ -1,0 +1,68 @@
+[
+  {
+    "id": "k91",
+    "salah": "يقول : ألزموا الجلوس",
+    "benar": "يقول : الزموا الجلوس",
+    "alasan": "hamzah qatha' keliru untuk fi'il amr tsulatsi lazima; seharusnya hamzah washal ilzamu (tetapilah)"
+  },
+  {
+    "id": "k117a",
+    "salah": "لا تؤاخي أحدا",
+    "benar": "لا تؤاخ أحدا",
+    "alasan": "huruf ya' berlebih pada fi'il mu'tal akhir yang majzum setelah la nahiyah; seharusnya la tu'akhi"
+  },
+  {
+    "id": "k117b",
+    "salah": "كما إنه لم نجد",
+    "benar": "كما أنه لم نجد",
+    "alasan": "hamzah anna setelah kama tercetak kasrah di bawah alif; seharusnya fathah (kama annahu)"
+  },
+  {
+    "id": "k117c",
+    "salah": "وبادر رجاله",
+    "benar": "وباد رجاله",
+    "alasan": "huruf ra' berlebih akibat pengulangan kata sesudahnya; seharusnya wa bada rijaluhu (lenyap orang-orangnya) sesuai makna dan wazan syair"
+  },
+  {
+    "id": "k117c",
+    "salah": "فمن أخوان الطريق",
+    "benar": "فمن إخوان الطريق",
+    "alasan": "hamzah kasrah tercetak di atas alif; bentuk jamak yang benar adalah ikhwan"
+  },
+  {
+    "id": "k117c",
+    "salah": "على الأخوان كلهم",
+    "benar": "على الإخوان كلهم",
+    "alasan": "hamzah kasrah tercetak di atas alif; bentuk jamak yang benar adalah al-ikhwan"
+  },
+  {
+    "id": "k117c",
+    "salah": "ولا تدعي أنك",
+    "benar": "ولا تدع أنك",
+    "alasan": "huruf ya' berlebih pada fi'il mu'tal akhir yang majzum setelah la nahiyah; seharusnya la tadda'i sesuai cetakan pembanding"
+  },
+  {
+    "id": "k121",
+    "salah": "من رقة الغفلة",
+    "benar": "من رقدة الغفلة",
+    "alasan": "huruf dal hilang; seharusnya raqdatil ghaflah (tidur kelalaian), sesuai cetakan pembanding"
+  },
+  {
+    "id": "k121",
+    "salah": "أعطوا ما وجدتم في قلوبكم",
+    "benar": "أعطوا من وجدتم في قلوبكم",
+    "alasan": "kata man (siapa yang) tercetak ma; konteksnya orang yang menimbulkan rasa iba di hati, sesuai cetakan pembanding"
+  },
+  {
+    "id": "k121",
+    "salah": "للمتصدق أن يبقى لنفسه",
+    "benar": "للمتصدق أن يبقي لنفسه",
+    "alasan": "huruf ya' akhir tercetak tanpa titik (alif maqshurah); fi'il muta'addi yang dimaksud adalah yubqiya (menyisakan) bagi objek syai'an"
+  },
+  {
+    "id": "k144a",
+    "salah": "أي وهم ويشتهونه",
+    "benar": "أي وهم يشتهونه",
+    "alasan": "huruf wawu berlebih pada awal kata yasytahunahu; seharusnya ay wa hum yasytahunahu sesuai cetakan pembanding"
+  }
+]

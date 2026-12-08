@@ -1,0 +1,4 @@
+{
+ "selesai": ["k96", "k102a", "k102b", "k147a", "k147b", "k147c", "k147d", "k147e"],
+ "catatan": "Seluruh Paket 4 Jilid 2 (3 khuluq: k96, k102, k147; 8/8 unit) selesai dan lulus cek_mutu.py --paket 2 4 --lengkap serta cek_mutu.py tokoh dengan TOTAL ISSUES: 0. Termasuk 1 SVG radial di k102b (peta syukur 7 anggota badan Bisyr al-Hafi), 6 tokoh baru di syarah/tokoh-tambahan/j2-p4.json, dan 14 koreksi salah cetak jelas di sumber/koreksi/j2-p4.json."
+}

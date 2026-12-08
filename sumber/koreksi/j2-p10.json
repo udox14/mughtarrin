@@ -1,0 +1,18 @@
+[
+ {"id": "k110", "salah": "يتسم هؤلاء", "benar": "يتسم به هؤلاء", "alasan": "dhamir 'aid 'bihi' terlewat pada shilah maushul 'ma yattasimu bihi ha'ula'i'; sesuai pula dengan naskah cetakan pembanding"},
+ {"id": "k123", "salah": "فإن لم يأت لنا أذى", "benar": "فإنه لم يأت لنا أذى", "alasan": "huruf ha' dhamir sya'n terlewat sehingga susunan rusak menjadi syarat; sesuai naskah pembanding 'fa-innahu lam ya'ti lana adzan'"},
+ {"id": "k123", "salah": "إن الأمام الشافعي", "benar": "أن الإمام الشافعي", "alasan": "setelah kata kerja 'balaghana' semestinya 'anna' dan 'al-imam' dengan hamzah di bawah alif, bukan 'al-amam'"},
+ {"id": "k123", "salah": "واعذر أخالك", "benar": "واعذر أخاك", "alasan": "huruf lam berlebih karena salah cetak; yang dimaksud 'akhaka' (saudaramu) sesuai konteks dan naskah pembanding"},
+ {"id": "k146a", "salah": "نراك ننطق", "benar": "نراك تنطق", "alasan": "huruf ta' tertukar nun karena salah cetak; maknanya 'yang kami lihat engkau ucapkan' (tanthiqu biha), sesuai naskah pembanding"},
+ {"id": "k146a", "salah": "ووقع مثل هذا", "benar": "ووقوع مثل هذا", "alasan": "huruf wawu kedua pada mashdar 'wuqu'' terlewat sehingga susunan mubtada' bagi 'yakunu' rusak; sesuai naskah pembanding"},
+ {"id": "k146b", "salah": "فهو معلون", "benar": "فهو ملعون", "alasan": "huruf lam dan 'ain tertukar karena salah cetak; yang dimaksud 'mal'un' (terlaknat), sesuai naskah pembanding"},
+ {"id": "k148a", "salah": "أحاط شخصي بالزناة", "benar": "أحاط سخطي بالزناة", "alasan": "titik sin dan tha' tertukar menjadi syin dan shad; yang dimaksud 'sakhathi' (murka-Ku telah meliputi para pezina), sesuai akidah dan naskah pembanding"},
+ {"id": "k148b", "salah": "ولو إني أحببتهم", "benar": "ولو أني أحببتهم", "alasan": "setelah huruf syarat 'lau' semestinya 'anni' dengan hamzah fathah, sesuai kaidah nahwu dan naskah pembanding"},
+ {"id": "k148b", "salah": "الأشراف ترتفع الأذلة", "benar": "الأشراف وترتفع الأذلة", "alasan": "huruf wawu 'athaf terlewat; sesuai naskah pembanding 'wa tartafi'u al-adzillah'"},
+ {"id": "k148b", "salah": "أخر سته عن نطق", "benar": "أخرسته عن نطق", "alasan": "kata kerja 'akhrastuhu' (Aku bisukan dia) terpecah menjadi dua bagian karena salah cetak; sesuai naskah pembanding"},
+ {"id": "k148c", "salah": "مس فرجه حرام", "benar": "مس فرجه حراما", "alasan": "alif tanwin manshub pada maf'ul bih 'haraman' terlewat; sesuai kaidah nahwu dan naskah pembanding"},
+ {"id": "k148c", "salah": "النارو زبانيتها", "benar": "النار وزبانيتها", "alasan": "huruf wawu 'athaf salah menempel pada kata sebelumnya; yang dimaksud 'an-nara wa zabaniyataha'"},
+ {"id": "k148d", "salah": "يجعل أخر كلامنا", "benar": "يجعل آخر كلامنا", "alasan": "alif madda pada 'akhir' tercetak hamzah biasa; maknanya 'akhir ucapan kita', bukan 'lain'"},
+ {"id": "k148d", "salah": "سنة أحدى وستين", "benar": "سنة إحدى وستين", "alasan": "hamzah pada kata 'ihda' semestinya kasrah di bawah alif"},
+ {"id": "k148d", "salah": "وسبعمائة", "benar": "وتسعمائة", "alasan": "salah cetak tahun kolofon 761 H yang mustahil karena al-Imam asy-Sya'rani lahir 898 H, wafat 973 H, dan kitab berjudul akhir abad ke-10 H; yang benar 961 H"}
+]
