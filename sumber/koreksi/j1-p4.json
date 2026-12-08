@@ -1,0 +1,16 @@
+[
+ {"id": "k5", "salah": "هيهب", "benar": "هبهب", "alasan": "titik huruf ba tertukar ya; nama lembah di neraka dalam riwayat masyhur adalah Habhab (هبهب)"},
+ {"id": "k5", "salah": "أغلاظك", "benar": "إغلاظك", "alasan": "hamzah qatha' kasrah tercetak di atas; bentuk mashdarnya ighlazhuka (kasarnya ucapanmu)"},
+ {"id": "k5", "salah": "أن قلت زهدا", "benar": "إن قلت زهدا", "alasan": "hamzah in syarthiyah tercetak di atas; sejajar dengan frasa berikutnya wa in qultu faqran"},
+ {"id": "k5", "salah": "فقال أني أخشى", "benar": "فقال إني أخشى", "alasan": "hamzah inna setelah fi'il qala wajib kasrah (inni akhsya)"},
+ {"id": "k11b", "salah": "ولده وو ", "benar": "ولده و", "alasan": "huruf wawu ganda dan spasi salah cetak sebelum lafzhul jalalah; yang dimaksud sumpah wallahi (demi Allah)"},
+ {"id": "k11c", "salah": "سفيان بين عيينة", "benar": "سفيان بن عيينة", "alasan": "huruf ya berlebih pada kata bin; nama tokohnya Sufyan bin 'Uyainah"},
+ {"id": "k11c", "salah": "الملكان الكتابان", "benar": "الملكان الكاتبان", "alasan": "posisi huruf alif tertukar; yang dimaksud al-malakan al-katiban (dua malaikat pencatat amal)"},
+ {"id": "k11d", "salah": "الربيع بن خيثم", "benar": "الربيع بن خثيم", "alasan": "huruf ya dan tsa tertukar; nama tokoh tabi'in Kufah ini adalah ar-Rabi' bin Khutsaim"},
+ {"id": "k11d", "salah": "كهمش بن الحسن", "benar": "كهمس بن الحسن", "alasan": "huruf sin tercetak syin; nama tabi'in Bashrah ini adalah Kahmas bin al-Hasan"},
+ {"id": "k11d", "salah": "يظن إن", "benar": "يظن أن", "alasan": "hamzah anna setelah fi'il yazhunnu wajib fathah (anna Allaha)"},
+ {"id": "k17", "salah": "لما لا تتفكر", "benar": "لم لا تتفكر", "alasan": "huruf alif berlebih pada istifham lima (mengapa); sejajar dengan kalimat sebelumnya lima la tadzkuru"},
+ {"id": "k17", "salah": "يقول مردودا عليه السلام", "benar": "يقول مر داود عليه السلام", "alasan": "dua kata tergabung dan tertukar hurufnya; yang dimaksud marra Dawudu 'alaihissalam (Nabi Dawud melewati tungku)"},
+ {"id": "k76", "salah": "لا تحسد أحد", "benar": "لا تحسد أحدا", "alasan": "alif tanwin manshub di akhir kata hilang; posisi ahadan adalah maf'ul bih (jangan dengki kepada seorang pun)"},
+ {"id": "k76", "salah": "يحبون أنبيائهم", "benar": "يحبون أنبياءهم", "alasan": "penulisan hamzah manshub keliru di atas nabirah; sebagai maf'ul bih yang tepat adalah anbiya'ahum (أنبياءهم)"}
+]

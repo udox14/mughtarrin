@@ -1,0 +1,122 @@
+[
+  {
+    "id": "k8",
+    "salah": "لعبادة الثقلين",
+    "benar": "كعبادة الثقلين",
+    "alasan": "huruf kaf tertukar lam; maknanya ka-'ibadat ats-tsaqalain (seperti ibadah jin dan manusia)"
+  },
+  {
+    "id": "k8",
+    "salah": "يوم القيام بين",
+    "benar": "يوم القيامة بين",
+    "alasan": "huruf ta marbutah di akhir kata al-Qiyamah hilang karena salah cetak"
+  },
+  {
+    "id": "k8",
+    "salah": "أنه ابتلى بحب",
+    "benar": "أنه ابتلي بحب",
+    "alasan": "huruf ya di akhir kata tercetak alif maqshurah tanpa titik; yang dimaksud ubtuliya (diuji)"
+  },
+  {
+    "id": "k8",
+    "salah": "هو خبر من قرين",
+    "benar": "هو خير من قرين",
+    "alasan": "titik ya tertukar ba; maknanya khairun min qarinis su' (lebih baik daripada teman yang buruk)"
+  },
+  {
+    "id": "k8",
+    "salah": "يقول : ولى",
+    "benar": "يقول : ولي",
+    "alasan": "huruf ya di akhir kata tercetak alif maqshurah tanpa titik; yang dimaksud waliyyullah (wali Allah)"
+  },
+  {
+    "id": "k56",
+    "salah": "إنما تنقل لهؤلاء",
+    "benar": "إنما ننقل لهؤلاء",
+    "alasan": "titik huruf nun tertukar ta; konteksnya ucapan pembicara (nanqulu, kami menukil), selaras dengan 'minna' di akhir kalimat"
+  },
+  {
+    "id": "k56",
+    "salah": "وجود الإبدال",
+    "benar": "وجود الأبدال",
+    "alasan": "hamzah tercetak di bawah alif; yang dimaksud al-abdal (jamak badal), sesuai ejaan أبدال di paragraf yang sama"
+  },
+  {
+    "id": "k56",
+    "salah": "الإبدال بالشام",
+    "benar": "الأبدال بالشام",
+    "alasan": "hamzah tercetak di bawah alif; yang dimaksud al-abdal (para wali abdal)"
+  },
+  {
+    "id": "k56",
+    "salah": "لولا الإبدال",
+    "benar": "لولا الأبدال",
+    "alasan": "hamzah tercetak di bawah alif; yang dimaksud al-abdal (para wali abdal)"
+  },
+  {
+    "id": "k56",
+    "salah": "ولو الريح لأنتن",
+    "benar": "ولولا الريح لأنتن",
+    "alasan": "kata la pada laula hilang karena salah cetak; sejajar dengan rangkaian walawla sebelumnya"
+  },
+  {
+    "id": "k62",
+    "salah": "من رضى من الدنيا",
+    "benar": "من رضي من الدنيا",
+    "alasan": "huruf ya di akhir kata kerja tercetak alif maqshurah tanpa titik; yang dimaksud radhiya (ridha)"
+  },
+  {
+    "id": "k62",
+    "salah": "الزمان ابتلى بالذل",
+    "benar": "الزمان ابتلي بالذل",
+    "alasan": "huruf ya di akhir kata kerja pasif tercetak alif maqshurah tanpa titik; yang dimaksud ubtuliya (diuji)"
+  },
+  {
+    "id": "k62",
+    "salah": "المال ابتلى بخمس",
+    "benar": "المال ابتلي بخمس",
+    "alasan": "huruf ya di akhir kata kerja pasif tercetak alif maqshurah tanpa titik; yang dimaksud ubtuliya (diuji)"
+  },
+  {
+    "id": "k62",
+    "salah": "والشيخ على النبتيتي",
+    "benar": "والشيخ علي النبتيتي",
+    "alasan": "titik huruf ya pada nama 'Ali hilang sehingga tercetak huruf jar 'ala; sejajar dengan والشيخ علي البحيري sesudahnya"
+  },
+  {
+    "id": "k75a",
+    "salah": "يقدمون كسف الدراهم",
+    "benar": "يقدمون كسب الدراهم",
+    "alasan": "huruf fa tertukar ba; maknanya kasb ad-darahim (mencari uang halal)"
+  },
+  {
+    "id": "k75a",
+    "salah": "تقع إلى",
+    "benar": "تقع",
+    "alasan": "kata ila berlebih karena salah cetak; susunan aslinya la taqa'u 'ala yadai (tidak terjadi melalui tangan)"
+  },
+  {
+    "id": "k75a",
+    "salah": "علي يدي من",
+    "benar": "على يدي من",
+    "alasan": "huruf jar 'ala tercetak dengan titik ya ('ali)"
+  },
+  {
+    "id": "k75b",
+    "salah": "وليمة أخذ منها رغيفا",
+    "benar": "وليمة أخذ معه رغيفا",
+    "alasan": "kata ma'ahu (bersamanya) tercetak minha; konteksnya Sufyan membawa roti sendiri ke jamuan"
+  },
+  {
+    "id": "k75b",
+    "salah": "هلا نأكل من خبزي",
+    "benar": "هلا تأكل من خبزي",
+    "alasan": "titik huruf ta tertukar nun; tuan rumah bertanya kepada Sufyan: mengapa engkau tidak makan dari rotiku?"
+  },
+  {
+    "id": "k75b",
+    "salah": "يأخذ منها رغيفا",
+    "benar": "يأخذ معه رغيفا",
+    "alasan": "kata ma'ahu (bersamanya) tercetak minha; konteksnya Syaikh Muhammad bin 'Inan membawa roti sendiri saat diundang walimah"
+  }
+]

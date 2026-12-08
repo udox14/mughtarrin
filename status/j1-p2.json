@@ -1,0 +1,4 @@
+{
+ "selesai": ["m1", "m2", "m3", "m4", "m5", "m6", "m7", "k21", "k64"],
+ "catatan": "Paket 2 Jilid 1 selesai 100% (m1 dipertahankan apa adanya; m2-m7, k21, k64 baru ditulis). Semua lulus cek_mutu.py --paket 1 2 --lengkap = 0 dan cek_mutu.py tokoh = 0. Ditambahkan 13 tokoh baru di syarah/tokoh-tambahan/j1-p2.json, 17 koreksi salah cetak jelas di sumber/koreksi/j1-p2.json, dan 1 SVG tangga niat pada k64."
+}

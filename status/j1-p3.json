@@ -1,0 +1,4 @@
+{
+ "selesai": ["k3", "k34", "k79a", "k79b", "k79c", "k79d", "k79e", "k79f", "k81"],
+ "catatan": "Seluruh 9 unit Paket 3 Jilid 1 (k3, k34, k79a-k79f, k81) selesai, 17 tokoh tambahan di syarah/tokoh-tambahan/j1-p3.json, 12 koreksi salah cetak di sumber/koreksi/j1-p3.json, 1 SVG Venn di k79e. Semua cek_mutu.py = TOTAL ISSUES: 0."
+}

@@ -1,0 +1,19 @@
+[
+ {"id": "m2", "salah": "مساعدة لي على الخبر", "benar": "مساعدة لي على الخير", "alasan": "titik ya tertukar ba; maknanya 'membantuku di atas kebaikan' (al-khair)"},
+ {"id": "m2", "salah": "وذلك لسر استحضار", "benar": "وذلك لعسر استحضار", "alasan": "huruf 'ain hilang; maknanya 'karena sulitnya pengarang menghadirkan seluruhnya' (li 'usri)"},
+ {"id": "m2", "salah": "منطوقها ومفهوما", "benar": "منطوقها ومفهومها", "alasan": "huruf ha hilang; maknanya 'yang tersurat dan yang tersirat darinya' (wa mafhumuha)"},
+ {"id": "m3", "salah": "عنه بعد الفترة", "benar": "عنهم بعد الفترة", "alasan": "huruf mim jamak hilang; dhamir kembali kepada 'al-qaum' (kaum sufi/salaf)"},
+ {"id": "m3", "salah": "يستسقي به الغيث", "benar": "يستسقى به الغيث", "alasan": "alif maqshurah tertukar ya; bentuk majhul yang benar adalah yustasqa bihi al-ghaits (dimintakan hujan dengannya)"},
+ {"id": "m3", "salah": "كسيدي على المرصفي", "benar": "كسيدي علي المرصفي", "alasan": "alif maqshurah tertukar ya; nama beliau adalah Sayyidi 'Ali al-Marshafi"},
+ {"id": "m3", "salah": "فحصل السلطان عبرة", "benar": "فحصل للسلطان عبرة", "alasan": "huruf lam jar hilang; maknanya 'maka timbullah pelajaran bagi Sultan' (li as-sulthan)"},
+ {"id": "m4", "salah": "دخل على شيخ منهم", "benar": "دخل علي شيخ منهم", "alasan": "titik ya hilang; maknanya 'masuk menemuiku' ('alayya), bukan huruf jar 'ala"},
+ {"id": "m4", "salah": "قدمه لي وعلى حسابه", "benar": "قدمه لي وعلي حسابه", "alasan": "titik ya hilang; maknanya 'atas tanggunganku hisabnya' (wa 'alayya hisabuhu)"},
+ {"id": "m5", "salah": "كالميزان الذين يتبين به", "benar": "كالميزان الذي يتبين به", "alasan": "huruf nun berlebih; ism maushul untuk mufrad al-mizan adalah alladzi"},
+ {"id": "m5", "salah": "والصالح من الصالح", "benar": "والصالح من الطالح", "alasan": "huruf tha tertukar shad; pasangan kata yang benar adalah ash-shalih min ath-thalih (yang saleh dari yang jahat)"},
+ {"id": "m5", "salah": "أحدا يعتد في أحد", "benar": "أحدا يعتقد في أحد", "alasan": "huruf qaf hilang; maknanya 'mempercayai/berbaik sangka kepada salah seorang syaikh' (ya'taqid)"},
+ {"id": "m6", "salah": "من العهود من كشف الغمة", "benar": "من العهود ومن كشف الغمة", "alasan": "huruf wawu 'athaf hilang di antara nama dua kitab: al-'Uhud wa min Kasyf al-Ghummah"},
+ {"id": "m6", "salah": "ولم يستبريء لدينه", "benar": "ولم يستبرئ لدينه", "alasan": "salah cetak penulisan hamzah akhir; bentuk majzum yang benar adalah yastabri'"},
+ {"id": "m6", "salah": "والأخص الصالح الشيخ", "benar": "والأخ الصالح الشيخ", "alasan": "huruf shad berlebih; gelar yang dipakai berulang pada daftar ini adalah al-akh ash-shalih"},
+ {"id": "k21", "salah": "لما كانت يد السارق", "benar": "لم كانت يد السارق", "alasan": "alif berlebih pada kata tanya lima (mengapa) yang dimasuki huruf jar lam"},
+ {"id": "k21", "salah": "خمسة دارهم", "benar": "خمسة دراهم", "alasan": "huruf alif dan ra tertukar; jamak dirham yang benar adalah darahim"}
+]

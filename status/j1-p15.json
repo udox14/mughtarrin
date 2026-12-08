@@ -1,0 +1,4 @@
+{
+  "selesai": ["k6a", "k6b", "k8", "k36", "k56", "k57", "k62", "k75a", "k75b"],
+  "catatan": "Seluruh paket 15 Jilid 1 selesai (9/9 unit; k6a/k6b acuan emas tidak diubah; 7 unit baru: k8, k36, k56, k57, k62, k75a, k75b). cek_mutu.py --paket 1 15 --lengkap = TOTAL ISSUES: 0. Tambah 2 tokoh (Mu'awiyah bin Abi Sufyan, Ibnu Taimiyyah) di syarah/tokoh-tambahan/j1-p15.json dan 20 koreksi salah cetak jelas di sumber/koreksi/j1-p15.json. 2 SVG dibuat (k8 cermin, k75b venn)."
+}

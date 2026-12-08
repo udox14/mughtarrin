@@ -1,0 +1,98 @@
+[
+ {
+  "id": "k18",
+  "salah": "يقول كما أراد",
+  "benar": "يقول كم أراد",
+  "alasan": "kelebihan huruf alif pada kam (betapa sering); konteksnya 'betapa sering musuh manusia hendak mencelakainya'"
+ },
+ {
+  "id": "k18",
+  "salah": "وكان انظروا",
+  "benar": "ولكن انظروا",
+  "alasan": "salah cetak pada wa lakin (tetapi); konteksnya lawan dari larangan sebelumnya 'jangan lihat pujian orang awam, tetapi lihatlah pujian ahli zuhud'"
+ },
+ {
+  "id": "k25a",
+  "salah": "ليكونوا أعوانه له",
+  "benar": "ليكونوا أعوانا له",
+  "alasan": "salah cetak pada a'wanan (para penolong); tidak tepat memakai dhamir -hu sekaligus diikuti lahu"
+ },
+ {
+  "id": "k25b",
+  "salah": "وأرفع القدر من تحتها",
+  "benar": "وأرفع القذر من تحتها",
+  "alasan": "hilang satu titik pada huruf dzal (al-qadzar, kotoran); konteksnya membersihkan kotoran ibunya dan sesuai cetakan pembanding"
+ },
+ {
+  "id": "k25b",
+  "salah": "فأرسل إلى سليمان",
+  "benar": "فأرسل إلي سليمان",
+  "alasan": "huruf ya mutakallim (ilayya, kepadaku) tercetak alif maqsurah (ila); konteksnya Sulaiman bin 'Ali mengirim uang kepada Kahmas"
+ },
+ {
+  "id": "k25b",
+  "salah": "وكان مورق العلجى",
+  "benar": "وكان مورق العجلي",
+  "alasan": "huruf jim dan lam tertukar pada nisbat al-'Ijli (Muwarriq al-'Ijli, tabi'in terkenal dari Bashrah)"
+ },
+ {
+  "id": "k25b",
+  "salah": "ما كان يليان",
+  "benar": "ما كانا يليان",
+  "alasan": "hilang alif mutsanna pada kanaa (keduanya dahulu mengurus), sesuai kata kerja dual yaliyani sesudahnya"
+ },
+ {
+  "id": "k25b",
+  "salah": "فلا يقل لهم أف",
+  "benar": "فلا يقل لهما أف",
+  "alasan": "hilang alif mutsanna pada lahuma (kepada kedua orang tuanya), sesuai lafaz QS. al-Isra': 23 sebelumnya"
+ },
+ {
+  "id": "k25b",
+  "salah": "من رائحة قذرة",
+  "benar": "من رائحة قذره",
+  "alasan": "ha dhamir (qadzarihi, kotoran anak itu saat kecil) tercetak ta marbuthah"
+ },
+ {
+  "id": "k25b",
+  "salah": "وولى من قذرهما",
+  "benar": "وولي من قذرهما",
+  "alasan": "huruf ya pada kata kerja waliya (mengurus) tercetak alif maqsurah (walla, berpaling); konteksnya anak mengurus kotoran kedua orang tuanya"
+ },
+ {
+  "id": "k46",
+  "salah": "فطلب لي الذكر",
+  "benar": "فطاب لي الذكر",
+  "alasan": "huruf alif pada thaba (terasa nikmat/lezat) tercetak lam (thalaba); sesuai cetakan pembanding dan konteks kelezatan dzikir malam"
+ },
+ {
+  "id": "k46",
+  "salah": "فاتني ورد في الصلاة",
+  "benar": "فاتني وردي في الصلاة",
+  "alasan": "hilang ya mutakallim pada wirdi (wiridku); sesuai kalimat sebelumnya 'qad kana li wirdun' dan cetakan pembanding"
+ },
+ {
+  "id": "k53a",
+  "salah": "الربيع بن خيثم",
+  "benar": "الربيع بن خثيم",
+  "alasan": "huruf ya dan tsa tertukar pada nama tabi'in ar-Rabi' bin Khutsaim (خثيم)"
+ },
+ {
+  "id": "k53b",
+  "salah": "كمال مقامة المعرفة",
+  "benar": "كمال مقام المعرفة",
+  "alasan": "kelebihan ta marbuthah pada kata maqam (kedudukan); sesuai konteks dan cetakan pembanding"
+ },
+ {
+  "id": "k53b",
+  "salah": "ويستقرأ أهل الجنة",
+  "benar": "ويستقر أهل الجنة",
+  "alasan": "kelebihan huruf alif hamzah pada yastaqirru (menetap); konteksnya penghuni surga menetap di surga, sesuai cetakan pembanding"
+ },
+ {
+  "id": "k53b",
+  "salah": "كمل الأولياء الذي لا يشغلهم",
+  "benar": "كمل الأولياء الذين لا يشغلهم",
+  "alasan": "hilang huruf nun pada isim maushul jamak alladzina; merujuk kepada kummal al-auliya' (jamak) dan diikuti kata kerja jamak yasyghaluhum"
+ }
+]

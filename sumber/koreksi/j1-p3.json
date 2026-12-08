@@ -1,0 +1,14 @@
+[
+ {"id": "k79a", "salah": "قلما تثبت مع قلوب", "benar": "قلما تثبت معه قلوب", "alasan": "huruf ha dhamir pada ma'ahu hilang; sesuai ungkapan masyhur al-Hasan al-Bashri (qallama tatsbutu ma'ahu qulub al-hamqa)"},
+ {"id": "k79b", "salah": "الربيع بن خيثم", "benar": "الربيع بن خثيم", "alasan": "huruf ya dan tsa tertukar; nama tabi'in agung Kufah ini adalah ar-Rabi' bin Khutsaim (w. sekitar 65 H)"},
+ {"id": "k79b", "salah": "الحاتم الأصم", "benar": "حاتم الأصم", "alasan": "tambahan alif-lam pada nama diri Hatim; yang dimaksud adalah Hatim al-Ashamm sebagaimana tertulis benar di bagian lain khuluq ini"},
+ {"id": "k79b", "salah": "وتنكرت على نفسي", "benar": "وتنكرت علي نفسي", "alasan": "ya mutakallim pada 'alayya tertulis dengan alif maqsurah tanpa titik; seharusnya 'alayya nafsi (jiwaku terasa asing terhadapku)"},
+ {"id": "k79c", "salah": "ولم ترك بشر", "benar": "ولما ترك بشر", "alasan": "huruf alif hilang; seharusnya wa lamma taraka (dan tatkala Bisyr meninggalkan), karena fi'il setelahnya berbentuk madhi"},
+ {"id": "k79d", "salah": "هاشم الدستوائي", "benar": "هشام الدستوائي", "alasan": "posisi huruf alif tertukar; yang dipuji Syu'bah bin al-Hajjaj dalam riwayat masyhur adalah imam hadits Hisyam ad-Dastawa'i (w. 154 H)"},
+ {"id": "k79d", "salah": "من بعهدهم", "benar": "من بعدهم", "alasan": "huruf ha berlebih; seharusnya min ba'dihim (generasi sesudah mereka), sesuai pola kalimat berikutnya"},
+ {"id": "k79d", "salah": "حتى يعلموا بها", "benar": "حتى يعملوا بها", "alasan": "huruf lam dan mim tertukar; atsar masyhur Abu 'Abdirrahman as-Sulami berbunyi hatta ya'malu biha (hingga mereka mengamalkannya)"},
+ {"id": "k79f", "salah": "ليلا ونهار ،", "benar": "ليلا ونهارا ،", "alasan": "alif tanwin manshub pada naharan hilang; berpasangan dengan lailan (malam dan siang)"},
+ {"id": "k81", "salah": "أقسم على السائل", "benar": "أقسم علي السائل", "alasan": "ya mutakallim pada 'alayya tertulis dengan alif maqsurah tanpa titik; maknanya 'apabila peminta itu bersumpah kepadaku'"},
+ {"id": "k81", "salah": "أوصل على رسول", "benar": "أو صل على رسول", "alasan": "dua kata tergabung karena salah cetak; seharusnya aw shalli 'ala rasulillah (atau bershalawatlah kepada Rasulullah)"},
+ {"id": "k81", "salah": "بل أفحص قبل", "benar": "بل افحص قبل", "alasan": "hamzah washal pada fi'il amr tsulatsi ifhash tertulis dengan hamzah qatha'"}
+]

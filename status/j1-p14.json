@@ -1,0 +1,4 @@
+{
+ "selesai": ["k18", "k25a", "k25b", "k42", "k46", "k53a", "k53b", "k86"],
+ "catatan": "Seluruh paket 14 Jilid 1 selesai (6 khuluq, 8 unit, 5 tokoh baru, 16 koreksi salah cetak, 2 SVG: k25a radial & k46 tangga). Semua lolos cek_mutu.py dengan TOTAL ISSUES: 0."
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "id": "k16a",
+    "salah": "وهم يعلمون أعمال",
+    "benar": "وهم يعملون أعمال",
+    "alasan": "huruf lam dan mim tertukar; konteksnya mereka mengerjakan (ya'malun) amalan orang yang lupa mati, bukan mengetahui"
+  },
+  {
+    "id": "k16b",
+    "salah": "أما أنا قد هوناه",
+    "benar": "أما إنا قد هوناه",
+    "alasan": "hamzah di atas alif seharusnya di bawah alif (inna, sesungguhnya Kami) agar selaras dengan fi'il jamak hawwannahu"
+  },
+  {
+    "id": "k16b",
+    "salah": "فقيل به بعد موته",
+    "benar": "فقيل له بعد موته",
+    "alasan": "huruf lam tertukar ba; maknanya qila lahu, lalu ditanyakan kepadanya setelah wafatnya"
+  },
+  {
+    "id": "k16b",
+    "salah": "فلا تحابون",
+    "benar": "فلا تجابون",
+    "alasan": "titik jim hilang sehingga tercetak ha; maknanya fala tujabun, lalu kalian tidak dikabulkan"
+  },
+  {
+    "id": "k16b",
+    "salah": "مذكم أنت ميت",
+    "benar": "مذ كم أنت ميت",
+    "alasan": "dua kata tergabung karena salah cetak: mudz kam (sejak kapan engkau wafat)"
+  },
+  {
+    "id": "k16b",
+    "salah": "الربيع بن خيثم",
+    "benar": "الربيع بن خثيم",
+    "alasan": "huruf ya dan tsa tertukar; nama tokoh yang masyhur adalah ar-Rabi' bin Khutsaim"
+  },
+  {
+    "id": "k32",
+    "salah": "أما أجرا كاملا",
+    "benar": "إما أجرا كاملا",
+    "alasan": "hamzah di atas alif seharusnya di bawah alif (imma ... aw ..., adakalanya ... atau ...)"
+  },
+  {
+    "id": "k69",
+    "salah": "إذا لا فائدة للادخار",
+    "benar": "إذ لا فائدة للادخار",
+    "alasan": "huruf alif berlebih; maknanya idz (karena tidak ada faedah menimbun), bukan idza (apabila)"
+  },
+  {
+    "id": "k70",
+    "salah": "على إن كمال",
+    "benar": "على أن كمال",
+    "alasan": "hamzah di bawah alif seharusnya di atas alif ('ala anna, setelah huruf jar)"
+  },
+  {
+    "id": "k70",
+    "salah": "وحتى بجبهته",
+    "benar": "وحنى بجبهته",
+    "alasan": "titik nun tercetak dua menjadi ta; sesuai lafaz hadits hanaa (menundukkan dahinya)"
+  },
+  {
+    "id": "k70",
+    "salah": "ذلك ، فإنهم",
+    "benar": "ذلك ، فافهم",
+    "alasan": "salah cetak penutup khas pengarang fafham (maka pahamilah) yang tercetak fa-innahum"
+  }
+]

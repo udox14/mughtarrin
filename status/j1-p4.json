@@ -1,0 +1,4 @@
+{
+ "selesai": ["k5", "k11a", "k11b", "k11c", "k11d", "k17", "k31", "k33", "k76"],
+ "catatan": "Seluruh 6 khuluq (9 unit) Paket 4 Jilid 1 selesai dan lulus cek_mutu.py --paket 1 4 --lengkap (TOTAL ISSUES: 0). 1 SVG (cermin di k11a), 7 tokoh baru di syarah/tokoh-tambahan/j1-p4.json, 14 koreksi salah cetak di sumber/koreksi/j1-p4.json."
+}

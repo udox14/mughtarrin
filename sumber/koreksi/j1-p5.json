@@ -1,0 +1,14 @@
+[
+ {"id": "k1", "salah": "الجنيدر", "benar": "الجنيد", "alasan": "huruf ra berlebih di akhir nama; yang dimaksud al-Imam Abu al-Qasim al-Junaid"},
+ {"id": "k1", "salah": "دخل على شخص", "benar": "دخل علي شخص", "alasan": "ya mutakallim tercetak alif maqsurah tanpa titik; maknanya dakhala 'alayya (masuk menemuiku)"},
+ {"id": "k14a", "salah": "بن خيثم", "benar": "بن خثيم", "alasan": "huruf ya dan tsa tertukar; nama tabi'in masyhur ini adalah ar-Rabi' bin Khutsaim"},
+ {"id": "k14c", "salah": "بين رحلين", "benar": "بين رجلين", "alasan": "titik huruf jim hilang sehingga tercetak ha; maknanya dipapah di antara dua lelaki (baina rajulain)"},
+ {"id": "k14c", "salah": "يومى على وليلتي", "benar": "يومي علي وليلتي", "alasan": "ya mutakallim pada yaumi dan 'alayya tercetak tanpa titik; bait syair berbunyi yaumi 'alayya wa lailati"},
+ {"id": "k14c", "salah": "وددت أنى خرجت", "benar": "وددت أني خرجت", "alasan": "ya mutakallim tercetak alif maqsurah tanpa titik; maknanya anni (sungguh aku)"},
+ {"id": "k14d", "salah": "لا تعد على ذلك", "benar": "لا تعد علي ذلك", "alasan": "ya mutakallim tercetak alif maqsurah tanpa titik; maknanya 'alayya (jangan ulangi hal itu kepadaku)"},
+ {"id": "k14d", "salah": "لحقيقي أن يزهد", "benar": "لحقيق أن يزهد", "alasan": "huruf ya berlebih di akhir kata; ucapan masyhur al-Hasan al-Bashri berbunyi la-haqiqun (sungguh pantas)"},
+ {"id": "k39", "salah": "قد أعطى من الجاه", "benar": "قد أعطي من الجاه", "alasan": "ya pada fi'il pasif u'thiya tercetak alif maqsurah tanpa titik; maknanya telah dikaruniai kedudukan"},
+ {"id": "k39", "salah": "أحدا أعطى مثله", "benar": "أحدا أعطي مثله", "alasan": "ya pada fi'il pasif u'thiya tercetak alif maqsurah tanpa titik; maknanya diberi seperti itu"},
+ {"id": "k39", "salah": "بالقاهرة ، فرضى", "benar": "بالقاهرة ، فرضي", "alasan": "huruf ya pada kata radhiya tercetak alif maqsurah tanpa titik; maknanya semoga Allah meridai"},
+ {"id": "k52", "salah": "إذا حمى مجلسه", "benar": "إذا حمي مجلسه", "alasan": "ya pada fi'il hamiya (menghangat/penuh haru) tercetak alif maqsurah tanpa titik"}
+]
