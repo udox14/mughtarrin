@@ -1,0 +1,17 @@
+[
+ {"id": "k108", "salah": "ما تخالف علي", "benar": "ما تخاف علي", "alasan": "huruf lam berlebih karena salah cetak; yang dimaksud ma takhafu 'alayya (apa yang paling engkau khawatirkan atasku), sesuai hadits masyhur tentang lisan"},
+ {"id": "k108", "salah": "وقد مكث الربيع بن خيثم", "benar": "وقد مكث الربيع بن خثيم", "alasan": "huruf tsa dan ya tertukar; nama tabi'in yang benar adalah ar-Rabi' bin Khutsaim"},
+ {"id": "k108", "salah": "وكان الربيع بن خيثم", "benar": "وكان الربيع بن خثيم", "alasan": "huruf tsa dan ya tertukar; nama tabi'in yang benar adalah ar-Rabi' bin Khutsaim"},
+ {"id": "k108", "salah": "فإن يقرأ على ربكم", "benar": "فإنه يقرأ على ربكم", "alasan": "huruf ha dhamir hilang; maknanya fa-innahu yuqra'u 'ala rabbikum (sebab ia akan dibacakan di hadapan Tuhan kalian)"},
+ {"id": "k108", "salah": "يضع حجر في فمه", "benar": "يضع حجرا في فمه", "alasan": "alif tanwin manshub hilang; seharusnya hajaran sebagai maf'ul bih dari yadha'u"},
+ {"id": "k114", "salah": "وعدم المزاج معهم", "benar": "وعدم المزاح معهم", "alasan": "titik huruf ha tertukar menjadi jim; yang dimaksud 'adamul-muzah (tidak bercanda berlebihan dengan kawan safar), sesuai redaksi yang masyhur"},
+ {"id": "k116a", "salah": "فإنه من الميزان أثقل", "benar": "فإنه في الميزان أثقل", "alasan": "huruf jar fi tertukar menjadi min; maknanya lebih berat di dalam timbangan amal"},
+ {"id": "k116a", "salah": "يروح عل بابكم", "benar": "يروح على بابكم", "alasan": "alif maqshurah pada huruf jar 'ala hilang karena salah cetak"},
+ {"id": "k116a", "salah": "وكفى بالرواح والغد مسألة", "benar": "وكفى بالرواح والغدو مسألة", "alasan": "huruf waw di akhir al-ghuduww hilang; ia pasangan dari ar-rawah dan merujuk pada yaghdu wa yaruhu sebelumnya"},
+ {"id": "k116c", "salah": "فتقلوه بالرحب", "benar": "فتلقوه بالرحب", "alasan": "huruf qaf dan lam tertukar; yang dimaksud fa-talaqqauhu bir-rahb (maka sambutlah ia dengan lapang dada)"},
+ {"id": "k116c", "salah": "وكان الربيع بن خيثم", "benar": "وكان الربيع بن خثيم", "alasan": "huruf tsa dan ya tertukar; nama tabi'in yang benar adalah ar-Rabi' bin Khutsaim"},
+ {"id": "k134a", "salah": "إذا الناس لغو وبخشوعه", "benar": "إذا الناس لغوا وبخشوعه", "alasan": "alif fariqah pada fi'il madhi jamak laghau hilang; sejajar dengan namu, aftharu, dan dhahiku"},
+ {"id": "k134b", "salah": "مستنبطة بكفر ولا إمعان", "benar": "مستنبطة بفكر ولا إمعان", "alasan": "huruf fa dan kaf tertukar menjadi bi-kufr; seharusnya bi-fikr (dengan pemikiran), sesuai konteks kalimat berikutnya 'natijat al-fikr'"},
+ {"id": "k134b", "salah": "إلى جملة القرآن أسرع", "benar": "إلى حملة القرآن أسرع", "alasan": "titik huruf ha tertukar menjadi jim; yang dimaksud hamalatul-Qur'an (para penghafal Al-Qur'an), sesuai tafsir pengarang 'khalafu ma hummilu'"},
+ {"id": "k134b", "salah": "سنة يتلوا في النهار", "benar": "سنة يتلو في النهار", "alasan": "alif berlebih di akhir fi'il mudhari' mufrad yatlu"}
+]

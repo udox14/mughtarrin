@@ -1,0 +1,9 @@
+[
+ {"id": "k104a", "salah": "مناقبشتهم", "benar": "مناقشتهم", "alasan": "huruf ba berlebih karena salah cetak; yang dimaksud munaqasyatuhum (pemeriksaan ketat mereka terhadap diri sendiri), sesuai naskah pembanding"},
+ {"id": "k104b", "salah": "هذا الصباح", "benar": "هذا المصباح", "alasan": "huruf mim hilang karena salah cetak; konteksnya minyak lampu/pelita (zait al-mishbah), bukan waktu pagi (ash-shabah)"},
+ {"id": "k104b", "salah": "إذا بنى جدار أو خصا", "benar": "إذا بنى جدارا أو خصا", "alasan": "alif tanwin manshub hilang pada kata jidaran sebagai objek kata kerja bana, sejajar dengan kata khushshan setelahnya dan sesuai naskah pembanding"},
+ {"id": "k106b", "salah": "مطموسين البصائر", "benar": "مطموسي البصائر", "alasan": "huruf nun berlebih pada jamak mudzakkar salim yang menjadi mudhaf (mathmusi al-basha'ir), sesuai kaidah nahwu dan naskah pembanding"},
+ {"id": "k106b", "salah": "قول أبو معاوية", "benar": "قول أبي معاوية", "alasan": "huruf waw tertukar ya; seharusnya majrur sebagai mudhaf ilaih (qaulu Abi Mu'awiyah), sesuai naskah pembanding"},
+ {"id": "k106c", "salah": "إن لم نؤت من قبل النعم", "benar": "إنا لم نؤت من قبل النعم", "alasan": "huruf alif hilang pada kata inna (sesungguhnya kita), sejajar dengan rangkaian kama anna lam nu'ta sesudahnya dan sesuai naskah pembanding"},
+ {"id": "k122", "salah": "العدواة", "benar": "العداوة", "alasan": "posisi huruf alif dan waw tertukar karena salah cetak; yang dimaksud al-'adawah (permusuhan)"}
+]

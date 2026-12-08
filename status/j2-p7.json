@@ -1,0 +1,4 @@
+{
+ "selesai": ["k109a", "k109b", "k109c", "k109d", "k135a", "k135b", "k138", "k143"],
+ "catatan": "Seluruh paket 7 Jilid 2 (4 khuluq, 8/8 unit: k109a–k109d, k135a–k135b, k138, k143) selesai dan lulus cek_mutu.py --paket 2 7 --lengkap serta cek_mutu.py tokoh (TOTAL ISSUES: 0). Termasuk 2 SVG (cermin di k109b, tangga di k135a), 2 tokoh baru di syarah/tokoh-tambahan/j2-p7.json ('Ali bin 'Abdillah bin 'Abbas, Qais bin 'Ashim), dan 5 koreksi salah cetak jelas di sumber/koreksi/j2-p7.json."
+}

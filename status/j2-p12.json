@@ -1,0 +1,4 @@
+{
+ "selesai": ["k108", "k114", "k116a", "k116b", "k116c", "k134a", "k134b", "k145"],
+ "catatan": "Seluruh paket 12 Jilid 2 selesai (5 khuluq, 8 unit: k108, k114, k116a-c, k134a-b, k145). Lulus cek_mutu.py --paket 2 12 --lengkap = 0 dan cek_mutu.py tokoh = 0. Tambahan: 2 tokoh baru di syarah/tokoh-tambahan/j2-p12.json, 15 koreksi salah cetak jelas di sumber/koreksi/j2-p12.json, dan 2 SVG (venn di k116a, cermin di k134b)."
+}

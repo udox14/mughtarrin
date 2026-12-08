@@ -1,0 +1,4 @@
+{
+ "selesai": ["k97a", "k97b", "k98", "k132a", "k132b", "k132c", "k132d", "k132e"],
+ "catatan": "Seluruh Paket 5 Jilid 2 (3 khuluq, 8 unit: k97a, k97b, k98, k132a-k132e) selesai dan lulus cek_mutu.py --paket 2 5 --lengkap = TOTAL ISSUES: 0 serta cek_mutu.py tokoh = 0. Memuat 2 SVG (cermin di k98, radial di k132a) dan 16 koreksi salah cetak jelas di sumber/koreksi/j2-p5.json; seluruh tokoh masyhur telah tersedia di syarah/tokoh.json."
+}

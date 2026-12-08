@@ -1,0 +1,18 @@
+[
+ {"id": "k97a", "salah": "حماد بن يزيد", "benar": "حماد بن زيد", "alasan": "huruf ya berlebih pada nama ayahnya; yang dimaksud imam besar Bashrah Hammad bin Zaid (terverifikasi pada edisi lain dan khuluq sebelumnya)"},
+ {"id": "k97a", "salah": "إلا مستوفرا على قدميه", "benar": "إلا مستوفزا على قدميه", "alasan": "titik huruf zay hilang sehingga tercetak ra; maknanya mustaufizan (duduk siaga bertumpu pada ujung kaki)"},
+ {"id": "k97a", "salah": "لاخترت أن أكون رماد", "benar": "لاخترت أن أكون رمادا", "alasan": "alif tanwin manshub pada khabar akuna hilang; selaras dengan kalimat sebelumnya an ashira ramadan"},
+ {"id": "k97b", "salah": "السري السقطيو بشر الحافي", "benar": "السري السقطي وبشر الحافي", "alasan": "spasi bergeser sehingga huruf wawu 'athaf menempel pada as-Saqathi; seharusnya as-Sari as-Saqathi wa Bisyr al-Hafi"},
+ {"id": "k97b", "salah": "إسحاق بن خلف رحمة", "benar": "إسحاق بن خلف رحمه", "alasan": "huruf ha dhamir tercetak ta marbuthah; yang dimaksud adalah doa rahimahullahu ta'ala"},
+ {"id": "k97b", "salah": "كثير ما ينشد", "benar": "كثيرا ما ينشد", "alasan": "alif tanwin manshub pada katsiran hilang; ungkapan baku dalam bahasa Arab adalah katsiran ma yunsyidu"},
+ {"id": "k98", "salah": "الربيع بن خيثم", "benar": "الربيع بن خثيم", "alasan": "huruf tsa dan ya tertukar; nama tokoh tabi'in mulia Kufah adalah ar-Rabi' bin Khutsaim"},
+ {"id": "k98", "salah": "هرم بن حبان", "benar": "هرم بن حيان", "alasan": "titik huruf ya tertukar ba; nama tabi'in ahli zuhud Bashrah ini adalah Harim bin Hayyan"},
+ {"id": "k132a", "salah": "وكان خصر القارئ", "benar": "وكان خضر القارئ", "alasan": "titik huruf dhad hilang sehingga tercetak shad; terverifikasi pada edisi pembanding sebagai Khadhir al-Qari'"},
+ {"id": "k132c", "salah": "لقلبي الذي أضله", "benar": "لقبي الذي أضله", "alasan": "huruf lam berlebih di tengah kata; yang dimaksud laqabi (gelarku 'wahai orang riya') bukan qalbi (hatiku)"},
+ {"id": "k132c", "salah": "رياء وو ال", "benar": "رياء ووال", "alasan": "spasi sisipan memisahkan wawu 'athaf dan wawu qasam dari lafaz Allah; seharusnya wa wallahi"},
+ {"id": "k132c", "salah": "تصد الشيطان", "benar": "تصدى الشيطان", "alasan": "alif maqshurah di akhir kata kerja tashadda (menghadang/menghampiri) hilang karena salah cetak"},
+ {"id": "k132c", "salah": "لأنه لا يأكل خبزه", "benar": "لأنه يأكل خبزه", "alasan": "kata negasi la berlebih sehingga membalik makna; edisi pembanding berbunyi li-annahu ya'kulu khubzahu bila idam"},
+ {"id": "k132c", "salah": "خبزه بلا أدام", "benar": "خبزه بلا إدام", "alasan": "hamzah kasrah pada kata idam (lauk pauk) tercetak hamzah fathah"},
+ {"id": "k132c", "salah": "تأكلونه بالأدام", "benar": "تأكلونه بالإدام", "alasan": "hamzah kasrah pada kata bil-idam (dengan lauk pauk) tercetak hamzah fathah"},
+ {"id": "k132d", "salah": "، وو ال", "benar": "، ووال", "alasan": "spasi sisipan memisahkan wawu 'athaf dan wawu qasam dari lafaz Allah; seharusnya wa wallahi"}
+]

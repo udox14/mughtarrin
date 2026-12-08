@@ -1,0 +1,4 @@
+{
+ "selesai": ["k104a", "k104b", "k104c", "k106a", "k106b", "k106c", "k122", "k127"],
+ "catatan": "Seluruh Paket 16 Jilid 2 (4 khuluq, 8/8 unit: k104a–k104c, k106a–k106c, k122, k127) selesai dan lulus cek_mutu.py --paket 2 16 --lengkap = TOTAL ISSUES: 0 serta cek_mutu.py tokoh = TOTAL ISSUES: 0. Menambahkan 1 tokoh baru (Bakkar bin Qutaibah) di syarah/tokoh-tambahan/j2-p16.json, 7 koreksi salah cetak jelas di sumber/koreksi/j2-p16.json, dan 2 SVG (radial di k104a, cermin di k122)."
+}
