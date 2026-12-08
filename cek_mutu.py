@@ -36,7 +36,7 @@ def AMBANG(L):
 
 SVG_PER_KHULUQ = 1
 
-HADITS = re.compile(r'صلى الله عليه وسلم|رسول الله|النبي|النبى|الحديث|في الخبر|فى الخبر|قال ﷺ|ﷺ')
+HADITS = re.compile(r'الحديث|في الخبر|فى الخبر|قال رسول الله|قال النبي|قال النبى|أن رسول الله|أن النبي|أن النبى|عن النبي|عن النبى|عن رسول الله|كان رسول الله|كان النبي|كان النبى|وسلم قال|وسلم يقول|ﷺ قال|ﷺ يقول')
 KARAMAH = re.compile(r'كرامة|كرامات|الكشف|مكاشف|في الهواء|فى الهواء|على الماء|الخضر|في المنام|فى المنام|رأيت في النوم|الفناء|الشطح|القطب|الأبدال|الابدال|ابن العربي|ابن عربي|محيي الدين|محى الدين')
 DERAJAT_KATA = re.compile(r"shahih|hasan|dha'if|lemah|palsu|maudhu'|tidak ditemukan|tidak berasal|tanpa asal|tidak ada asalnya|munkar|mauquf|mursal", re.I)
 

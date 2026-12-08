@@ -2,7 +2,17 @@
 
 ## Ringkasan Otomatis
 <!-- OTOMATIS:MULAI -->
-_(diisi build.py)_
+_Diperbarui build.py, 2026-12-08 16:54 WIB · sumber: ablibrary_
+
+- **Total: 3 / 269 unit** · buku.json: ✓ · tokoh: 27
+- Bab 0: 1 / 7 unit · bab.json ✓
+- Bab 1: 2 / 55 unit · bab.json ✓
+- Bab 2: 0 / 79 unit
+- Bab 3: 0 / 60 unit
+- Bab 4: 0 / 68 unit
+
+Status per agen:
+- (belum ada)
 <!-- OTOMATIS:SELESAI -->
 
 ## Posisi Terakhir
@@ -18,8 +28,14 @@ _(diisi build.py)_
 - SVG tetap boleh dibuat Gemini, tetapi **tidak mengikuti alur Ghafilin** (yang memakan ±7 jam): SVG opsional maks. 1 per khuluq, salin kerangka, **tanpa uji render saat menulis**; audit hanya di akhir.
 - Sub-agen **tidak boleh saling menunggu**; **kualitas tetap dijaga** (ambang terukur, cek mandiri, audit isi di akhir, paket di bawah standar dikerjakan ulang).
 
-## Sampel
-- (belum ditetapkan — dipilih setelah `data.json` dari ablibrary siap)
+## Sampel (ditulis Claude, 2026-12-08) — **SIAP DITINJAU UDOX**
+- `syarah/buku.json` (pengantar, biografi asy-Sya'rani, cara membaca & kaidah sikap, kamus istilah tasawuf, peta kitab)
+- `syarah/000/bab.json` + `syarah/000/m1.json` (Muqaddimah bagian 1)
+- `syarah/001/bab.json` (Bab 1)
+- **Khuluq 6** (meninggalkan nifaq, lahir = batin): `syarah/001/k6a.json` (+ 1 SVG timbangan fadhl/'adl/jaur) dan `syarah/001/k6b.json`
+- `syarah/tokoh.json`: 27 tokoh (semua tokoh khuluq 6, m1, dan buku.json)
+- Semua lulus `cek_mutu.py` = 0; SVG lulus `cek_svg.py` (terang & gelap).
+- Ukuran hasil sampel: ±69 byte per kata matan → perkiraan seluruh kitab ±7–8 MB (Jilid 1 ±3,7 MB, Jilid 2 ±3,5 MB) bila kedalaman setara sampel.
 
 ## Acuan Emas
 - (diisi setelah sampel disetujui)
