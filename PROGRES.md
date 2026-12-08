@@ -28,7 +28,7 @@ Status per agen:
 - SVG tetap boleh dibuat Gemini, tetapi **tidak mengikuti alur Ghafilin** (yang memakan ±7 jam): SVG opsional maks. 1 per khuluq, salin kerangka, **tanpa uji render saat menulis**; audit hanya di akhir.
 - Sub-agen **tidak boleh saling menunggu**; **kualitas tetap dijaga** (ambang terukur, cek mandiri, audit isi di akhir, paket di bawah standar dikerjakan ulang).
 
-## Sampel (ditulis Claude, 2026-12-08) — **SIAP DITINJAU UDOX**
+## Sampel (ditulis Claude, 2026-12-08) — **DISETUJUI UDOX**
 - `syarah/buku.json` (pengantar, biografi asy-Sya'rani, cara membaca & kaidah sikap, kamus istilah tasawuf, peta kitab)
 - `syarah/000/bab.json` + `syarah/000/m1.json` (Muqaddimah bagian 1)
 - `syarah/001/bab.json` (Bab 1)
@@ -38,7 +38,14 @@ Status per agen:
 - Ukuran hasil sampel: ±69 byte per kata matan → perkiraan seluruh kitab ±7–8 MB (Jilid 1 ±3,7 MB, Jilid 2 ±3,5 MB) bila kedalaman setara sampel.
 
 ## Acuan Emas
-- (diisi setelah sampel disetujui)
+Disetujui Udox pada **2026-12-08** (`PANDUAN.md` DIKUNCI v1.0). Setiap agen wajib membaca berkas acuan emas berikut sebelum menulis:
+- `syarah/buku.json`
+- `syarah/000/m1.json`
+- `syarah/001/bab.json`
+- `syarah/001/k6a.json`
+- `syarah/001/k6b.json`
+- `syarah/tokoh.json`
+- `sumber/koreksi/sampel.json`
 
 ## Catatan Sumber
 - **ablibrary.net (UTAMA, aktif di `data.json`)**: 278 halaman situs (halaman 1–4 sampul/identitas terbitan, 5–6 pengantar pentahqiq hlm cetak 1–2, 7–14 Muqaddimah Pengarang hlm cetak 3–10, 15–266 matan Bab 1–4 hlm cetak 11–262, 267–278 Fihris hlm cetak 263–274; halaman 2 kosong/balik sampul). HTML statis (Next.js SSR), tidak perlu Playwright.

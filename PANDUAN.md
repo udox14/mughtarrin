@@ -1,6 +1,6 @@
 # PANDUAN Syarah *Tanbihul Mughtarrin*
 
-> **Status: DRAF v0.1 (2026-12-08)** — belum dikunci. Dikunci setelah Udox menyetujui sampel (`PROMPT-SAMPEL.md`). Diadaptasi dari proyek `udox14/ghafilin` dan `udox14/bulugh`, dengan alur kerja paralel yang **tidak saling menunggu**.
+> **Status: DIKUNCI v1.0 (2026-12-08)** — sampel telah disetujui Udox; tidak diubah lagi tanpa izin Udox. Diadaptasi dari proyek `udox14/ghafilin` dan `udox14/bulugh`, dengan alur kerja paralel yang **tidak saling menunggu**.
 
 ## 1. Tujuan & Sikap Ilmiah
 
